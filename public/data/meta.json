@@ -12,18 +12,18 @@
   "day": "2026-11-28",
   "directions": 150
  },
- "lastRun": "2026-11-28T18:57:40.279Z",
+ "lastRun": "2026-11-28T23:45:48.337Z",
  "lastFetch": "2026-11-28T10:27:31.955Z",
  "counts": {
-  "active": 216,
-  "gone": 42
+  "active": 217,
+  "gone": 41
  },
  "sources": {
   "rentcast": {
    "skipped": true
   },
   "zillow": {
-   "count": 70,
+   "count": 71,
    "requests": 0
   },
   "manual": {
