@@ -1,7 +1,7 @@
 {
- "checked": "2026-11-28T23:45:07Z",
+ "checked": "2026-11-29T12:44:59Z",
  "complete": true,
- "count": 71,
+ "count": 70,
  "furnished": 9,
  "furnishedKnown": true,
  "skippedPerRoom": 4,
@@ -50,21 +50,6 @@
    "lat": 29.654034,
    "lng": -82.33272,
    "url": "https://www.zillow.com/homedetails/305-NW-8th-St-Gainesville-FL-32601/103011762_zpid/",
-   "furnished": false
-  },
-  {
-   "zpid": "2059620429",
-   "address": "801 NW 4th Pl",
-   "zip": "32601",
-   "price": 3850,
-   "beds": 4,
-   "baths": 4,
-   "sqft": 1800,
-   "type": "house",
-   "complex": false,
-   "lat": 29.655035,
-   "lng": -82.33294,
-   "url": "https://www.zillow.com/homedetails/801-NW-4th-Pl-Gainesville-FL-32601/2059620429_zpid/",
    "furnished": false
   },
   {
@@ -143,21 +128,6 @@
    "furnished": false
   },
   {
-   "zpid": "465853770",
-   "address": "861 SW 6th St",
-   "zip": "32601",
-   "price": 4800,
-   "beds": 4,
-   "baths": 4,
-   "sqft": 1584,
-   "type": "house",
-   "complex": false,
-   "lat": 29.64376,
-   "lng": -82.33118,
-   "url": "https://www.zillow.com/homedetails/861-SW-6th-St-Gainesville-FL-32601/465853770_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "465853778",
    "address": "885 SW 6th St",
    "zip": "32601",
@@ -170,6 +140,21 @@
    "lat": 29.643667,
    "lng": -82.33116,
    "url": "https://www.zillow.com/homedetails/885-SW-6th-St-Gainesville-FL-32601/465853778_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "465853770",
+   "address": "861 SW 6th St",
+   "zip": "32601",
+   "price": 4800,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1584,
+   "type": "house",
+   "complex": false,
+   "lat": 29.64376,
+   "lng": -82.33118,
+   "url": "https://www.zillow.com/homedetails/861-SW-6th-St-Gainesville-FL-32601/465853770_zpid/",
    "furnished": false
   },
   {
@@ -881,7 +866,7 @@
    "zpid": "2103319997",
    "address": "926 SW 2nd Ave",
    "zip": "32601",
-   "price": 6056,
+   "price": 6554,
    "beds": 6,
    "baths": 3,
    "sqft": 2475,
@@ -890,21 +875,6 @@
    "lat": 29.650543,
    "lng": -82.33439,
    "url": "https://www.zillow.com/homedetails/926-SW-2nd-Ave-Gainesville-FL-32601/2103319997_zpid/",
-   "furnished": true
-  },
-  {
-   "zpid": "42734772",
-   "address": "406 NE 7th Ave",
-   "zip": "32601",
-   "price": 12498,
-   "beds": 5,
-   "baths": 3,
-   "sqft": 2992,
-   "type": "house",
-   "complex": false,
-   "lat": 29.65804,
-   "lng": -82.321556,
-   "url": "https://www.zillow.com/homedetails/406-NE-7th-Ave-Gainesville-FL-32601/42734772_zpid/",
    "furnished": true
   },
   {
@@ -921,6 +891,21 @@
    "lng": -82.33341,
    "url": "https://www.zillow.com/homedetails/1000-SW-9th-St-Gainesville-FL-32601/42736771_zpid/",
    "furnished": false
+  },
+  {
+   "zpid": "42734772",
+   "address": "406 NE 7th Ave",
+   "zip": "32601",
+   "price": 12498,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 2992,
+   "type": "house",
+   "complex": false,
+   "lat": 29.65804,
+   "lng": -82.321556,
+   "url": "https://www.zillow.com/homedetails/406-NE-7th-Ave-Gainesville-FL-32601/42734772_zpid/",
+   "furnished": true
   },
   {
    "zpid": "42736721",
