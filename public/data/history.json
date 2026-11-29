@@ -975,5 +975,28 @@
   "id": "zw-801-nw-4th-pl",
   "address": "801 NW 4th Pl",
   "price": 3950
+ },
+ {
+  "t": "2026-11-29T17:51:23.373Z",
+  "type": "back",
+  "id": "rc-1109-ne-5th-pl",
+  "address": "1109 NE 5th Pl",
+  "price": 1750
+ },
+ {
+  "t": "2026-11-29T17:51:23.373Z",
+  "type": "price",
+  "id": "rc-4000-sw-23rd-st-unit-2-307",
+  "address": "4000 SW 23rd St #2-307",
+  "from": 625,
+  "price": 2100
+ },
+ {
+  "t": "2026-11-29T17:51:23.373Z",
+  "type": "price",
+  "id": "rc-2818-sw-14th-dr",
+  "address": "2818 SW 14th Dr",
+  "from": 1636,
+  "price": 1391
  }
 ]
