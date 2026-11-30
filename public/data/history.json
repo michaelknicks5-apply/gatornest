@@ -1027,5 +1027,50 @@
   "id": "zw-918-sw-8th-ln",
   "address": "918 SW 8th Ln",
   "price": 5250
+ },
+ {
+  "t": "2026-11-30T23:45:32.089Z",
+  "type": "back",
+  "id": "zw-801-nw-4th-pl",
+  "address": "801 NW 4th Pl",
+  "price": 3850
+ },
+ {
+  "t": "2026-11-30T23:45:32.089Z",
+  "type": "price",
+  "id": "zw-318-sw-27th-st",
+  "address": "318 SW 27th St",
+  "from": 5830,
+  "price": 5640
+ },
+ {
+  "t": "2026-11-30T23:45:32.089Z",
+  "type": "new",
+  "id": "zw-4048-nw-13th-ave",
+  "address": "4048 NW 13th Ave",
+  "price": 1795
+ },
+ {
+  "t": "2026-11-30T23:45:32.089Z",
+  "type": "price",
+  "id": "zw-926-sw-2nd-ave",
+  "address": "926 SW 2nd Ave",
+  "from": 6554,
+  "price": 6882
+ },
+ {
+  "t": "2026-11-30T23:45:32.089Z",
+  "type": "price",
+  "id": "zw-508-nw-36th-dr",
+  "address": "508 NW 36th Dr",
+  "from": 2400,
+  "price": 2200
+ },
+ {
+  "t": "2026-11-30T23:45:32.089Z",
+  "type": "gone",
+  "id": "zw-296-nw-12th-ave",
+  "address": "296 NW 12th Ave",
+  "price": 3850
  }
 ]
