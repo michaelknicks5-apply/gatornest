@@ -1,8 +1,8 @@
 {
- "checked": "2026-11-29T23:44:32Z",
+ "checked": "2026-11-30T12:45:15Z",
  "complete": true,
- "count": 70,
- "furnished": 9,
+ "count": 72,
+ "furnished": 10,
  "furnishedKnown": true,
  "skippedPerRoom": 4,
  "problems": [],
@@ -128,21 +128,6 @@
    "furnished": false
   },
   {
-   "zpid": "465853770",
-   "address": "861 SW 6th St",
-   "zip": "32601",
-   "price": 4800,
-   "beds": 4,
-   "baths": 4,
-   "sqft": 1584,
-   "type": "house",
-   "complex": false,
-   "lat": 29.64376,
-   "lng": -82.33118,
-   "url": "https://www.zillow.com/homedetails/861-SW-6th-St-Gainesville-FL-32601/465853770_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "465853778",
    "address": "885 SW 6th St",
    "zip": "32601",
@@ -155,6 +140,21 @@
    "lat": 29.643667,
    "lng": -82.33116,
    "url": "https://www.zillow.com/homedetails/885-SW-6th-St-Gainesville-FL-32601/465853778_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "465853770",
+   "address": "861 SW 6th St",
+   "zip": "32601",
+   "price": 4800,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1584,
+   "type": "house",
+   "complex": false,
+   "lat": 29.64376,
+   "lng": -82.33118,
+   "url": "https://www.zillow.com/homedetails/861-SW-6th-St-Gainesville-FL-32601/465853770_zpid/",
    "furnished": false
   },
   {
@@ -473,6 +473,21 @@
    "furnished": true
   },
   {
+   "zpid": "42735551",
+   "address": "620 NW 6th Ave",
+   "zip": "32601",
+   "price": 1995,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1755,
+   "type": "house",
+   "complex": false,
+   "lat": 29.656725,
+   "lng": -82.33165,
+   "url": "https://www.zillow.com/homedetails/620-NW-6th-Ave-Gainesville-FL-32601/42735551_zpid/",
+   "furnished": false
+  },
+  {
    "zpid": "42736346",
    "address": "758 NW 18th Ter",
    "zip": "32603",
@@ -741,6 +756,21 @@
    "lng": -82.32278,
    "url": "https://www.zillow.com/homedetails/3678-NE-1st-Ter-F441e5c20-Gainesville-FL-32609/460994940_zpid/",
    "furnished": false
+  },
+  {
+   "zpid": "138116466",
+   "address": "918 SW 8th Ln",
+   "zip": "32601",
+   "price": 5250,
+   "beds": 6,
+   "baths": 2,
+   "sqft": 2200,
+   "type": "house",
+   "complex": false,
+   "lat": 29.644531,
+   "lng": -82.3343,
+   "url": "https://www.zillow.com/homedetails/918-SW-8th-Ln-Gainesville-FL-32601/138116466_zpid/",
+   "furnished": true
   },
   {
    "zpid": "42715676",
