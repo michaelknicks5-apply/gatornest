@@ -1095,5 +1095,51 @@
   "address": "5 SW 41st St",
   "from": 3000,
   "price": 2800
+ },
+ {
+  "t": "2026-12-01T23:45:37.898Z",
+  "type": "new",
+  "id": "zw-105-nw-12th-ter",
+  "address": "105 NW 12th Ter",
+  "price": 4400
+ },
+ {
+  "t": "2026-12-01T23:45:37.898Z",
+  "type": "price",
+  "id": "zw-2015-nw-7th-pl",
+  "address": "2015 NW 7th Pl",
+  "from": 5386,
+  "price": 5203
+ },
+ {
+  "t": "2026-12-01T23:45:37.898Z",
+  "type": "price",
+  "id": "zw-949-sw-13th-st",
+  "address": "949 SW 13th St",
+  "from": 5029,
+  "price": 4821
+ },
+ {
+  "t": "2026-12-01T23:45:37.898Z",
+  "type": "new",
+  "id": "zw-1421-nw-6th-pl",
+  "address": "1421 NW 6th Pl",
+  "price": 2600
+ },
+ {
+  "t": "2026-12-01T23:45:37.898Z",
+  "type": "price",
+  "id": "zw-926-sw-2nd-ave",
+  "address": "926 SW 2nd Ave",
+  "from": 6882,
+  "price": 7103
+ },
+ {
+  "t": "2026-12-01T23:45:37.898Z",
+  "type": "price",
+  "id": "zw-1929-nw-7th-ln",
+  "address": "1929 NW 7th Ln",
+  "from": 8056,
+  "price": 7728
  }
 ]
