@@ -1072,5 +1072,28 @@
   "id": "zw-296-nw-12th-ave",
   "address": "296 NW 12th Ave",
   "price": 3850
+ },
+ {
+  "t": "2026-12-01T12:45:26.754Z",
+  "type": "price",
+  "id": "rc-507-nw-39th-rd-unit-326",
+  "address": "507 NW 39th Rd #326",
+  "from": 1765,
+  "price": 1650
+ },
+ {
+  "t": "2026-12-01T12:45:26.754Z",
+  "type": "new",
+  "id": "rc-1324-nw-16th-ave-unit-60",
+  "address": "1324 NW 16th Ave #60",
+  "price": 1450
+ },
+ {
+  "t": "2026-12-01T12:45:26.754Z",
+  "type": "price",
+  "id": "zw-5-sw-41st-st",
+  "address": "5 SW 41st St",
+  "from": 3000,
+  "price": 2800
  }
 ]
