@@ -1,17 +1,17 @@
 {
- "checked": "2026-11-30T23:44:32Z",
+ "checked": "2026-12-01T12:44:53Z",
  "complete": true,
  "count": 71,
  "furnished": 10,
  "furnishedKnown": true,
- "skippedPerRoom": 5,
+ "skippedPerRoom": 4,
  "problems": [],
  "listings": [
   {
    "zpid": "42716709",
    "address": "5 SW 41st St",
    "zip": "32607",
-   "price": 3000,
+   "price": 2800,
    "beds": 4,
    "baths": 3,
    "sqft": 1984,
@@ -128,21 +128,6 @@
    "furnished": false
   },
   {
-   "zpid": "465853770",
-   "address": "861 SW 6th St",
-   "zip": "32601",
-   "price": 4800,
-   "beds": 4,
-   "baths": 4,
-   "sqft": 1584,
-   "type": "house",
-   "complex": false,
-   "lat": 29.64376,
-   "lng": -82.33118,
-   "url": "https://www.zillow.com/homedetails/861-SW-6th-St-Gainesville-FL-32601/465853770_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "465853778",
    "address": "885 SW 6th St",
    "zip": "32601",
@@ -155,6 +140,21 @@
    "lat": 29.643667,
    "lng": -82.33116,
    "url": "https://www.zillow.com/homedetails/885-SW-6th-St-Gainesville-FL-32601/465853778_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "465853770",
+   "address": "861 SW 6th St",
+   "zip": "32601",
+   "price": 4800,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1584,
+   "type": "house",
+   "complex": false,
+   "lat": 29.64376,
+   "lng": -82.33118,
+   "url": "https://www.zillow.com/homedetails/861-SW-6th-St-Gainesville-FL-32601/465853770_zpid/",
    "furnished": false
   },
   {
@@ -248,21 +248,6 @@
    "furnished": false
   },
   {
-   "zpid": "2118436977",
-   "address": "313 NW 11th St",
-   "zip": "32601",
-   "price": 2800,
-   "beds": 4,
-   "baths": 1,
-   "sqft": null,
-   "type": "house",
-   "complex": false,
-   "lat": 29.654356,
-   "lng": -82.33585,
-   "url": "https://www.zillow.com/homedetails/313-NW-11th-St-Gainesville-FL-32601/2118436977_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "42731388",
    "address": "224 NW 13th Ave",
    "zip": "32601",
@@ -275,6 +260,21 @@
    "lat": 29.664139,
    "lng": -82.32753,
    "url": "https://www.zillow.com/homedetails/224-NW-13th-Ave-Gainesville-FL-32601/42731388_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "2118436977",
+   "address": "313 NW 11th St",
+   "zip": "32601",
+   "price": 2800,
+   "beds": 4,
+   "baths": 1,
+   "sqft": null,
+   "type": "house",
+   "complex": false,
+   "lat": 29.654356,
+   "lng": -82.33585,
+   "url": "https://www.zillow.com/homedetails/313-NW-11th-St-Gainesville-FL-32601/2118436977_zpid/",
    "furnished": false
   },
   {
@@ -293,21 +293,6 @@
    "furnished": false
   },
   {
-   "zpid": "2106112907",
-   "address": "835 SW 9th St",
-   "zip": "32601",
-   "price": 2860,
-   "beds": 4,
-   "baths": 4,
-   "sqft": 1410,
-   "type": "apartment",
-   "complex": false,
-   "lat": 29.643896,
-   "lng": -82.333305,
-   "url": "https://www.zillow.com/homedetails/835-SW-9th-St-Gainesville-FL-32601/2106112907_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "42736675",
    "address": "949 SW 13th St",
    "zip": "32601",
@@ -321,6 +306,21 @@
    "lng": -82.339,
    "url": "https://www.zillow.com/homedetails/949-SW-13th-St-Gainesville-FL-32601/42736675_zpid/",
    "furnished": true
+  },
+  {
+   "zpid": "2106112907",
+   "address": "835 SW 9th St",
+   "zip": "32601",
+   "price": 2860,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1410,
+   "type": "apartment",
+   "complex": false,
+   "lat": 29.643896,
+   "lng": -82.333305,
+   "url": "https://www.zillow.com/homedetails/835-SW-9th-St-Gainesville-FL-32601/2106112907_zpid/",
+   "furnished": false
   },
   {
    "zpid": "42715893",
@@ -863,21 +863,6 @@
    "furnished": false
   },
   {
-   "zpid": "2100315567",
-   "address": "1205 NW 9th Ave",
-   "zip": "32601",
-   "price": 4700,
-   "beds": 8,
-   "baths": 6,
-   "sqft": 2768,
-   "type": "house",
-   "complex": false,
-   "lat": 29.660048,
-   "lng": -82.33745,
-   "url": "https://www.zillow.com/homedetails/1205-NW-9th-Ave-Gainesville-FL-32601/2100315567_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "250765538",
    "address": "765 NW 9th St",
    "zip": "32601",
@@ -890,6 +875,21 @@
    "lat": 29.659014,
    "lng": -82.33385,
    "url": "https://www.zillow.com/homedetails/765-NW-9th-St-Gainesville-FL-32601/250765538_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "2100315567",
+   "address": "1205 NW 9th Ave",
+   "zip": "32601",
+   "price": 4700,
+   "beds": 8,
+   "baths": 6,
+   "sqft": 2768,
+   "type": "house",
+   "complex": false,
+   "lat": 29.660048,
+   "lng": -82.33745,
+   "url": "https://www.zillow.com/homedetails/1205-NW-9th-Ave-Gainesville-FL-32601/2100315567_zpid/",
    "furnished": false
   },
   {
@@ -986,7 +986,7 @@
    "zpid": "350567834",
    "address": "925 NW 22nd St #3",
    "zip": "32603",
-   "price": 5990,
+   "price": 6990,
    "beds": 5,
    "baths": 3,
    "sqft": 2979,
