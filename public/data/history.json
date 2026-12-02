@@ -1141,5 +1141,85 @@
   "address": "1929 NW 7th Ln",
   "from": 8056,
   "price": 7728
+ },
+ {
+  "t": "2026-12-02T10:53:48.092Z",
+  "type": "new",
+  "id": "rc-318-nw-8th-st",
+  "address": "318 NW 8th St",
+  "price": 2775
+ },
+ {
+  "t": "2026-12-02T10:53:48.092Z",
+  "type": "price",
+  "id": "rc-3800-sw-20th-ave-unit-501",
+  "address": "3800 SW 20th Ave #501",
+  "from": 1750,
+  "price": 1600
+ },
+ {
+  "t": "2026-12-02T10:53:48.092Z",
+  "type": "new",
+  "id": "rc-701-nw-7th-ave",
+  "address": "701 NW 7th Ave",
+  "price": 2500
+ },
+ {
+  "t": "2026-12-02T10:53:48.092Z",
+  "type": "price",
+  "id": "rc-507-nw-39th-rd",
+  "address": "507 NW 39th Rd",
+  "from": 1765,
+  "price": 1650
+ },
+ {
+  "t": "2026-12-02T10:53:48.092Z",
+  "type": "price",
+  "id": "rc-5720-sw-8th-pl",
+  "address": "5720 SW 8th Pl",
+  "from": 1745,
+  "price": 1650
+ },
+ {
+  "t": "2026-12-02T10:53:48.092Z",
+  "type": "new",
+  "id": "rc-605-nw-15th-st",
+  "address": "605 NW 15th St",
+  "price": 2000
+ },
+ {
+  "t": "2026-12-02T10:53:48.092Z",
+  "type": "new",
+  "id": "rc-122-nw-29th-st",
+  "address": "122 NW 29th St",
+  "price": 3000
+ },
+ {
+  "t": "2026-12-02T10:53:48.092Z",
+  "type": "new",
+  "id": "rc-100-nw-32nd-st",
+  "address": "100 NW 32nd St",
+  "price": 3600
+ },
+ {
+  "t": "2026-12-02T10:53:48.092Z",
+  "type": "new",
+  "id": "rc-901-nw-3rd-ave",
+  "address": "901 NW 3rd Ave",
+  "price": 2400
+ },
+ {
+  "t": "2026-12-02T10:53:48.092Z",
+  "type": "new",
+  "id": "rc-3007-nw-43rd-ave",
+  "address": "3007 NW 43rd Ave",
+  "price": 1895
+ },
+ {
+  "t": "2026-12-02T10:53:48.092Z",
+  "type": "gone",
+  "id": "rc-1109-ne-5th-pl",
+  "address": "1109 NE 5th Pl",
+  "price": 1750
  }
 ]
