@@ -1250,5 +1250,41 @@
   "id": "zw-900-nw-22nd-st",
   "address": "900 NW 22nd St",
   "price": 3600
+ },
+ {
+  "t": "2026-12-02T23:45:37.740Z",
+  "type": "back",
+  "id": "zw-296-nw-12th-ave",
+  "address": "296 NW 12th Ave",
+  "price": 4000
+ },
+ {
+  "t": "2026-12-02T23:45:37.740Z",
+  "type": "price",
+  "id": "zw-296-nw-12th-ave",
+  "address": "296 NW 12th Ave",
+  "from": 3850,
+  "price": 4000
+ },
+ {
+  "t": "2026-12-02T23:45:37.740Z",
+  "type": "new",
+  "id": "zw-1627-nw-7th-ave",
+  "address": "1627 NW 7th Ave",
+  "price": 4600
+ },
+ {
+  "t": "2026-12-02T23:45:37.740Z",
+  "type": "new",
+  "id": "zw-3132-nw-9th-st",
+  "address": "3132 NW 9th St",
+  "price": 2300
+ },
+ {
+  "t": "2026-12-02T23:45:37.740Z",
+  "type": "gone",
+  "id": "zw-114-sw-32nd-st",
+  "address": "114 SW 32nd St",
+  "price": 3000
  }
 ]
