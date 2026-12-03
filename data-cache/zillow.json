@@ -1,12 +1,27 @@
 {
- "checked": "2026-12-03T12:44:14Z",
+ "checked": "2026-12-03T23:44:49Z",
  "complete": true,
- "count": 75,
+ "count": 80,
  "furnished": 11,
  "furnishedKnown": true,
- "skippedPerRoom": 10,
+ "skippedPerRoom": 7,
  "problems": [],
  "listings": [
+  {
+   "zpid": "466821004",
+   "address": "1328 NW 5th Ave #3",
+   "zip": "32603",
+   "price": 4856,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1500,
+   "type": "apartment",
+   "complex": false,
+   "lat": 29.655943,
+   "lng": -82.34021,
+   "url": "https://www.zillow.com/homedetails/1328-NW-5th-Ave-3-Gainesville-FL-32603/466821004_zpid/",
+   "furnished": false
+  },
   {
    "zpid": "42716709",
    "address": "5 SW 41st St",
@@ -38,21 +53,6 @@
    "furnished": false
   },
   {
-   "zpid": "42735804",
-   "address": "105 NW 12th Ter",
-   "zip": "32601",
-   "price": 4400,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1888,
-   "type": "house",
-   "complex": false,
-   "lat": 29.652895,
-   "lng": -82.337364,
-   "url": "https://www.zillow.com/homedetails/105-NW-12th-Ter-Gainesville-FL-32601/42735804_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "42736493",
    "address": "1627 NW 7th Ave",
    "zip": "32603",
@@ -66,6 +66,21 @@
    "lng": -82.34412,
    "url": "https://www.zillow.com/homedetails/1627-NW-7th-Ave-Gainesville-FL-32603/42736493_zpid/",
    "furnished": true
+  },
+  {
+   "zpid": "42735804",
+   "address": "105 NW 12th Ter",
+   "zip": "32601",
+   "price": 4400,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1888,
+   "type": "house",
+   "complex": false,
+   "lat": 29.652895,
+   "lng": -82.337364,
+   "url": "https://www.zillow.com/homedetails/105-NW-12th-Ter-Gainesville-FL-32601/42735804_zpid/",
+   "furnished": false
   },
   {
    "zpid": "103011762",
@@ -98,21 +113,6 @@
    "furnished": false
   },
   {
-   "zpid": "466201581",
-   "address": "394 SW 7th Pl",
-   "zip": "32601",
-   "price": 3800,
-   "beds": 4,
-   "baths": 4,
-   "sqft": 1600,
-   "type": "house",
-   "complex": false,
-   "lat": 29.645262,
-   "lng": -82.32885,
-   "url": "https://www.zillow.com/homedetails/394-SW-7th-Pl-Gainesville-FL-32601/466201581_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "460628438",
    "address": "420 NW 3rd Ave",
    "zip": "32601",
@@ -125,6 +125,21 @@
    "lat": 29.653913,
    "lng": -82.32895,
    "url": "https://www.zillow.com/homedetails/420-NW-3rd-Ave-Gainesville-FL-32601/460628438_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "466201581",
+   "address": "394 SW 7th Pl",
+   "zip": "32601",
+   "price": 3800,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1600,
+   "type": "house",
+   "complex": false,
+   "lat": 29.645262,
+   "lng": -82.32885,
+   "url": "https://www.zillow.com/homedetails/394-SW-7th-Pl-Gainesville-FL-32601/466201581_zpid/",
    "furnished": false
   },
   {
@@ -203,21 +218,6 @@
    "furnished": false
   },
   {
-   "zpid": "465853771",
-   "address": "893 SW 6th St",
-   "zip": "32601",
-   "price": 4800,
-   "beds": 4,
-   "baths": 4,
-   "sqft": 1584,
-   "type": "house",
-   "complex": false,
-   "lat": 29.643635,
-   "lng": -82.331154,
-   "url": "https://www.zillow.com/homedetails/893-SW-6th-St-Gainesville-FL-32601/465853771_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "2118436977",
    "address": "313 NW 11th St",
    "zip": "32601",
@@ -230,6 +230,21 @@
    "lat": 29.654356,
    "lng": -82.33585,
    "url": "https://www.zillow.com/homedetails/313-NW-11th-St-Gainesville-FL-32601/2118436977_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "465853771",
+   "address": "893 SW 6th St",
+   "zip": "32601",
+   "price": 4800,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1584,
+   "type": "house",
+   "complex": false,
+   "lat": 29.643635,
+   "lng": -82.331154,
+   "url": "https://www.zillow.com/homedetails/893-SW-6th-St-Gainesville-FL-32601/465853771_zpid/",
    "furnished": false
   },
   {
@@ -371,7 +386,7 @@
    "zpid": "42715893",
    "address": "318 SW 27th St",
    "zip": "32607",
-   "price": 5484,
+   "price": 5480,
    "beds": 4,
    "baths": 2,
    "sqft": 1614,
@@ -443,21 +458,6 @@
    "furnished": false
   },
   {
-   "zpid": "42708940",
-   "address": "4708 NW 33rd Ter",
-   "zip": "32605",
-   "price": 2500,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1515,
-   "type": "house",
-   "complex": false,
-   "lat": 29.69799,
-   "lng": -82.37154,
-   "url": "https://www.zillow.com/homedetails/4708-NW-33rd-Ter-Gainesville-FL-32605/42708940_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "42735764",
    "address": "1113 NW 5th Ave",
    "zip": "32601",
@@ -473,6 +473,21 @@
    "furnished": true
   },
   {
+   "zpid": "42708940",
+   "address": "4708 NW 33rd Ter",
+   "zip": "32605",
+   "price": 2500,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1515,
+   "type": "house",
+   "complex": false,
+   "lat": 29.69799,
+   "lng": -82.37154,
+   "url": "https://www.zillow.com/homedetails/4708-NW-33rd-Ter-Gainesville-FL-32605/42708940_zpid/",
+   "furnished": false
+  },
+  {
    "zpid": "138114296",
    "address": "1015 SW 5th Ave",
    "zip": "32601",
@@ -485,6 +500,21 @@
    "lat": 29.647335,
    "lng": -82.33577,
    "url": "https://www.zillow.com/homedetails/1015-SW-5th-Ave-Gainesville-FL-32601/138114296_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "463053622",
+   "address": "110 NW 7th Ter #110",
+   "zip": "32601",
+   "price": 3000,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2747,
+   "type": "apartment",
+   "complex": false,
+   "lat": 29.653051,
+   "lng": -82.332695,
+   "url": "https://www.zillow.com/homedetails/110-NW-7th-Ter-110-Gainesville-FL-32601/463053622_zpid/",
    "furnished": false
   },
   {
@@ -548,21 +578,6 @@
    "furnished": false
   },
   {
-   "zpid": "42714306",
-   "address": "4048 NW 13th Ave",
-   "zip": "32605",
-   "price": 1795,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 1378,
-   "type": "house",
-   "complex": false,
-   "lat": 29.664305,
-   "lng": -82.3865,
-   "url": "https://www.zillow.com/homedetails/4048-NW-13th-Ave-Gainesville-FL-32605/42714306_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "42736346",
    "address": "758 NW 18th Ter",
    "zip": "32603",
@@ -593,21 +608,6 @@
    "furnished": false
   },
   {
-   "zpid": "42735390",
-   "address": "417 SW 10th St",
-   "zip": "32601",
-   "price": 4500,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 2250,
-   "type": "house",
-   "complex": false,
-   "lat": 29.647879,
-   "lng": -82.33475,
-   "url": "https://www.zillow.com/homedetails/417-SW-10th-St-Gainesville-FL-32601/42735390_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "42716184",
    "address": "414 NW 34th St",
    "zip": "32607",
@@ -623,21 +623,6 @@
    "furnished": false
   },
   {
-   "zpid": "42735551",
-   "address": "620 NW 6th Ave",
-   "zip": "32601",
-   "price": 1995,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1755,
-   "type": "house",
-   "complex": false,
-   "lat": 29.656725,
-   "lng": -82.33165,
-   "url": "https://www.zillow.com/homedetails/620-NW-6th-Ave-Gainesville-FL-32601/42735551_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "42716066",
    "address": "3035 W University Ave",
    "zip": "32607",
@@ -650,6 +635,51 @@
    "lat": 29.651978,
    "lng": -82.36854,
    "url": "https://www.zillow.com/homedetails/3035-W-University-Ave-Gainesville-FL-32607/42716066_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "42735390",
+   "address": "417 SW 10th St",
+   "zip": "32601",
+   "price": 4500,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2250,
+   "type": "house",
+   "complex": false,
+   "lat": 29.647879,
+   "lng": -82.33475,
+   "url": "https://www.zillow.com/homedetails/417-SW-10th-St-Gainesville-FL-32601/42735390_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "42714306",
+   "address": "4048 NW 13th Ave",
+   "zip": "32605",
+   "price": 1795,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 1378,
+   "type": "house",
+   "complex": false,
+   "lat": 29.664305,
+   "lng": -82.3865,
+   "url": "https://www.zillow.com/homedetails/4048-NW-13th-Ave-Gainesville-FL-32605/42714306_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "42735551",
+   "address": "620 NW 6th Ave",
+   "zip": "32601",
+   "price": 1995,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1755,
+   "type": "house",
+   "complex": false,
+   "lat": 29.656725,
+   "lng": -82.33165,
+   "url": "https://www.zillow.com/homedetails/620-NW-6th-Ave-Gainesville-FL-32601/42735551_zpid/",
    "furnished": false
   },
   {
@@ -818,6 +848,51 @@
    "furnished": false
   },
   {
+   "zpid": "42715774",
+   "address": "111 NW 26th St",
+   "zip": "32607",
+   "price": 3000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1892,
+   "type": "house",
+   "complex": false,
+   "lat": 29.653028,
+   "lng": -82.36123,
+   "url": "https://www.zillow.com/homedetails/111-NW-26th-St-Gainesville-FL-32607/42715774_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "466821051",
+   "address": "1205 NW 7th Ave #1",
+   "zip": "32601",
+   "price": 5495,
+   "beds": 5,
+   "baths": 5,
+   "sqft": null,
+   "type": "townhouse",
+   "complex": false,
+   "lat": 29.657354,
+   "lng": -82.33725,
+   "url": "https://www.zillow.com/homedetails/1205-NW-7th-Ave-1-Gainesville-FL-32601/466821051_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "138115912",
+   "address": "1326 NW 5th Ave",
+   "zip": "32603",
+   "price": 6020,
+   "beds": 5,
+   "baths": 5,
+   "sqft": 1650,
+   "type": "townhouse",
+   "complex": false,
+   "lat": 29.65595,
+   "lng": -82.3402,
+   "url": "https://www.zillow.com/homedetails/1326-NW-5th-Ave-Gainesville-FL-32603/138115912_zpid/",
+   "furnished": false
+  },
+  {
    "zpid": "138116466",
    "address": "918 SW 8th Ln",
    "zip": "32601",
@@ -956,7 +1031,7 @@
    "zpid": "2103319997",
    "address": "926 SW 2nd Ave",
    "zip": "32601",
-   "price": 7223,
+   "price": 7302,
    "beds": 6,
    "baths": 3,
    "sqft": 2475,
@@ -1001,7 +1076,7 @@
    "zpid": "42736522",
    "address": "1929 NW 7th Ln",
    "zip": "32603",
-   "price": 7685,
+   "price": 7654,
    "beds": 5,
    "baths": 3,
    "sqft": 2368,
