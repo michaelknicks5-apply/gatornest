@@ -1286,5 +1286,77 @@
   "id": "zw-114-sw-32nd-st",
   "address": "114 SW 32nd St",
   "price": 3000
+ },
+ {
+  "t": "2026-12-03T12:45:11.712Z",
+  "type": "new",
+  "id": "rc-1142-sw-9th-rd-unit-303",
+  "address": "1142 SW 9th Rd #303",
+  "price": 2850
+ },
+ {
+  "t": "2026-12-03T12:45:11.712Z",
+  "type": "new",
+  "id": "rc-1212-nw-4th-ave",
+  "address": "1212 NW 4th Ave",
+  "price": 3300
+ },
+ {
+  "t": "2026-12-03T12:45:11.712Z",
+  "type": "price",
+  "id": "rc-1015-nw-21st-ave",
+  "address": "1015 NW 21st Ave",
+  "from": 669,
+  "price": 674
+ },
+ {
+  "t": "2026-12-03T12:45:11.712Z",
+  "type": "new",
+  "id": "rc-3461-sw-2nd-ave",
+  "address": "3461 SW 2nd Ave",
+  "price": 645
+ },
+ {
+  "t": "2026-12-03T12:45:11.712Z",
+  "type": "new",
+  "id": "rc-920-nw-20th-st",
+  "address": "920 NW 20th St",
+  "price": 3500
+ },
+ {
+  "t": "2026-12-03T12:45:11.712Z",
+  "type": "price",
+  "id": "rc-2601-sw-archer-rd",
+  "address": "2601 SW Archer Rd",
+  "from": 599,
+  "price": 500
+ },
+ {
+  "t": "2026-12-03T12:45:11.712Z",
+  "type": "gone",
+  "id": "rc-1000-sw-9th-st",
+  "address": "1000 SW 9th St",
+  "price": 10350
+ },
+ {
+  "t": "2026-12-03T12:45:11.712Z",
+  "type": "gone",
+  "id": "rc-2712-nw-1st-ave",
+  "address": "2712 NW 1st Ave",
+  "price": 2300
+ },
+ {
+  "t": "2026-12-03T12:45:11.712Z",
+  "type": "gone",
+  "id": "rc-419-nw-10th-st",
+  "address": "419 NW 10th St",
+  "price": 2600
+ },
+ {
+  "t": "2026-12-03T12:45:11.712Z",
+  "type": "gone",
+  "id": "rc-915-nw-11th-ave",
+  "address": "915 NW 11th Ave",
+  "price": 1465
  }
 ]
