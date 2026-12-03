@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-02T23:45:09Z",
+ "checked": "2026-12-03T12:44:14Z",
  "complete": true,
  "count": 75,
  "furnished": 11,
  "furnishedKnown": true,
- "skippedPerRoom": 11,
+ "skippedPerRoom": 10,
  "problems": [],
  "listings": [
   {
@@ -38,21 +38,6 @@
    "furnished": false
   },
   {
-   "zpid": "42736493",
-   "address": "1627 NW 7th Ave",
-   "zip": "32603",
-   "price": 4600,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1750,
-   "type": "house",
-   "complex": false,
-   "lat": 29.657291,
-   "lng": -82.34412,
-   "url": "https://www.zillow.com/homedetails/1627-NW-7th-Ave-Gainesville-FL-32603/42736493_zpid/",
-   "furnished": true
-  },
-  {
    "zpid": "42735804",
    "address": "105 NW 12th Ter",
    "zip": "32601",
@@ -66,6 +51,21 @@
    "lng": -82.337364,
    "url": "https://www.zillow.com/homedetails/105-NW-12th-Ter-Gainesville-FL-32601/42735804_zpid/",
    "furnished": false
+  },
+  {
+   "zpid": "42736493",
+   "address": "1627 NW 7th Ave",
+   "zip": "32603",
+   "price": 4600,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1750,
+   "type": "house",
+   "complex": false,
+   "lat": 29.657291,
+   "lng": -82.34412,
+   "url": "https://www.zillow.com/homedetails/1627-NW-7th-Ave-Gainesville-FL-32603/42736493_zpid/",
+   "furnished": true
   },
   {
    "zpid": "103011762",
@@ -98,21 +98,6 @@
    "furnished": false
   },
   {
-   "zpid": "460628438",
-   "address": "420 NW 3rd Ave",
-   "zip": "32601",
-   "price": 6000,
-   "beds": 4,
-   "baths": 4,
-   "sqft": 1971,
-   "type": "house",
-   "complex": false,
-   "lat": 29.653913,
-   "lng": -82.32895,
-   "url": "https://www.zillow.com/homedetails/420-NW-3rd-Ave-Gainesville-FL-32601/460628438_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "466201581",
    "address": "394 SW 7th Pl",
    "zip": "32601",
@@ -125,6 +110,21 @@
    "lat": 29.645262,
    "lng": -82.32885,
    "url": "https://www.zillow.com/homedetails/394-SW-7th-Pl-Gainesville-FL-32601/466201581_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "460628438",
+   "address": "420 NW 3rd Ave",
+   "zip": "32601",
+   "price": 6000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1971,
+   "type": "house",
+   "complex": false,
+   "lat": 29.653913,
+   "lng": -82.32895,
+   "url": "https://www.zillow.com/homedetails/420-NW-3rd-Ave-Gainesville-FL-32601/460628438_zpid/",
    "furnished": false
   },
   {
@@ -218,6 +218,21 @@
    "furnished": false
   },
   {
+   "zpid": "2118436977",
+   "address": "313 NW 11th St",
+   "zip": "32601",
+   "price": 2800,
+   "beds": 4,
+   "baths": 1,
+   "sqft": null,
+   "type": "house",
+   "complex": false,
+   "lat": 29.654356,
+   "lng": -82.33585,
+   "url": "https://www.zillow.com/homedetails/313-NW-11th-St-Gainesville-FL-32601/2118436977_zpid/",
+   "furnished": false
+  },
+  {
    "zpid": "2066867451",
    "address": "640 SW 5th St",
    "zip": "32601",
@@ -236,7 +251,7 @@
    "zpid": "42736597",
    "address": "2015 NW 7th Pl",
    "zip": "32603",
-   "price": 5215,
+   "price": 5210,
    "beds": 4,
    "baths": 3,
    "sqft": 1980,
@@ -305,21 +320,6 @@
    "lat": 29.655716,
    "lng": -82.33601,
    "url": "https://www.zillow.com/homedetails/1095-NW-5th-Ave-Gainesville-FL-32601/465858154_zpid/",
-   "furnished": false
-  },
-  {
-   "zpid": "2118436977",
-   "address": "313 NW 11th St",
-   "zip": "32601",
-   "price": 2800,
-   "beds": 4,
-   "baths": 1,
-   "sqft": null,
-   "type": "house",
-   "complex": false,
-   "lat": 29.654356,
-   "lng": -82.33585,
-   "url": "https://www.zillow.com/homedetails/313-NW-11th-St-Gainesville-FL-32601/2118436977_zpid/",
    "furnished": false
   },
   {
@@ -956,7 +956,7 @@
    "zpid": "2103319997",
    "address": "926 SW 2nd Ave",
    "zip": "32601",
-   "price": 7089,
+   "price": 7223,
    "beds": 6,
    "baths": 3,
    "sqft": 2475,
