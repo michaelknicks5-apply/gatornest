@@ -1358,5 +1358,40 @@
   "id": "rc-915-nw-11th-ave",
   "address": "915 NW 11th Ave",
   "price": 1465
+ },
+ {
+  "t": "2026-12-03T23:45:16.247Z",
+  "type": "new",
+  "id": "zw-1328-nw-5th-ave-unit-3",
+  "address": "1328 NW 5th Ave #3",
+  "price": 4856
+ },
+ {
+  "t": "2026-12-03T23:45:16.247Z",
+  "type": "new",
+  "id": "zw-110-nw-7th-ter-unit-110",
+  "address": "110 NW 7th Ter #110",
+  "price": 3000
+ },
+ {
+  "t": "2026-12-03T23:45:16.247Z",
+  "type": "new",
+  "id": "zw-111-nw-26th-st",
+  "address": "111 NW 26th St",
+  "price": 3000
+ },
+ {
+  "t": "2026-12-03T23:45:16.247Z",
+  "type": "new",
+  "id": "zw-1205-nw-7th-ave-unit-1",
+  "address": "1205 NW 7th Ave #1",
+  "price": 5495
+ },
+ {
+  "t": "2026-12-03T23:45:16.247Z",
+  "type": "new",
+  "id": "zw-1326-nw-5th-ave",
+  "address": "1326 NW 5th Ave",
+  "price": 6020
  }
 ]
