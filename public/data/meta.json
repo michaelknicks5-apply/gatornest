@@ -12,11 +12,11 @@
   "day": "2026-12-04",
   "directions": 150
  },
- "lastRun": "2026-12-04T12:44:42.179Z",
+ "lastRun": "2026-12-04T17:58:26.167Z",
  "lastFetch": "2026-12-04T08:37:42.038Z",
  "counts": {
   "active": 236,
-  "gone": 36
+  "gone": 35
  },
  "sources": {
   "rentcast": {

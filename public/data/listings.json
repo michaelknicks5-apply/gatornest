@@ -32593,6 +32593,11 @@
     "label": "high",
     "why": "$4,196 is 50% above about $2,800 for similar 4-bed listings.",
     "comps": 226
+   },
+   "flood": {
+    "zone": "X",
+    "subtype": "AREA OF MINIMAL FLOOD HAZARD",
+    "highRisk": false
    }
   }
  },
@@ -33100,6 +33105,11 @@
     "label": "high",
     "why": "$3,916 is 40% above about $2,800 for similar 4-bed listings.",
     "comps": 226
+   },
+   "flood": {
+    "zone": "X",
+    "subtype": "AREA OF MINIMAL FLOOD HAZARD",
+    "highRisk": false
    }
   }
  },
@@ -43483,181 +43493,6 @@
      "name": "Xerographic Copy Center",
      "mi": 0.28
     }
-   }
-  }
- },
- {
-  "id": "zw-1079-sw-11th-ter",
-  "key": "1079 sw 11th ter",
-  "source": "zillow",
-  "sourceId": "42736740",
-  "address": "1079 SW 11th Ter",
-  "city": "Gainesville",
-  "state": "FL",
-  "zip": "32601",
-  "lat": 29.640764,
-  "lng": -82.336655,
-  "price": 3400,
-  "beds": 4,
-  "baths": 3,
-  "sqft": 2269,
-  "type": "house",
-  "complex": false,
-  "yearBuilt": null,
-  "listedDate": null,
-  "details": {
-   "furnished": false,
-   "pets": null,
-   "dogs": null,
-   "parking": null,
-   "washerDryer": null,
-   "centralAC": null,
-   "dishwasher": null,
-   "yard": null,
-   "pool": null,
-   "utilitiesIncluded": null,
-   "internetIncluded": null,
-   "availableDate": null,
-   "leaseMonths": null,
-   "deposit": null
-  },
-  "description": null,
-  "photos": [],
-  "contact": null,
-  "url": "https://www.zillow.com/homedetails/1079-SW-11th-Ter-Gainesville-FL-32601/42736740_zpid/",
-  "imported": true,
-  "status": "gone",
-  "goneSince": "2026-11-20T12:45:16.375Z",
-  "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-11-19T23:44:51.000Z",
-  "priceHistory": [
-   {
-    "date": "2026-11-15T00:25:40.330Z",
-    "price": 3400
-   }
-  ],
-  "enrich": {
-   "travel": {
-    "deltachi": {
-     "mi": 1.27,
-     "walk": {
-      "min": 31,
-      "mi": 1.6
-     },
-     "bike": {
-      "min": 9,
-      "mi": 1.65
-     },
-     "drive": {
-      "min": 8,
-      "mi": 2.06
-     }
-    },
-    "midtown": {
-     "mi": 1.02,
-     "walk": {
-      "min": 26,
-      "mi": 1.36
-     },
-     "bike": {
-      "min": 8,
-      "mi": 1.46
-     },
-     "drive": {
-      "min": 6,
-      "mi": 1.46
-     }
-    },
-    "cove": {
-     "mi": 1.44,
-     "walk": {
-      "min": 39,
-      "mi": 2.01
-     },
-     "bike": {
-      "min": 11,
-      "mi": 1.99
-     },
-     "drive": {
-      "min": 9,
-      "mi": 2.23
-     }
-    },
-    "bostick": {
-     "mi": 1.83,
-     "walk": {
-      "min": 45,
-      "mi": 2.35
-     },
-     "bike": {
-      "min": 13,
-      "mi": 2.41
-     },
-     "drive": {
-      "min": 10,
-      "mi": 2.68
-     }
-    },
-    "marston": {
-     "mi": 0.66,
-     "walk": {
-      "min": 18,
-      "mi": 0.94
-     },
-     "bike": {
-      "min": 5,
-      "mi": 0.97
-     },
-     "drive": {
-      "min": 4,
-      "mi": 0.97
-     }
-    },
-    "macdintons": {
-     "mi": 0.98,
-     "walk": {
-      "min": 26,
-      "mi": 1.32
-     },
-     "bike": {
-      "min": 8,
-      "mi": 1.42
-     },
-     "drive": {
-      "min": 6,
-      "mi": 1.42
-     }
-    }
-   },
-   "nearby": {
-    "publix": {
-     "name": "Publix",
-     "mi": 0.89
-    },
-    "gym": {
-     "name": "Orangetheory Fitness",
-     "mi": 0.83
-    },
-    "gas": {
-     "name": "bp",
-     "mi": 0.52
-    },
-    "bus": {
-     "name": "Parkside II Apartments",
-     "mi": 0.16
-    }
-   },
-   "flood": {
-    "zone": "X",
-    "subtype": "AREA OF MINIMAL FLOOD HAZARD",
-    "highRisk": false
-   },
-   "deal": {
-    "estRent": 2800,
-    "pct": -0.214,
-    "label": "high",
-    "why": "$3,400 is 21% above about $2,800 for similar 4-bed listings.",
-    "comps": 227
    }
   }
  },
