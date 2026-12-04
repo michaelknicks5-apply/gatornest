@@ -1393,5 +1393,61 @@
   "id": "zw-1326-nw-5th-ave",
   "address": "1326 NW 5th Ave",
   "price": 6020
+ },
+ {
+  "t": "2026-12-04T08:37:42.038Z",
+  "type": "back",
+  "id": "rc-4344-nw-25th-ter",
+  "address": "4344 NW 25th Ter",
+  "price": 1900
+ },
+ {
+  "t": "2026-12-04T08:37:42.038Z",
+  "type": "new",
+  "id": "rc-1642-nw-34th-ave",
+  "address": "1642 NW 34th Ave",
+  "price": 2250
+ },
+ {
+  "t": "2026-12-04T08:37:42.038Z",
+  "type": "new",
+  "id": "rc-1852-nw-34th-st-unit-24",
+  "address": "1852 NW 34th St #24",
+  "price": 3200
+ },
+ {
+  "t": "2026-12-04T08:37:42.038Z",
+  "type": "gone",
+  "id": "rc-1810-nw-23rd-blvd-unit-179",
+  "address": "1810 NW 23rd Blvd #179",
+  "price": 1600
+ },
+ {
+  "t": "2026-12-04T08:37:42.038Z",
+  "type": "gone",
+  "id": "rc-3330-nw-27th-ave",
+  "address": "3330 NW 27th Ave",
+  "price": 2200
+ },
+ {
+  "t": "2026-12-04T08:37:42.038Z",
+  "type": "gone",
+  "id": "rc-5124-sw-48th-ln",
+  "address": "5124 SW 48th Ln",
+  "price": 1900
+ },
+ {
+  "t": "2026-12-04T08:37:42.038Z",
+  "type": "gone",
+  "id": "rc-615-nw-15th-st",
+  "address": "615 NW 15th St",
+  "price": 2000
+ },
+ {
+  "t": "2026-12-04T08:37:42.038Z",
+  "type": "gone",
+  "id": "rc-6737-sw-13th-ln",
+  "address": "6737 SW 13th Ln",
+  "price": 2600
  }
 ]
