@@ -1463,5 +1463,48 @@
   "id": "zw-1211-nw-7th-ave",
   "address": "1211 NW 7th Ave",
   "price": 3916
+ },
+ {
+  "t": "2026-12-04T23:44:50.821Z",
+  "type": "price",
+  "id": "zw-801-nw-4th-pl",
+  "address": "801 NW 4th Pl",
+  "from": 3950,
+  "price": 3800
+ },
+ {
+  "t": "2026-12-04T23:44:50.821Z",
+  "type": "new",
+  "id": "zw-212-nw-21st-st",
+  "address": "212 NW 21st St",
+  "price": 4000
+ },
+ {
+  "t": "2026-12-04T23:44:50.821Z",
+  "type": "new",
+  "id": "zw-818-nw-21st-st",
+  "address": "818 NW 21st St",
+  "price": 5250
+ },
+ {
+  "t": "2026-12-04T23:44:50.821Z",
+  "type": "back",
+  "id": "zw-114-sw-32nd-st",
+  "address": "114 SW 32nd St",
+  "price": 3000
+ },
+ {
+  "t": "2026-12-04T23:44:50.821Z",
+  "type": "gone",
+  "id": "zw-2635-nw-2nd-ave",
+  "address": "2635 NW 2nd Ave",
+  "price": 5000
+ },
+ {
+  "t": "2026-12-04T23:44:50.821Z",
+  "type": "gone",
+  "id": "zw-835-sw-9th-st",
+  "address": "835 SW 9th St",
+  "price": 2900
  }
 ]
