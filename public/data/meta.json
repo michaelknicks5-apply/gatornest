@@ -6,25 +6,24 @@
   "lastFetch": "2026-12-04T08:37:42.038Z",
   "lastPages": 1,
   "budget": 45,
-  "nextFetch": null
+  "nextFetch": "2026-12-04T20:49:36.035Z"
  },
  "ors": {
   "day": "2026-12-04",
-  "directions": 144
+  "directions": 150
  },
- "lastRun": "2026-12-04T08:37:42.038Z",
+ "lastRun": "2026-12-04T12:44:42.179Z",
  "lastFetch": "2026-12-04T08:37:42.038Z",
  "counts": {
-  "active": 234,
+  "active": 236,
   "gone": 36
  },
  "sources": {
   "rentcast": {
-   "count": 206,
-   "requests": 1
+   "skipped": true
   },
   "zillow": {
-   "count": 80,
+   "count": 82,
    "requests": 0
   },
   "manual": {
