@@ -1602,5 +1602,12 @@
   "address": "926 SW 2nd Ave",
   "from": 7103,
   "price": 7416
+ },
+ {
+  "t": "2026-12-05T23:44:50.868Z",
+  "type": "gone",
+  "id": "zw-818-nw-21st-st",
+  "address": "818 NW 21st St",
+  "price": 5250
  }
 ]
