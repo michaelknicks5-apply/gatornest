@@ -1506,5 +1506,101 @@
   "id": "zw-835-sw-9th-st",
   "address": "835 SW 9th St",
   "price": 2900
+ },
+ {
+  "t": "2026-12-05T12:44:49.750Z",
+  "type": "new",
+  "id": "rc-1122-ne-22nd-ave",
+  "address": "1122 NE 22nd Ave",
+  "price": 1450
+ },
+ {
+  "t": "2026-12-05T12:44:49.750Z",
+  "type": "price",
+  "id": "rc-100-castle-dr",
+  "address": "100 Castle Dr",
+  "from": 1299,
+  "price": 1339
+ },
+ {
+  "t": "2026-12-05T12:44:49.750Z",
+  "type": "price",
+  "id": "rc-2410-nw-54th-ter",
+  "address": "2410 NW 54th Ter",
+  "from": 2700,
+  "price": 2600
+ },
+ {
+  "t": "2026-12-05T12:44:49.750Z",
+  "type": "price",
+  "id": "rc-2777-sw-archer-rd",
+  "address": "2777 SW Archer Rd",
+  "from": 649,
+  "price": 624
+ },
+ {
+  "t": "2026-12-05T12:44:49.750Z",
+  "type": "new",
+  "id": "rc-321-nw-26th-st",
+  "address": "321 NW 26th St",
+  "price": 2600
+ },
+ {
+  "t": "2026-12-05T12:44:49.750Z",
+  "type": "new",
+  "id": "rc-1719-nw-6th-ave",
+  "address": "1719 NW 6th Ave",
+  "price": 2400
+ },
+ {
+  "t": "2026-12-05T12:44:49.750Z",
+  "type": "new",
+  "id": "rc-6519-w-newberry-rd-unit-910",
+  "address": "6519 W Newberry Rd #910",
+  "price": 1700
+ },
+ {
+  "t": "2026-12-05T12:44:49.750Z",
+  "type": "gone",
+  "id": "rc-1324-nw-16th-ave-unit-40",
+  "address": "1324 NW 16th Ave #40",
+  "price": 1450
+ },
+ {
+  "t": "2026-12-05T12:44:49.750Z",
+  "type": "gone",
+  "id": "rc-2707-nw-4th-ave",
+  "address": "2707 NW 4th Ave",
+  "price": 2775
+ },
+ {
+  "t": "2026-12-05T12:44:49.750Z",
+  "type": "gone",
+  "id": "rc-6519-w-newberry-rd-unit-912",
+  "address": "6519 W Newberry Rd #912",
+  "price": 1350
+ },
+ {
+  "t": "2026-12-05T12:44:49.750Z",
+  "type": "gone",
+  "id": "rc-914-sw-8th-ave-unit-51",
+  "address": "914 SW 8th Ave #51",
+  "price": 660
+ },
+ {
+  "t": "2026-12-05T12:44:49.750Z",
+  "type": "price",
+  "id": "zw-318-sw-27th-st",
+  "address": "318 SW 27th St",
+  "from": 5640,
+  "price": 5354
+ },
+ {
+  "t": "2026-12-05T12:44:49.750Z",
+  "type": "price",
+  "id": "zw-926-sw-2nd-ave",
+  "address": "926 SW 2nd Ave",
+  "from": 7103,
+  "price": 7416
  }
 ]

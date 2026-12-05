@@ -10,10 +10,10 @@
   "zip": "32607",
   "lat": 29.649067,
   "lng": -82.413006,
-  "price": 1299,
+  "price": 1339,
   "beds": 3,
   "baths": 2,
-  "sqft": 952,
+  "sqft": 980,
   "type": "apartment",
   "complex": true,
   "yearBuilt": null,
@@ -41,11 +41,15 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-23T09:05:35.582Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-23T09:05:35.582Z",
     "price": 1299
+   },
+   {
+    "date": "2026-12-05T12:44:49.750Z",
+    "price": 1339
    }
   ],
   "enrich": {
@@ -166,9 +170,9 @@
    },
    "deal": {
     "estRent": 2000,
-    "pct": 0.351,
+    "pct": 0.331,
     "label": "good",
-    "why": "$1,299 is 35% below about $2,000 for similar 3-bed listings.",
+    "why": "$1,339 is 33% below about $2,000 for similar 3-bed listings.",
     "comps": 207
    }
   }
@@ -221,7 +225,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T10:53:48.092Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-12-02T10:53:48.092Z",
@@ -303,7 +307,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-03-12T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -482,7 +486,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -614,7 +618,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/1022-NW-4th-Ave-Gainesville-FL-32601/42735774_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-1041-ne-20th-pl",
@@ -664,7 +668,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-11T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -838,7 +842,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-03T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -1018,7 +1022,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-04T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -1192,7 +1196,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-12T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -1366,7 +1370,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -1498,7 +1502,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/1095-NW-5th-Ave-Gainesville-FL-32601/465858154_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-1102-nw-3rd-ave-unit-2",
@@ -1542,7 +1546,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-21T12:46:05.211Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-21T12:46:05.211Z",
@@ -1722,7 +1726,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-20T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -1896,7 +1900,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -2029,6 +2033,88 @@
   }
  },
  {
+  "id": "rc-1122-ne-22nd-ave",
+  "key": "1122 ne 22nd ave",
+  "source": "rentcast",
+  "sourceId": "1122-Ne-22nd-Ave,-Gainesville,-FL-32609",
+  "address": "1122 NE 22nd Ave",
+  "city": "Gainesville",
+  "state": "FL",
+  "zip": "32609",
+  "lat": 29.673261,
+  "lng": -82.311044,
+  "price": 1450,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1064,
+  "type": "house",
+  "complex": false,
+  "yearBuilt": null,
+  "listedDate": "2026-12-05T00:00:00.000Z",
+  "details": {
+   "furnished": null,
+   "pets": null,
+   "dogs": null,
+   "parking": null,
+   "washerDryer": null,
+   "centralAC": null,
+   "dishwasher": null,
+   "yard": null,
+   "pool": null,
+   "utilitiesIncluded": null,
+   "internetIncluded": null,
+   "availableDate": null,
+   "leaseMonths": null,
+   "deposit": null
+  },
+  "description": null,
+  "photos": [],
+  "contact": null,
+  "url": null,
+  "status": "active",
+  "goneSince": null,
+  "firstSeen": "2026-12-05T12:44:49.750Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
+  "priceHistory": [
+   {
+    "date": "2026-12-05T12:44:49.750Z",
+    "price": 1450
+   }
+  ],
+  "enrich": {
+   "nearby": {
+    "publix": {
+     "name": "Publix",
+     "mi": 1.09
+    },
+    "gym": {
+     "name": "The Ark School of Fitness",
+     "mi": 1.44
+    },
+    "gas": {
+     "name": "Gas station",
+     "mi": 0.62
+    },
+    "bus": {
+     "name": "Smokey Bear Park Southbound",
+     "mi": 0.32
+    }
+   },
+   "flood": {
+    "zone": "X",
+    "subtype": "AREA OF MINIMAL FLOOD HAZARD",
+    "highRisk": false
+   },
+   "deal": {
+    "estRent": 2000,
+    "pct": 0.275,
+    "label": "good",
+    "why": "$1,450 is 28% below about $2,000 for similar 3-bed listings.",
+    "comps": 207
+   }
+  }
+ },
+ {
   "id": "rc-1142-sw-9th-rd-unit-303",
   "key": "1142 sw 9th rd unit 303",
   "source": "rentcast",
@@ -2070,7 +2156,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-03T12:45:11.712Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-12-03T12:45:11.712Z",
@@ -2152,7 +2238,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-27T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -2332,7 +2418,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-19T21:34:32.817Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-19T21:34:32.817Z",
@@ -2506,7 +2592,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-22T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -2638,7 +2724,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/1205-NW-9th-Ave-Gainesville-FL-32601/2100315567_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-1212-nw-4th-ave",
@@ -2682,7 +2768,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-03T12:45:11.712Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-12-03T12:45:11.712Z",
@@ -2764,7 +2850,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-07-06T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -2944,7 +3030,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T10:53:48.092Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-12-02T10:53:48.092Z",
@@ -3026,7 +3112,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-23T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -3200,7 +3286,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -3374,7 +3460,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-03T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -3554,7 +3640,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-02T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -3687,88 +3773,6 @@
   }
  },
  {
-  "id": "rc-1324-nw-16th-ave-unit-40",
-  "key": "1324 nw 16th ave unit 40",
-  "source": "rentcast",
-  "sourceId": "1324-Nw-16th-Ave,-Apt-40,-Gainesville,-FL-32605",
-  "address": "1324 NW 16th Ave #40",
-  "city": "Gainesville",
-  "state": "FL",
-  "zip": "32605",
-  "lat": 29.667723,
-  "lng": -82.340683,
-  "price": 1450,
-  "beds": 3,
-  "baths": 2,
-  "sqft": 1300,
-  "type": "apartment",
-  "complex": true,
-  "yearBuilt": null,
-  "listedDate": "2026-11-25T00:00:00.000Z",
-  "details": {
-   "furnished": null,
-   "pets": null,
-   "dogs": null,
-   "parking": null,
-   "washerDryer": null,
-   "centralAC": null,
-   "dishwasher": null,
-   "yard": null,
-   "pool": null,
-   "utilitiesIncluded": null,
-   "internetIncluded": null,
-   "availableDate": null,
-   "leaseMonths": null,
-   "deposit": null
-  },
-  "description": null,
-  "photos": [],
-  "contact": null,
-  "url": null,
-  "status": "active",
-  "goneSince": null,
-  "firstSeen": "2026-11-27T18:59:16.839Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
-  "priceHistory": [
-   {
-    "date": "2026-11-27T18:59:16.839Z",
-    "price": 1450
-   }
-  ],
-  "enrich": {
-   "nearby": {
-    "publix": {
-     "name": "Publix",
-     "mi": 0.93
-    },
-    "gym": {
-     "name": "Planet Fitness",
-     "mi": 0.41
-    },
-    "gas": {
-     "name": "Marathon",
-     "mi": 0.09
-    },
-    "bus": {
-     "name": "Georgetown Apartments",
-     "mi": 0.06
-    }
-   },
-   "flood": {
-    "zone": "X",
-    "subtype": "AREA OF MINIMAL FLOOD HAZARD",
-    "highRisk": false
-   },
-   "deal": {
-    "estRent": 2000,
-    "pct": 0.275,
-    "label": "good",
-    "why": "$1,450 is 28% below about $2,000 for similar 3-bed listings.",
-    "comps": 207
-   }
-  }
- },
- {
   "id": "rc-1324-nw-16th-ave-unit-60",
   "key": "1324 nw 16th ave unit 60",
   "source": "rentcast",
@@ -3810,7 +3814,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-01T12:45:26.754Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-12-01T12:45:26.754Z",
@@ -3892,7 +3896,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-10T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -4072,7 +4076,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-31T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -4252,7 +4256,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-06-10T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -4384,7 +4388,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/1410-NW-7th-Rd-Gainesville-FL-32603/42736359_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-1422-ne-16th-pl",
@@ -4434,7 +4438,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-11T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -4614,7 +4618,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-14T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -4794,7 +4798,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-01T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -4968,7 +4972,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-21T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -5148,7 +5152,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-06T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -5328,7 +5332,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-08T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -5508,7 +5512,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-09T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -5688,7 +5692,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-04T08:37:42.038Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-12-04T08:37:42.038Z",
@@ -5724,6 +5728,94 @@
     "pct": -0.125,
     "label": "high",
     "why": "$2,250 is 13% above about $2,000 for similar 3-bed listings.",
+    "comps": 207
+   }
+  }
+ },
+ {
+  "id": "rc-1719-nw-6th-ave",
+  "key": "1719 nw 6th ave",
+  "source": "rentcast",
+  "sourceId": "1719-Nw-6th-Ave,-Gainesville,-FL-32603",
+  "address": "1719 NW 6th Ave",
+  "city": "Gainesville",
+  "state": "FL",
+  "zip": "32603",
+  "lat": 29.656424,
+  "lng": -82.345344,
+  "price": 2400,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1187,
+  "type": "house",
+  "complex": false,
+  "yearBuilt": 1941,
+  "listedDate": "2026-12-04T00:00:00.000Z",
+  "details": {
+   "furnished": null,
+   "pets": null,
+   "dogs": null,
+   "parking": null,
+   "washerDryer": null,
+   "centralAC": null,
+   "dishwasher": null,
+   "yard": null,
+   "pool": null,
+   "utilitiesIncluded": null,
+   "internetIncluded": null,
+   "availableDate": null,
+   "leaseMonths": null,
+   "deposit": null
+  },
+  "description": null,
+  "photos": [],
+  "contact": {
+   "name": "Connor Williams",
+   "office": "CORNERSTONE MANAGEMENT SERVICES",
+   "phone": "3527270936",
+   "email": "connor@broxsonrealty.com",
+   "website": null
+  },
+  "url": null,
+  "status": "active",
+  "goneSince": null,
+  "firstSeen": "2026-12-05T12:44:49.750Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
+  "priceHistory": [
+   {
+    "date": "2026-12-05T12:44:49.750Z",
+    "price": 2400
+   }
+  ],
+  "enrich": {
+   "nearby": {
+    "publix": {
+     "name": "Publix",
+     "mi": 0.44
+    },
+    "gym": {
+     "name": "Student Recreation & Fitness Center",
+     "mi": 0.44
+    },
+    "gas": {
+     "name": "GATE",
+     "mi": 0.33
+    },
+    "bus": {
+     "name": "Northwest 17th Street @ Northwest 5th Avenue",
+     "mi": 0.05
+    }
+   },
+   "flood": {
+    "zone": "X",
+    "subtype": "AREA OF MINIMAL FLOOD HAZARD",
+    "highRisk": false
+   },
+   "deal": {
+    "estRent": 2000,
+    "pct": -0.2,
+    "label": "high",
+    "why": "$2,400 is 20% above about $2,000 for similar 3-bed listings.",
     "comps": 207
    }
   }
@@ -5770,7 +5862,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2023-09-04T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -5944,7 +6036,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2025-10-28T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -6118,7 +6210,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-01T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -6296,7 +6388,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-04T08:37:42.038Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-12-04T08:37:42.038Z",
@@ -6384,7 +6476,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-06-08T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -6558,7 +6650,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2025-02-03T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -6732,7 +6824,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-18T04:21:51.587Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-18T04:21:51.587Z",
@@ -6912,7 +7004,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-01T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -7092,7 +7184,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-17T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -7272,7 +7364,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-03-24T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -7408,7 +7500,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/204-NW-3rd-St-Gainesville-FL-32601/2075698090_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-206-se-21st-ter-unit-1",
@@ -7458,7 +7550,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-25T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -7638,7 +7730,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-25T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -7818,7 +7910,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-25T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -7998,7 +8090,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-24T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -8178,7 +8270,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-25T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -8358,7 +8450,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-25T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -8538,7 +8630,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-25T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -8718,7 +8810,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-25T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -8898,7 +8990,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-07T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -9030,7 +9122,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/2110-NW-54th-Ter-Gainesville-FL-32605/42713354_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-224-nw-13th-ave",
@@ -9074,7 +9166,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -9206,7 +9298,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/224-NW-13th-Ave-Gainesville-FL-32601/42731388_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-2245-nw-16th-ter",
@@ -9250,7 +9342,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-21T12:46:05.211Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-21T12:46:05.211Z",
@@ -9424,7 +9516,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-10T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -9556,7 +9648,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/2253-SW-41st-Ln-Gainesville-FL-32608/42724297_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-2360-sw-archer-entire-rd-unit-1012",
@@ -9600,7 +9692,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-10T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -9774,7 +9866,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-22T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -9948,7 +10040,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-18T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -10128,7 +10220,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-18T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -10271,7 +10363,7 @@
   "zip": "32606",
   "lat": 29.675204,
   "lng": -82.401201,
-  "price": 2700,
+  "price": 2600,
   "beds": 3,
   "baths": 2,
   "sqft": 1675,
@@ -10299,20 +10391,24 @@
   "photos": [],
   "contact": {
    "name": "Jill Henry",
-   "office": "Coldwell Banker Realty",
+   "office": "COLDWELL BANKER REALTY",
    "phone": "4079213419",
    "email": "jillsellsseminole@gmail.com",
-   "website": "https://www.coldwellbankerhomes.com//fl/winter-park/office/winter-park/oid_1206/"
+   "website": "http://www.floridamoves.com/real_estate_office/496/florida/winter-park/winter-park.aspx"
   },
   "url": null,
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-06T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
     "price": 2700
+   },
+   {
+    "date": "2026-12-05T12:44:49.750Z",
+    "price": 2600
    }
   ],
   "enrich": {
@@ -10410,9 +10506,9 @@
    },
    "deal": {
     "estRent": 2000,
-    "pct": -0.35,
+    "pct": -0.3,
     "label": "high",
-    "why": "$2,700 is 35% above about $2,000 for similar 3-bed listings.",
+    "why": "$2,600 is 30% above about $2,000 for similar 3-bed listings.",
     "comps": 207
    },
    "nearby": {
@@ -10482,7 +10578,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2024-06-11T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -10660,7 +10756,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-18T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -10840,7 +10936,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-08T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -11014,7 +11110,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-18T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -11188,7 +11284,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2024-04-15T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -11375,7 +11471,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-12T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -11550,7 +11646,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-07T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -11687,186 +11783,6 @@
   }
  },
  {
-  "id": "rc-2707-nw-4th-ave",
-  "key": "2707 nw 4th ave",
-  "source": "rentcast",
-  "sourceId": "2707-Nw-4th-Ave,-Gainesville,-FL-32607",
-  "address": "2707 NW 4th Ave",
-  "city": "Gainesville",
-  "state": "FL",
-  "zip": "32607",
-  "lat": 29.654533,
-  "lng": -82.363092,
-  "price": 2775,
-  "beds": 4,
-  "baths": 2,
-  "sqft": 1530,
-  "type": "house",
-  "complex": false,
-  "yearBuilt": 1950,
-  "listedDate": "2026-03-24T00:00:00.000Z",
-  "details": {
-   "furnished": null,
-   "pets": null,
-   "dogs": null,
-   "parking": null,
-   "washerDryer": null,
-   "centralAC": null,
-   "dishwasher": null,
-   "yard": null,
-   "pool": null,
-   "utilitiesIncluded": null,
-   "internetIncluded": null,
-   "availableDate": null,
-   "leaseMonths": null,
-   "deposit": null
-  },
-  "description": null,
-  "photos": [],
-  "contact": {
-   "name": "Connor Williams",
-   "office": "CORNERSTONE MANAGEMENT SERVICES",
-   "phone": "3527270936",
-   "email": "connor@broxsonrealty.com",
-   "website": null
-  },
-  "url": null,
-  "status": "active",
-  "goneSince": null,
-  "firstSeen": "2026-03-24T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
-  "priceHistory": [
-   {
-    "date": "2026-11-13T22:26:26.256Z",
-    "price": 2775
-   }
-  ],
-  "enrich": {
-   "travel": {
-    "deltachi": {
-     "mi": 0.69,
-     "walk": {
-      "min": 18,
-      "mi": 0.91
-     },
-     "bike": {
-      "min": 6,
-      "mi": 1.08
-     },
-     "drive": {
-      "min": 5,
-      "mi": 1.1
-     }
-    },
-    "midtown": {
-     "mi": 1.07,
-     "walk": {
-      "min": 25,
-      "mi": 1.3
-     },
-     "bike": {
-      "min": 8,
-      "mi": 1.51
-     },
-     "drive": {
-      "min": 5,
-      "mi": 1.32
-     }
-    },
-    "cove": {
-     "mi": 0.41,
-     "walk": {
-      "min": 11,
-      "mi": 0.56
-     },
-     "bike": {
-      "min": 3,
-      "mi": 0.56
-     },
-     "drive": {
-      "min": 2,
-      "mi": 0.57
-     }
-    },
-    "bostick": {
-     "mi": 0.34,
-     "walk": {
-      "min": 12,
-      "mi": 0.61
-     },
-     "bike": {
-      "min": 3,
-      "mi": 0.61
-     },
-     "drive": {
-      "min": 3,
-      "mi": 0.74
-     }
-    },
-    "marston": {
-     "mi": 1.24,
-     "walk": {
-      "min": 30,
-      "mi": 1.56
-     },
-     "bike": {
-      "min": 9,
-      "mi": 1.75
-     },
-     "drive": {
-      "min": 6,
-      "mi": 1.61
-     }
-    },
-    "macdintons": {
-     "mi": 1.06,
-     "walk": {
-      "min": 24,
-      "mi": 1.24
-     },
-     "bike": {
-      "min": 8,
-      "mi": 1.47
-     },
-     "drive": {
-      "min": 5,
-      "mi": 1.26
-     }
-    }
-   },
-   "flood": {
-    "zone": "X",
-    "subtype": "AREA OF MINIMAL FLOOD HAZARD",
-    "highRisk": false
-   },
-   "deal": {
-    "estRent": 2800,
-    "pct": 0.009,
-    "label": "fair",
-    "why": "$2,775 is in line with about $2,800 for similar 4-bed listings.",
-    "comps": 228
-   },
-   "nearby": {
-    "publix": {
-     "name": "Publix",
-     "mi": 0.55
-    },
-    "gym": {
-     "name": "Student Recreation & Fitness Center",
-     "mi": 1.03
-    },
-    "gas": {
-     "name": "Facilities Services Motor Pool",
-     "mi": 0.86
-    },
-    "bus": {
-     "name": "Bus stop",
-     "mi": 0.18
-    }
-   }
-  }
- },
- {
   "id": "rc-2710-w-university-ave",
   "key": "2710 w university ave",
   "source": "rentcast",
@@ -11908,7 +11824,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-07T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -12022,7 +11938,7 @@
     "pct": -0.151,
     "label": "high",
     "why": "$4,749 is 15% above about $4,125 for similar 5-bed listings.",
-    "comps": 111
+    "comps": 109
    },
    "nearby": {
     "publix": {
@@ -12044,7 +11960,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/2710-W-University-Ave-Gainesville-FL-32607/463021026_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-2735-sw-35th-pl-unit-107",
@@ -12088,7 +12004,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-30T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -12268,7 +12184,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-07-02T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -12448,7 +12364,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-01T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -12591,7 +12507,7 @@
   "zip": "32608",
   "lat": 29.629224,
   "lng": -82.364393,
-  "price": 649,
+  "price": 624,
   "beds": 3,
   "baths": 3,
   "sqft": 1371,
@@ -12622,11 +12538,15 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-19T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
     "price": 649
+   },
+   {
+    "date": "2026-12-05T12:44:49.750Z",
+    "price": 624
    }
   ],
   "enrich": {
@@ -12724,9 +12644,9 @@
    },
    "deal": {
     "estRent": 2000,
-    "pct": 0.676,
+    "pct": 0.688,
     "label": "good",
-    "why": "$649 is 68% below about $2,000 for similar 3-bed listings.",
+    "why": "$624 is 69% below about $2,000 for similar 3-bed listings.",
     "comps": 207
    },
    "nearby": {
@@ -12797,7 +12717,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-24T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -12975,7 +12895,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2025-01-29T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -13155,7 +13075,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-02-05T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -13335,7 +13255,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T10:53:48.092Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-12-02T10:53:48.092Z",
@@ -13423,7 +13343,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-21T12:46:05.211Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-21T12:46:05.211Z",
@@ -13603,7 +13523,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-11T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -13777,7 +13697,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -13909,7 +13829,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/313-NW-11th-St-Gainesville-FL-32601/2118436977_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-313-nw-34th-dr",
@@ -13959,7 +13879,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-12T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -14133,7 +14053,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T10:53:48.092Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-12-02T10:53:48.092Z",
@@ -14221,7 +14141,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-06T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -14354,6 +14274,94 @@
   }
  },
  {
+  "id": "rc-321-nw-26th-st",
+  "key": "321 nw 26th st",
+  "source": "rentcast",
+  "sourceId": "321-Nw-26th-St,-Gainesville,-FL-32607",
+  "address": "321 NW 26th St",
+  "city": "Gainesville",
+  "state": "FL",
+  "zip": "32607",
+  "lat": 29.654813,
+  "lng": -82.361218,
+  "price": 2600,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1350,
+  "type": "house",
+  "complex": false,
+  "yearBuilt": 1944,
+  "listedDate": "2026-12-04T00:00:00.000Z",
+  "details": {
+   "furnished": null,
+   "pets": null,
+   "dogs": null,
+   "parking": null,
+   "washerDryer": null,
+   "centralAC": null,
+   "dishwasher": null,
+   "yard": null,
+   "pool": null,
+   "utilitiesIncluded": null,
+   "internetIncluded": null,
+   "availableDate": null,
+   "leaseMonths": null,
+   "deposit": null
+  },
+  "description": null,
+  "photos": [],
+  "contact": {
+   "name": "Connor Williams",
+   "office": "CORNERSTONE MANAGEMENT SERVICES",
+   "phone": "3527270936",
+   "email": "connor@broxsonrealty.com",
+   "website": null
+  },
+  "url": null,
+  "status": "active",
+  "goneSince": null,
+  "firstSeen": "2026-12-05T12:44:49.750Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
+  "priceHistory": [
+   {
+    "date": "2026-12-05T12:44:49.750Z",
+    "price": 2600
+   }
+  ],
+  "enrich": {
+   "nearby": {
+    "publix": {
+     "name": "Publix",
+     "mi": 0.66
+    },
+    "gym": {
+     "name": "Student Recreation & Fitness Center",
+     "mi": 0.93
+    },
+    "gas": {
+     "name": "Facilities Services Motor Pool",
+     "mi": 0.92
+    },
+    "bus": {
+     "name": "Bus stop",
+     "mi": 0.23
+    }
+   },
+   "flood": {
+    "zone": "X",
+    "subtype": "AREA OF MINIMAL FLOOD HAZARD",
+    "highRisk": false
+   },
+   "deal": {
+    "estRent": 2000,
+    "pct": -0.3,
+    "label": "high",
+    "why": "$2,600 is 30% above about $2,000 for similar 3-bed listings.",
+    "comps": 207
+   }
+  }
+ },
+ {
   "id": "rc-3232-sw-42nd-pl",
   "key": "3232 sw 42nd pl",
   "source": "rentcast",
@@ -14395,7 +14403,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -14500,7 +14508,7 @@
     "pct": 0.176,
     "label": "good",
     "why": "$3,400 is 18% below about $4,125 for similar 5-bed listings.",
-    "comps": 111
+    "comps": 109
    },
    "nearby": {
     "publix": {
@@ -14527,7 +14535,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/3232-SW-42nd-Pl-Gainesville-FL-32608/42724561_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-3304-sw-49th-ter",
@@ -14577,7 +14585,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-07T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -14757,7 +14765,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-15T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -14931,7 +14939,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-19T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -15105,7 +15113,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2025-10-31T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -15279,7 +15287,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-03T12:45:11.712Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-12-03T12:45:11.712Z",
@@ -15368,7 +15376,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-12T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -15548,7 +15556,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-29T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -15722,7 +15730,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2025-11-07T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -15903,7 +15911,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-31T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -16077,7 +16085,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-18T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -16251,7 +16259,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -16425,7 +16433,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-19T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -16605,7 +16613,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-03-26T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -16741,7 +16749,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/3800-SW-20th-Ave-APT-501-Gainesville-FL-32607/58880085_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-3800-sw-20th-ave-unit-rms-4-204",
@@ -16791,7 +16799,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-06-03T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -16966,7 +16974,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -17098,7 +17106,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/390-SW-7th-Pl-Gainesville-FL-32601/466201582_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-3921-sw-34th-st-unit-105",
@@ -17142,7 +17150,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-07-14T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -17274,7 +17282,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/3921-SW-34th-St-APT-105-Gainesville-FL-32608/2091972270_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-3921-sw-34th-st-unit-301",
@@ -17324,7 +17332,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-06T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -17498,7 +17506,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-02-19T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -17673,7 +17681,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -17805,7 +17813,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/394-SW-7th-Pl-Gainesville-FL-32601/466201581_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-3951-sw-1st-ave",
@@ -17855,7 +17863,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-26T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -17987,7 +17995,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/3951-SW-1st-Ave-Gainesville-FL-32607/42716772_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-4000-sw-23rd-st-unit-1-106",
@@ -18037,7 +18045,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-03-15T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -18217,7 +18225,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-07-20T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -18408,7 +18416,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2025-09-09T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -18588,7 +18596,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-09T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -18762,7 +18770,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2024-08-28T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -18944,7 +18952,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-21T12:46:05.211Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-21T12:46:05.211Z",
@@ -19124,7 +19132,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-02-06T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -19298,7 +19306,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-30T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -19430,7 +19438,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/420-NW-3rd-Ave-Gainesville-FL-32601/460628438_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-4219-nw-30th-ter",
@@ -19480,7 +19488,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-07-27T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -19660,7 +19668,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-10T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -19834,7 +19842,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-26T05:04:22.973Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-26T05:04:22.973Z",
@@ -19922,7 +19930,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-05T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -20102,7 +20110,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-05-12T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -20286,7 +20294,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-26T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -20460,7 +20468,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-26T05:04:22.973Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-26T05:04:22.973Z",
@@ -20548,7 +20556,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-02T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -20722,7 +20730,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-03T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -20902,7 +20910,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-04T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -21082,7 +21090,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -21262,7 +21270,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-14T17:08:16.245Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-14T17:08:16.245Z",
@@ -21436,7 +21444,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-05T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -21610,7 +21618,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-14T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -21788,7 +21796,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-14T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -21966,7 +21974,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-06T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -22098,7 +22106,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/510-SW-5th-St-Gainesville-FL-32601/446260303_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-5116-nw-21st-dr",
@@ -22142,7 +22150,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2025-10-20T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -22326,7 +22334,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-08T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -22458,7 +22466,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/5147-SW-47th-Ln-Gainesville-FL-32608/338514813_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-516-sw-7th-pl",
@@ -22502,7 +22510,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-24T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -22634,7 +22642,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/516-SW-7th-Pl-Gainesville-FL-32601/460590188_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-5166-sw-48th-ln",
@@ -22684,7 +22692,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-22T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -22816,7 +22824,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/5166-SW-48th-Ln-Gainesville-FL-32608/2057827261_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-5179-nw-22nd-st",
@@ -22866,7 +22874,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-10T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -23040,7 +23048,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-06-11T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -23221,7 +23229,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-06T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -23326,7 +23334,7 @@
     "pct": -0.212,
     "label": "high",
     "why": "$5,000 is 21% above about $4,125 for similar 5-bed listings.",
-    "comps": 111
+    "comps": 109
    },
    "nearby": {
     "publix": {
@@ -23353,7 +23361,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/537-SW-6th-Pl-Gainesville-FL-32601/2067602658_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-541-ne-12th-ct",
@@ -23397,7 +23405,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-12T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -23581,7 +23589,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -23765,7 +23773,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-09T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -23945,7 +23953,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T10:53:48.092Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-12-02T10:53:48.092Z",
@@ -24033,7 +24041,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-01T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -24207,7 +24215,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -24405,7 +24413,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -24579,7 +24587,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -24753,7 +24761,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -24927,7 +24935,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -25101,7 +25109,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -25275,7 +25283,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -25385,7 +25393,7 @@
     "pct": 0.091,
     "label": "good",
     "why": "$3,750 is 9% below about $4,125 for similar 5-bed listings.",
-    "comps": 111
+    "comps": 109
    },
    "nearby": {
     "publix": {
@@ -25449,7 +25457,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -25554,7 +25562,7 @@
     "pct": 0.091,
     "label": "good",
     "why": "$3,750 is 9% below about $4,125 for similar 5-bed listings.",
-    "comps": 111
+    "comps": 109
    },
    "nearby": {
     "publix": {
@@ -25623,7 +25631,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -25733,7 +25741,7 @@
     "pct": 0.091,
     "label": "good",
     "why": "$3,750 is 9% below about $4,125 for similar 5-bed listings.",
-    "comps": 111
+    "comps": 109
    },
    "nearby": {
     "publix": {
@@ -25799,7 +25807,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -25973,7 +25981,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -26153,7 +26161,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-12T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -26327,7 +26335,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -26459,7 +26467,95 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/640-SW-5th-St-Gainesville-FL-32601/2066867451_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
+ },
+ {
+  "id": "rc-6519-w-newberry-rd-unit-910",
+  "key": "6519 w newberry rd unit 910",
+  "source": "rentcast",
+  "sourceId": "6519-W-Newberry-Rd,-Apt-910,-Gainesville,-FL-32605",
+  "address": "6519 W Newberry Rd #910",
+  "city": "Gainesville",
+  "state": "FL",
+  "zip": "32605",
+  "lat": 29.654745,
+  "lng": -82.412465,
+  "price": 1700,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1289,
+  "type": "condo",
+  "complex": false,
+  "yearBuilt": 1972,
+  "listedDate": "2026-12-04T00:00:00.000Z",
+  "details": {
+   "furnished": null,
+   "pets": null,
+   "dogs": null,
+   "parking": null,
+   "washerDryer": null,
+   "centralAC": null,
+   "dishwasher": null,
+   "yard": null,
+   "pool": null,
+   "utilitiesIncluded": null,
+   "internetIncluded": null,
+   "availableDate": null,
+   "leaseMonths": null,
+   "deposit": null
+  },
+  "description": null,
+  "photos": [],
+  "contact": {
+   "name": "Kristen Rabell And Rebecca Johnson",
+   "office": "KNR PROPERTY MANAGEMENT",
+   "phone": "3522759900",
+   "email": "info@buysellrabell.com",
+   "website": "www.buysellrabell.com"
+  },
+  "url": null,
+  "status": "active",
+  "goneSince": null,
+  "firstSeen": "2026-12-05T12:44:49.750Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
+  "priceHistory": [
+   {
+    "date": "2026-12-05T12:44:49.750Z",
+    "price": 1700
+   }
+  ],
+  "enrich": {
+   "nearby": {
+    "publix": {
+     "name": "Publix",
+     "mi": 0.99
+    },
+    "gym": {
+     "name": "Planet Fitness",
+     "mi": 0.21
+    },
+    "gas": {
+     "name": "Chevron",
+     "mi": 0.35
+    },
+    "bus": {
+     "name": "Oaks Mall",
+     "mi": 0.14
+    }
+   },
+   "flood": {
+    "zone": "X",
+    "subtype": "AREA OF MINIMAL FLOOD HAZARD",
+    "highRisk": false
+   },
+   "deal": {
+    "estRent": 2000,
+    "pct": 0.15,
+    "label": "good",
+    "why": "$1,700 is 15% below about $2,000 for similar 3-bed listings.",
+    "comps": 207
+   }
+  }
  },
  {
   "id": "rc-6519-w-newberry-rd-unit-911",
@@ -26509,7 +26605,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-11T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -26642,186 +26738,6 @@
   }
  },
  {
-  "id": "rc-6519-w-newberry-rd-unit-912",
-  "key": "6519 w newberry rd unit 912",
-  "source": "rentcast",
-  "sourceId": "6519-W-Newberry-Rd,-Apt-912,-Gainesville,-FL-32605",
-  "address": "6519 W Newberry Rd #912",
-  "city": "Gainesville",
-  "state": "FL",
-  "zip": "32605",
-  "lat": 29.654699,
-  "lng": -82.412466,
-  "price": 1350,
-  "beds": 3,
-  "baths": 2,
-  "sqft": 1289,
-  "type": "condo",
-  "complex": false,
-  "yearBuilt": 1972,
-  "listedDate": "2026-06-29T00:00:00.000Z",
-  "details": {
-   "furnished": null,
-   "pets": null,
-   "dogs": null,
-   "parking": null,
-   "washerDryer": null,
-   "centralAC": null,
-   "dishwasher": null,
-   "yard": null,
-   "pool": null,
-   "utilitiesIncluded": null,
-   "internetIncluded": null,
-   "availableDate": null,
-   "leaseMonths": null,
-   "deposit": null
-  },
-  "description": null,
-  "photos": [],
-  "contact": {
-   "name": "Dawn Johnson",
-   "office": "FIRST CHOICE REALTY OF N. FL",
-   "phone": "3525149508",
-   "email": "djohnsonrealty@aol.com",
-   "website": "http://www.firstchoicegainesville.com/"
-  },
-  "url": null,
-  "status": "active",
-  "goneSince": null,
-  "firstSeen": "2026-06-29T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
-  "priceHistory": [
-   {
-    "date": "2026-11-13T22:26:26.256Z",
-    "price": 1350
-   }
-  ],
-  "enrich": {
-   "travel": {
-    "deltachi": {
-     "mi": 3.39,
-     "walk": {
-      "min": 81,
-      "mi": 4.21
-     },
-     "bike": {
-      "min": 25,
-      "mi": 4.42
-     },
-     "drive": {
-      "min": 15,
-      "mi": 4.95
-     }
-    },
-    "midtown": {
-     "mi": 4.03,
-     "walk": {
-      "min": 91,
-      "mi": 4.73
-     },
-     "bike": {
-      "min": 28,
-      "mi": 5.05
-     },
-     "drive": {
-      "min": 16,
-      "mi": 5.16
-     }
-    },
-    "cove": {
-     "mi": 3.31,
-     "walk": {
-      "min": 77,
-      "mi": 3.98
-     },
-     "bike": {
-      "min": 23,
-      "mi": 4.04
-     },
-     "drive": {
-      "min": 13,
-      "mi": 4.42
-     }
-    },
-    "bostick": {
-     "mi": 2.86,
-     "walk": {
-      "min": 70,
-      "mi": 3.6
-     },
-     "bike": {
-      "min": 20,
-      "mi": 3.6
-     },
-     "drive": {
-      "min": 13,
-      "mi": 4.15
-     }
-    },
-    "marston": {
-     "mi": 4.15,
-     "walk": {
-      "min": 95,
-      "mi": 4.91
-     },
-     "bike": {
-      "min": 30,
-      "mi": 5.46
-     },
-     "drive": {
-      "min": 16,
-      "mi": 5.45
-     }
-    },
-    "macdintons": {
-     "mi": 4.02,
-     "walk": {
-      "min": 90,
-      "mi": 4.67
-     },
-     "bike": {
-      "min": 28,
-      "mi": 5.11
-     },
-     "drive": {
-      "min": 15,
-      "mi": 5.1
-     }
-    }
-   },
-   "flood": {
-    "zone": "X",
-    "subtype": "AREA OF MINIMAL FLOOD HAZARD",
-    "highRisk": false
-   },
-   "deal": {
-    "estRent": 2000,
-    "pct": 0.325,
-    "label": "good",
-    "why": "$1,350 is 33% below about $2,000 for similar 3-bed listings.",
-    "comps": 207
-   },
-   "nearby": {
-    "publix": {
-     "name": "Publix",
-     "mi": 0.99
-    },
-    "gym": {
-     "name": "Planet Fitness",
-     "mi": 0.21
-    },
-    "gas": {
-     "name": "Chevron",
-     "mi": 0.35
-    },
-    "bus": {
-     "name": "Oaks Mall",
-     "mi": 0.14
-    }
-   }
-  }
- },
- {
   "id": "rc-701-nw-36th-ave",
   "key": "701 nw 36th ave",
   "source": "rentcast",
@@ -26863,7 +26779,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-31T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -27037,7 +26953,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T10:53:48.092Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-12-02T10:53:48.092Z",
@@ -27119,7 +27035,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-01-16T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -27300,7 +27216,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-21T12:46:05.211Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-21T12:46:05.211Z",
@@ -27480,7 +27396,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-08T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -27612,7 +27528,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/729-NW-34th-St-Gainesville-FL-32607/42716360_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-753-nw-8th-st",
@@ -27656,7 +27572,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-06T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -27832,7 +27748,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-19T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -27942,7 +27858,7 @@
     "pct": -0.018,
     "label": "fair",
     "why": "$4,200 is in line with about $4,125 for similar 5-bed listings.",
-    "comps": 111
+    "comps": 109
    },
    "nearby": {
     "publix": {
@@ -27964,7 +27880,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/765-NW-9th-St-Gainesville-FL-32601/250765538_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-808-nw-7th-pl",
@@ -28008,7 +27924,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -28182,7 +28098,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-08T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -28356,7 +28272,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -28488,7 +28404,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/814-NW-7th-Pl-Gainesville-FL-32601/42735719_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-816-nw-7th-pl",
@@ -28532,7 +28448,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -28706,7 +28622,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-11T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -28838,7 +28754,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/824-SW-9th-St-Gainesville-FL-32601/42736721_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-825-sw-55th-ter",
@@ -28882,7 +28798,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-04T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -29056,7 +28972,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-11T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -29232,7 +29148,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-12T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -29406,7 +29322,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -29538,7 +29454,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/861-SW-6th-St-Gainesville-FL-32601/465853770_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-873-sw-5th-ter",
@@ -29582,7 +29498,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -29692,7 +29608,7 @@
     "pct": -0.152,
     "label": "high",
     "why": "$4,750 is 15% above about $4,125 for similar 5-bed listings.",
-    "comps": 111
+    "comps": 109
    },
    "nearby": {
     "publix": {
@@ -29714,7 +29630,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/873-SW-5th-Ter-Gainesville-FL-32601/2067161909_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-879-sw-6th-st",
@@ -29758,7 +29674,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -29890,7 +29806,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/879-SW-6th-St-Gainesville-FL-32601/465853772_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-885-sw-6th-st",
@@ -29934,7 +29850,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -30066,7 +29982,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/885-SW-6th-St-Gainesville-FL-32601/465853778_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-893-sw-6th-st",
@@ -30110,7 +30026,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -30242,7 +30158,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/893-SW-6th-St-Gainesville-FL-32601/465853771_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-900-sw-62nd-blvd-unit-1",
@@ -30292,7 +30208,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-26T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -30472,7 +30388,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-25T12:44:42.551Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-25T12:44:42.551Z",
@@ -30560,7 +30476,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T10:53:48.092Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-12-02T10:53:48.092Z",
@@ -30599,181 +30515,6 @@
     "comps": 228
    }
   }
- },
- {
-  "id": "rc-914-sw-8th-ave-unit-51",
-  "key": "914 sw 8th ave unit 51",
-  "source": "rentcast",
-  "sourceId": "914-Sw-8th-Ave,-Apt-51,-Gainesville,-FL-32601",
-  "address": "914 SW 8th Ave #51",
-  "city": "Gainesville",
-  "state": "FL",
-  "zip": "32601",
-  "lat": 29.645307,
-  "lng": -82.334074,
-  "price": 660,
-  "beds": 4,
-  "baths": 1.5,
-  "sqft": 972,
-  "type": "condo",
-  "complex": true,
-  "yearBuilt": null,
-  "listedDate": "2025-11-07T00:00:00.000Z",
-  "details": {
-   "furnished": null,
-   "pets": null,
-   "dogs": null,
-   "parking": null,
-   "washerDryer": null,
-   "centralAC": null,
-   "dishwasher": null,
-   "yard": null,
-   "pool": null,
-   "utilitiesIncluded": null,
-   "internetIncluded": null,
-   "availableDate": null,
-   "leaseMonths": null,
-   "deposit": null
-  },
-  "description": null,
-  "photos": [],
-  "contact": null,
-  "url": null,
-  "status": "active",
-  "goneSince": null,
-  "firstSeen": "2025-11-07T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
-  "priceHistory": [
-   {
-    "date": "2026-11-13T22:26:26.256Z",
-    "price": 660
-   }
-  ],
-  "enrich": {
-   "travel": {
-    "deltachi": {
-     "mi": 1.37,
-     "walk": {
-      "min": 29,
-      "mi": 1.49
-     },
-     "bike": {
-      "min": 8,
-      "mi": 1.51
-     },
-     "drive": {
-      "min": 8,
-      "mi": 1.72
-     }
-    },
-    "midtown": {
-     "mi": 0.88,
-     "walk": {
-      "min": 22,
-      "mi": 1.15
-     },
-     "bike": {
-      "min": 7,
-      "mi": 1.27
-     },
-     "drive": {
-      "min": 5,
-      "mi": 1.27
-     }
-    },
-    "cove": {
-     "mi": 1.46,
-     "walk": {
-      "min": 35,
-      "mi": 1.82
-     },
-     "bike": {
-      "min": 10,
-      "mi": 1.85
-     },
-     "drive": {
-      "min": 8,
-      "mi": 1.98
-     }
-    },
-    "bostick": {
-     "mi": 1.9,
-     "walk": {
-      "min": 42,
-      "mi": 2.2
-     },
-     "bike": {
-      "min": 12,
-      "mi": 2.27
-     },
-     "drive": {
-      "min": 9,
-      "mi": 2.43
-     }
-    },
-    "marston": {
-     "mi": 0.61,
-     "walk": {
-      "min": 14,
-      "mi": 0.73
-     },
-     "bike": {
-      "min": 4,
-      "mi": 0.79
-     },
-     "drive": {
-      "min": 3,
-      "mi": 0.85
-     }
-    },
-    "macdintons": {
-     "mi": 0.86,
-     "walk": {
-      "min": 22,
-      "mi": 1.12
-     },
-     "bike": {
-      "min": 7,
-      "mi": 1.23
-     },
-     "drive": {
-      "min": 5,
-      "mi": 1.23
-     }
-    }
-   },
-   "flood": {
-    "zone": "X",
-    "subtype": "AREA OF MINIMAL FLOOD HAZARD",
-    "highRisk": false
-   },
-   "deal": {
-    "estRent": 2800,
-    "pct": 0.764,
-    "label": "good",
-    "why": "$660 is 76% below about $2,800 for similar 4-bed listings.",
-    "comps": 228
-   },
-   "nearby": {
-    "publix": {
-     "name": "Publix",
-     "mi": 0.63
-    },
-    "gym": {
-     "name": "Orangetheory Fitness",
-     "mi": 0.59
-    },
-    "gas": {
-     "name": "Refresh",
-     "mi": 0.47
-    },
-    "bus": {
-     "name": "Campus Walk @ Southwest 9th Street",
-     "mi": 0.03
-    }
-   }
-  },
-  "perBed": true
  },
  {
   "id": "rc-914-sw-8th-ave-unit-57",
@@ -30823,7 +30564,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-14T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -30998,7 +30739,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-07-11T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -31179,7 +30920,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-03T12:45:11.712Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-12-03T12:45:11.712Z",
@@ -31215,7 +30956,7 @@
     "pct": 0.152,
     "label": "good",
     "why": "$3,500 is 15% below about $4,125 for similar 5-bed listings.",
-    "comps": 111
+    "comps": 109
    }
   }
  },
@@ -31267,7 +31008,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-19T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -31441,7 +31182,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2024-04-29T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -31551,7 +31292,7 @@
     "pct": -0.452,
     "label": "high",
     "why": "$5,990 is 45% above about $4,125 for similar 5-bed listings.",
-    "comps": 111
+    "comps": 109
    },
    "nearby": {
     "publix": {
@@ -31573,7 +31314,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/925-NW-22nd-St-3-Gainesville-FL-32603/350567834_zpid/",
-  "zillowSeen": "2026-12-04T23:43:53.000Z"
+  "zillowSeen": "2026-12-05T12:44:00.000Z"
  },
  {
   "id": "rc-927-nw-5th-ave",
@@ -31617,7 +31358,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-21T12:46:05.211Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-21T12:46:05.211Z",
@@ -31791,7 +31532,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-30T00:00:00.000Z",
-  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "lastSeen": "2026-12-05T12:44:49.750Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -31966,7 +31707,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -32140,7 +31881,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-01T23:45:37.898Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-12-01T23:45:37.898Z",
@@ -32222,7 +31963,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-03T23:45:16.247Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-12-03T23:45:16.247Z",
@@ -32304,7 +32045,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-03T23:45:16.247Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-12-03T23:45:16.247Z",
@@ -32387,7 +32128,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -32515,7 +32256,7 @@
     "pct": -0.515,
     "label": "high",
     "why": "$6,250 is 52% above about $4,125 for similar 5-bed listings.",
-    "comps": 111
+    "comps": 109
    }
   }
  },
@@ -32561,7 +32302,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-04T12:44:42.179Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-12-04T12:44:42.179Z",
@@ -32643,7 +32384,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-20T23:45:05.168Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-20T23:45:05.168Z",
@@ -32817,7 +32558,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T12:45:15.769Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-12-02T12:45:15.769Z",
@@ -32853,7 +32594,7 @@
     "pct": 0.273,
     "label": "good",
     "why": "$3,000 is 27% below about $4,125 for similar 5-bed listings.",
-    "comps": 111
+    "comps": 109
    }
   }
  },
@@ -32899,7 +32640,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-03T23:45:16.247Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-12-03T23:45:16.247Z",
@@ -32935,7 +32676,7 @@
     "pct": -0.332,
     "label": "high",
     "why": "$5,495 is 33% above about $4,125 for similar 5-bed listings.",
-    "comps": 111
+    "comps": 109
    }
   }
  },
@@ -32981,7 +32722,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-20T23:45:05.168Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-20T23:45:05.168Z",
@@ -33109,7 +32850,7 @@
     "pct": 0.03,
     "label": "fair",
     "why": "$4,000 is in line with about $4,125 for similar 5-bed listings.",
-    "comps": 111
+    "comps": 109
    }
   }
  },
@@ -33155,7 +32896,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-04T12:44:42.179Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-12-04T12:44:42.179Z",
@@ -33237,7 +32978,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-03T23:45:16.247Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-12-03T23:45:16.247Z",
@@ -33273,7 +33014,7 @@
     "pct": -0.459,
     "label": "high",
     "why": "$6,020 is 46% above about $4,125 for similar 5-bed listings.",
-    "comps": 111
+    "comps": 109
    }
   }
  },
@@ -33319,7 +33060,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-03T23:45:16.247Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-12-03T23:45:16.247Z",
@@ -33401,7 +33142,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-01T23:45:37.898Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-12-01T23:45:37.898Z",
@@ -33483,7 +33224,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T23:45:37.740Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-12-02T23:45:37.740Z",
@@ -33565,7 +33306,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-25T12:44:42.551Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-25T12:44:42.551Z",
@@ -33647,7 +33388,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-20T23:45:05.168Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-20T23:45:05.168Z",
@@ -33822,7 +33563,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -33962,7 +33703,7 @@
     "pct": -0.873,
     "label": "high",
     "why": "$7,728 is 87% above about $4,125 for similar 5-bed listings.",
-    "comps": 111
+    "comps": 109
    }
   }
  },
@@ -34009,7 +33750,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -34188,7 +33929,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -34370,7 +34111,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-04T23:44:50.821Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-12-04T23:44:50.821Z",
@@ -34452,7 +34193,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T12:45:15.769Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-12-02T12:45:15.769Z",
@@ -34488,7 +34229,7 @@
     "pct": -0.091,
     "label": "high",
     "why": "$4,500 is 9% above about $4,125 for similar 5-bed listings.",
-    "comps": 111
+    "comps": 109
    }
   }
  },
@@ -34535,7 +34276,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -34713,7 +34454,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-22T23:44:50.930Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-22T23:44:50.930Z",
@@ -34887,7 +34628,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-20T23:45:05.168Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-20T23:45:05.168Z",
@@ -35061,7 +34802,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-20T23:45:05.168Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-20T23:45:05.168Z",
@@ -35235,7 +34976,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-20T23:45:05.168Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-20T23:45:05.168Z",
@@ -35409,7 +35150,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T23:45:37.740Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-12-02T23:45:37.740Z",
@@ -35460,7 +35201,7 @@
   "zip": "32607",
   "lat": 29.64917,
   "lng": -82.36295,
-  "price": 5640,
+  "price": 5354,
   "beds": 4,
   "baths": 2,
   "sqft": 1614,
@@ -35492,7 +35233,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -35501,6 +35242,10 @@
    {
     "date": "2026-11-30T23:45:32.089Z",
     "price": 5640
+   },
+   {
+    "date": "2026-12-05T12:44:49.750Z",
+    "price": 5354
    }
   ],
   "enrich": {
@@ -35621,9 +35366,9 @@
    },
    "deal": {
     "estRent": 2800,
-    "pct": -1.014,
+    "pct": -0.912,
     "label": "high",
-    "why": "$5,640 is 101% above about $2,800 for similar 4-bed listings.",
+    "why": "$5,354 is 91% above about $2,800 for similar 4-bed listings.",
     "comps": 228
    }
   }
@@ -35670,7 +35415,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:43:43.440Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:43:43.440Z",
@@ -35844,7 +35589,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:43:43.440Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:43:43.440Z",
@@ -36018,7 +35763,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-30T23:45:32.089Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-30T23:45:32.089Z",
@@ -36101,7 +35846,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -36229,7 +35974,7 @@
     "pct": -1.999,
     "label": "high",
     "why": "$12,372 is 200% above about $4,125 for similar 5-bed listings.",
-    "comps": 111
+    "comps": 109
    }
   }
  },
@@ -36275,7 +36020,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-20T23:45:05.168Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-20T23:45:05.168Z",
@@ -36449,7 +36194,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-24T23:45:29.944Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-24T23:45:29.944Z",
@@ -36532,7 +36277,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -36711,7 +36456,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -36890,7 +36635,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -37022,7 +36767,7 @@
     "pct": 0.467,
     "label": "good",
     "why": "$2,200 is 47% below about $4,125 for similar 5-bed listings.",
-    "comps": 111
+    "comps": 109
    }
   }
  },
@@ -37069,7 +36814,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -37197,7 +36942,7 @@
     "pct": 0.321,
     "label": "good",
     "why": "$2,800 is 32% below about $4,125 for similar 5-bed listings.",
-    "comps": 111
+    "comps": 109
    }
   }
  },
@@ -37244,7 +36989,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -37418,7 +37163,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-30T12:45:38.372Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-30T12:45:38.372Z",
@@ -37500,7 +37245,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-17T23:45:28.931Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-17T23:45:28.931Z",
@@ -37674,7 +37419,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-23T23:45:07.094Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-23T23:45:07.094Z",
@@ -37848,7 +37593,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-17T23:45:28.931Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-17T23:45:28.931Z",
@@ -38026,7 +37771,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-04T23:44:50.821Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-12-04T23:44:50.821Z",
@@ -38062,7 +37807,7 @@
     "pct": -0.273,
     "label": "high",
     "why": "$5,250 is 27% above about $4,125 for similar 5-bed listings.",
-    "comps": 111
+    "comps": 109
    }
   }
  },
@@ -38109,7 +37854,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -38252,7 +37997,7 @@
   "zip": "32601",
   "lat": 29.650543,
   "lng": -82.33439,
-  "price": 7103,
+  "price": 7416,
   "beds": 6,
   "baths": 3,
   "sqft": 2475,
@@ -38284,7 +38029,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -38313,6 +38058,10 @@
    {
     "date": "2026-12-01T23:45:37.898Z",
     "price": 7103
+   },
+   {
+    "date": "2026-12-05T12:44:49.750Z",
+    "price": 7416
    }
   ],
   "enrich": {
@@ -38433,9 +38182,9 @@
    },
    "deal": {
     "estRent": 5325,
-    "pct": -0.334,
+    "pct": -0.393,
     "label": "high",
-    "why": "$7,103 is 33% above about $5,325 for similar 6-bed listings.",
+    "why": "$7,416 is 39% above about $5,325 for similar 6-bed listings.",
     "comps": 26
    }
   }
@@ -38483,7 +38232,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-04T23:43:53.000Z",
+  "lastSeen": "2026-12-05T12:44:00.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -39862,6 +39611,88 @@
   }
  },
  {
+  "id": "rc-1324-nw-16th-ave-unit-40",
+  "key": "1324 nw 16th ave unit 40",
+  "source": "rentcast",
+  "sourceId": "1324-Nw-16th-Ave,-Apt-40,-Gainesville,-FL-32605",
+  "address": "1324 NW 16th Ave #40",
+  "city": "Gainesville",
+  "state": "FL",
+  "zip": "32605",
+  "lat": 29.667723,
+  "lng": -82.340683,
+  "price": 1450,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1300,
+  "type": "apartment",
+  "complex": true,
+  "yearBuilt": null,
+  "listedDate": "2026-11-25T00:00:00.000Z",
+  "details": {
+   "furnished": null,
+   "pets": null,
+   "dogs": null,
+   "parking": null,
+   "washerDryer": null,
+   "centralAC": null,
+   "dishwasher": null,
+   "yard": null,
+   "pool": null,
+   "utilitiesIncluded": null,
+   "internetIncluded": null,
+   "availableDate": null,
+   "leaseMonths": null,
+   "deposit": null
+  },
+  "description": null,
+  "photos": [],
+  "contact": null,
+  "url": null,
+  "status": "gone",
+  "goneSince": "2026-12-05T12:44:49.750Z",
+  "firstSeen": "2026-11-27T18:59:16.839Z",
+  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "priceHistory": [
+   {
+    "date": "2026-11-27T18:59:16.839Z",
+    "price": 1450
+   }
+  ],
+  "enrich": {
+   "nearby": {
+    "publix": {
+     "name": "Publix",
+     "mi": 0.93
+    },
+    "gym": {
+     "name": "Planet Fitness",
+     "mi": 0.41
+    },
+    "gas": {
+     "name": "Marathon",
+     "mi": 0.09
+    },
+    "bus": {
+     "name": "Georgetown Apartments",
+     "mi": 0.06
+    }
+   },
+   "flood": {
+    "zone": "X",
+    "subtype": "AREA OF MINIMAL FLOOD HAZARD",
+    "highRisk": false
+   },
+   "deal": {
+    "estRent": 2000,
+    "pct": 0.275,
+    "label": "good",
+    "why": "$1,450 is 28% below about $2,000 for similar 3-bed listings.",
+    "comps": 208
+   }
+  }
+ },
+ {
   "id": "rc-1326-nw-57th-st",
   "key": "1326 nw 57th st",
   "source": "rentcast",
@@ -40735,6 +40566,186 @@
     "bus": {
      "name": "Gainesville Women's Club",
      "mi": 0.16
+    }
+   }
+  }
+ },
+ {
+  "id": "rc-2707-nw-4th-ave",
+  "key": "2707 nw 4th ave",
+  "source": "rentcast",
+  "sourceId": "2707-Nw-4th-Ave,-Gainesville,-FL-32607",
+  "address": "2707 NW 4th Ave",
+  "city": "Gainesville",
+  "state": "FL",
+  "zip": "32607",
+  "lat": 29.654533,
+  "lng": -82.363092,
+  "price": 2775,
+  "beds": 4,
+  "baths": 2,
+  "sqft": 1530,
+  "type": "house",
+  "complex": false,
+  "yearBuilt": 1950,
+  "listedDate": "2026-03-24T00:00:00.000Z",
+  "details": {
+   "furnished": null,
+   "pets": null,
+   "dogs": null,
+   "parking": null,
+   "washerDryer": null,
+   "centralAC": null,
+   "dishwasher": null,
+   "yard": null,
+   "pool": null,
+   "utilitiesIncluded": null,
+   "internetIncluded": null,
+   "availableDate": null,
+   "leaseMonths": null,
+   "deposit": null
+  },
+  "description": null,
+  "photos": [],
+  "contact": {
+   "name": "Connor Williams",
+   "office": "CORNERSTONE MANAGEMENT SERVICES",
+   "phone": "3527270936",
+   "email": "connor@broxsonrealty.com",
+   "website": null
+  },
+  "url": null,
+  "status": "gone",
+  "goneSince": "2026-12-05T12:44:49.750Z",
+  "firstSeen": "2026-03-24T00:00:00.000Z",
+  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "priceHistory": [
+   {
+    "date": "2026-11-13T22:26:26.256Z",
+    "price": 2775
+   }
+  ],
+  "enrich": {
+   "travel": {
+    "deltachi": {
+     "mi": 0.69,
+     "walk": {
+      "min": 18,
+      "mi": 0.91
+     },
+     "bike": {
+      "min": 6,
+      "mi": 1.08
+     },
+     "drive": {
+      "min": 5,
+      "mi": 1.1
+     }
+    },
+    "midtown": {
+     "mi": 1.07,
+     "walk": {
+      "min": 25,
+      "mi": 1.3
+     },
+     "bike": {
+      "min": 8,
+      "mi": 1.51
+     },
+     "drive": {
+      "min": 5,
+      "mi": 1.32
+     }
+    },
+    "cove": {
+     "mi": 0.41,
+     "walk": {
+      "min": 11,
+      "mi": 0.56
+     },
+     "bike": {
+      "min": 3,
+      "mi": 0.56
+     },
+     "drive": {
+      "min": 2,
+      "mi": 0.57
+     }
+    },
+    "bostick": {
+     "mi": 0.34,
+     "walk": {
+      "min": 12,
+      "mi": 0.61
+     },
+     "bike": {
+      "min": 3,
+      "mi": 0.61
+     },
+     "drive": {
+      "min": 3,
+      "mi": 0.74
+     }
+    },
+    "marston": {
+     "mi": 1.24,
+     "walk": {
+      "min": 30,
+      "mi": 1.56
+     },
+     "bike": {
+      "min": 9,
+      "mi": 1.75
+     },
+     "drive": {
+      "min": 6,
+      "mi": 1.61
+     }
+    },
+    "macdintons": {
+     "mi": 1.06,
+     "walk": {
+      "min": 24,
+      "mi": 1.24
+     },
+     "bike": {
+      "min": 8,
+      "mi": 1.47
+     },
+     "drive": {
+      "min": 5,
+      "mi": 1.26
+     }
+    }
+   },
+   "flood": {
+    "zone": "X",
+    "subtype": "AREA OF MINIMAL FLOOD HAZARD",
+    "highRisk": false
+   },
+   "deal": {
+    "estRent": 2800,
+    "pct": 0.009,
+    "label": "fair",
+    "why": "$2,775 is in line with about $2,800 for similar 4-bed listings.",
+    "comps": 229
+   },
+   "nearby": {
+    "publix": {
+     "name": "Publix",
+     "mi": 0.55
+    },
+    "gym": {
+     "name": "Student Recreation & Fitness Center",
+     "mi": 1.03
+    },
+    "gas": {
+     "name": "Facilities Services Motor Pool",
+     "mi": 0.86
+    },
+    "bus": {
+     "name": "Bus stop",
+     "mi": 0.18
     }
    }
   }
@@ -42518,6 +42529,186 @@
   }
  },
  {
+  "id": "rc-6519-w-newberry-rd-unit-912",
+  "key": "6519 w newberry rd unit 912",
+  "source": "rentcast",
+  "sourceId": "6519-W-Newberry-Rd,-Apt-912,-Gainesville,-FL-32605",
+  "address": "6519 W Newberry Rd #912",
+  "city": "Gainesville",
+  "state": "FL",
+  "zip": "32605",
+  "lat": 29.654699,
+  "lng": -82.412466,
+  "price": 1350,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1289,
+  "type": "condo",
+  "complex": false,
+  "yearBuilt": 1972,
+  "listedDate": "2026-06-29T00:00:00.000Z",
+  "details": {
+   "furnished": null,
+   "pets": null,
+   "dogs": null,
+   "parking": null,
+   "washerDryer": null,
+   "centralAC": null,
+   "dishwasher": null,
+   "yard": null,
+   "pool": null,
+   "utilitiesIncluded": null,
+   "internetIncluded": null,
+   "availableDate": null,
+   "leaseMonths": null,
+   "deposit": null
+  },
+  "description": null,
+  "photos": [],
+  "contact": {
+   "name": "Dawn Johnson",
+   "office": "FIRST CHOICE REALTY OF N. FL",
+   "phone": "3525149508",
+   "email": "djohnsonrealty@aol.com",
+   "website": "http://www.firstchoicegainesville.com/"
+  },
+  "url": null,
+  "status": "gone",
+  "goneSince": "2026-12-05T12:44:49.750Z",
+  "firstSeen": "2026-06-29T00:00:00.000Z",
+  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "priceHistory": [
+   {
+    "date": "2026-11-13T22:26:26.256Z",
+    "price": 1350
+   }
+  ],
+  "enrich": {
+   "travel": {
+    "deltachi": {
+     "mi": 3.39,
+     "walk": {
+      "min": 81,
+      "mi": 4.21
+     },
+     "bike": {
+      "min": 25,
+      "mi": 4.42
+     },
+     "drive": {
+      "min": 15,
+      "mi": 4.95
+     }
+    },
+    "midtown": {
+     "mi": 4.03,
+     "walk": {
+      "min": 91,
+      "mi": 4.73
+     },
+     "bike": {
+      "min": 28,
+      "mi": 5.05
+     },
+     "drive": {
+      "min": 16,
+      "mi": 5.16
+     }
+    },
+    "cove": {
+     "mi": 3.31,
+     "walk": {
+      "min": 77,
+      "mi": 3.98
+     },
+     "bike": {
+      "min": 23,
+      "mi": 4.04
+     },
+     "drive": {
+      "min": 13,
+      "mi": 4.42
+     }
+    },
+    "bostick": {
+     "mi": 2.86,
+     "walk": {
+      "min": 70,
+      "mi": 3.6
+     },
+     "bike": {
+      "min": 20,
+      "mi": 3.6
+     },
+     "drive": {
+      "min": 13,
+      "mi": 4.15
+     }
+    },
+    "marston": {
+     "mi": 4.15,
+     "walk": {
+      "min": 95,
+      "mi": 4.91
+     },
+     "bike": {
+      "min": 30,
+      "mi": 5.46
+     },
+     "drive": {
+      "min": 16,
+      "mi": 5.45
+     }
+    },
+    "macdintons": {
+     "mi": 4.02,
+     "walk": {
+      "min": 90,
+      "mi": 4.67
+     },
+     "bike": {
+      "min": 28,
+      "mi": 5.11
+     },
+     "drive": {
+      "min": 15,
+      "mi": 5.1
+     }
+    }
+   },
+   "flood": {
+    "zone": "X",
+    "subtype": "AREA OF MINIMAL FLOOD HAZARD",
+    "highRisk": false
+   },
+   "deal": {
+    "estRent": 2000,
+    "pct": 0.325,
+    "label": "good",
+    "why": "$1,350 is 33% below about $2,000 for similar 3-bed listings.",
+    "comps": 208
+   },
+   "nearby": {
+    "publix": {
+     "name": "Publix",
+     "mi": 0.99
+    },
+    "gym": {
+     "name": "Planet Fitness",
+     "mi": 0.21
+    },
+    "gas": {
+     "name": "Chevron",
+     "mi": 0.35
+    },
+    "bus": {
+     "name": "Oaks Mall",
+     "mi": 0.14
+    }
+   }
+  }
+ },
+ {
   "id": "rc-6737-sw-13th-ln",
   "key": "6737 sw 13th ln",
   "source": "rentcast",
@@ -42872,6 +43063,181 @@
   },
   "zillowUrl": "https://www.zillow.com/homedetails/808-NW-4th-Ave-Gainesville-FL-32601/103021010_zpid/",
   "zillowSeen": "2026-11-23T12:45:15.000Z"
+ },
+ {
+  "id": "rc-914-sw-8th-ave-unit-51",
+  "key": "914 sw 8th ave unit 51",
+  "source": "rentcast",
+  "sourceId": "914-Sw-8th-Ave,-Apt-51,-Gainesville,-FL-32601",
+  "address": "914 SW 8th Ave #51",
+  "city": "Gainesville",
+  "state": "FL",
+  "zip": "32601",
+  "lat": 29.645307,
+  "lng": -82.334074,
+  "price": 660,
+  "beds": 4,
+  "baths": 1.5,
+  "sqft": 972,
+  "type": "condo",
+  "complex": true,
+  "yearBuilt": null,
+  "listedDate": "2025-11-07T00:00:00.000Z",
+  "details": {
+   "furnished": null,
+   "pets": null,
+   "dogs": null,
+   "parking": null,
+   "washerDryer": null,
+   "centralAC": null,
+   "dishwasher": null,
+   "yard": null,
+   "pool": null,
+   "utilitiesIncluded": null,
+   "internetIncluded": null,
+   "availableDate": null,
+   "leaseMonths": null,
+   "deposit": null
+  },
+  "description": null,
+  "photos": [],
+  "contact": null,
+  "url": null,
+  "status": "gone",
+  "goneSince": "2026-12-05T12:44:49.750Z",
+  "firstSeen": "2025-11-07T00:00:00.000Z",
+  "lastSeen": "2026-12-04T23:44:50.821Z",
+  "priceHistory": [
+   {
+    "date": "2026-11-13T22:26:26.256Z",
+    "price": 660
+   }
+  ],
+  "enrich": {
+   "travel": {
+    "deltachi": {
+     "mi": 1.37,
+     "walk": {
+      "min": 29,
+      "mi": 1.49
+     },
+     "bike": {
+      "min": 8,
+      "mi": 1.51
+     },
+     "drive": {
+      "min": 8,
+      "mi": 1.72
+     }
+    },
+    "midtown": {
+     "mi": 0.88,
+     "walk": {
+      "min": 22,
+      "mi": 1.15
+     },
+     "bike": {
+      "min": 7,
+      "mi": 1.27
+     },
+     "drive": {
+      "min": 5,
+      "mi": 1.27
+     }
+    },
+    "cove": {
+     "mi": 1.46,
+     "walk": {
+      "min": 35,
+      "mi": 1.82
+     },
+     "bike": {
+      "min": 10,
+      "mi": 1.85
+     },
+     "drive": {
+      "min": 8,
+      "mi": 1.98
+     }
+    },
+    "bostick": {
+     "mi": 1.9,
+     "walk": {
+      "min": 42,
+      "mi": 2.2
+     },
+     "bike": {
+      "min": 12,
+      "mi": 2.27
+     },
+     "drive": {
+      "min": 9,
+      "mi": 2.43
+     }
+    },
+    "marston": {
+     "mi": 0.61,
+     "walk": {
+      "min": 14,
+      "mi": 0.73
+     },
+     "bike": {
+      "min": 4,
+      "mi": 0.79
+     },
+     "drive": {
+      "min": 3,
+      "mi": 0.85
+     }
+    },
+    "macdintons": {
+     "mi": 0.86,
+     "walk": {
+      "min": 22,
+      "mi": 1.12
+     },
+     "bike": {
+      "min": 7,
+      "mi": 1.23
+     },
+     "drive": {
+      "min": 5,
+      "mi": 1.23
+     }
+    }
+   },
+   "flood": {
+    "zone": "X",
+    "subtype": "AREA OF MINIMAL FLOOD HAZARD",
+    "highRisk": false
+   },
+   "deal": {
+    "estRent": 2800,
+    "pct": 0.764,
+    "label": "good",
+    "why": "$660 is 76% below about $2,800 for similar 4-bed listings.",
+    "comps": 229
+   },
+   "nearby": {
+    "publix": {
+     "name": "Publix",
+     "mi": 0.63
+    },
+    "gym": {
+     "name": "Orangetheory Fitness",
+     "mi": 0.59
+    },
+    "gas": {
+     "name": "Refresh",
+     "mi": 0.47
+    },
+    "bus": {
+     "name": "Campus Walk @ Southwest 9th Street",
+     "mi": 0.03
+    }
+   }
+  },
+  "perBed": true
  },
  {
   "id": "rc-915-nw-11th-ave",
@@ -44439,7 +44805,7 @@
     "pct": 0.127,
     "label": "good",
     "why": "$3,600 is 13% below about $4,125 for similar 5-bed listings.",
-    "comps": 112
+    "comps": 110
    }
   }
  }
