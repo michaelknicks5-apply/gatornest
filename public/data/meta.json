@@ -6,22 +6,21 @@
   "lastFetch": "2026-12-05T12:44:49.750Z",
   "lastPages": 1,
   "budget": 45,
-  "nextFetch": null
+  "nextFetch": "2026-12-06T00:41:50.433Z"
  },
  "ors": {
   "day": "2026-12-05",
   "directions": 150
  },
- "lastRun": "2026-12-05T12:44:49.750Z",
+ "lastRun": "2026-12-05T17:59:22.305Z",
  "lastFetch": "2026-12-05T12:44:49.750Z",
  "counts": {
   "active": 237,
-  "gone": 37
+  "gone": 34
  },
  "sources": {
   "rentcast": {
-   "count": 208,
-   "requests": 1
+   "skipped": true
   },
   "zillow": {
    "count": 81,
