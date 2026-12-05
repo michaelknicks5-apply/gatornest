@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-04T23:43:53Z",
+ "checked": "2026-12-05T12:44:00Z",
  "complete": true,
  "count": 81,
  "furnished": 11,
  "furnishedKnown": true,
- "skippedPerRoom": 6,
+ "skippedPerRoom": 7,
  "problems": [],
  "listings": [
   {
@@ -386,7 +386,7 @@
    "zpid": "42715893",
    "address": "318 SW 27th St",
    "zip": "32607",
-   "price": 5490,
+   "price": 5354,
    "beds": 4,
    "baths": 2,
    "sqft": 1614,
@@ -578,21 +578,6 @@
    "furnished": false
   },
   {
-   "zpid": "42715774",
-   "address": "111 NW 26th St",
-   "zip": "32607",
-   "price": 3000,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1892,
-   "type": "house",
-   "complex": false,
-   "lat": 29.653028,
-   "lng": -82.36123,
-   "url": "https://www.zillow.com/homedetails/111-NW-26th-St-Gainesville-FL-32607/42715774_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "2084280615",
    "address": "1421 NW 6th Pl",
    "zip": "32603",
@@ -608,18 +593,18 @@
    "furnished": false
   },
   {
-   "zpid": "42736346",
-   "address": "758 NW 18th Ter",
-   "zip": "32603",
-   "price": 2800,
+   "zpid": "42715774",
+   "address": "111 NW 26th St",
+   "zip": "32607",
+   "price": 3000,
    "beds": 4,
    "baths": 2,
-   "sqft": 1312,
+   "sqft": 1892,
    "type": "house",
    "complex": false,
-   "lat": 29.659256,
-   "lng": -82.34751,
-   "url": "https://www.zillow.com/homedetails/758-NW-18th-Ter-Gainesville-FL-32603/42736346_zpid/",
+   "lat": 29.653028,
+   "lng": -82.36123,
+   "url": "https://www.zillow.com/homedetails/111-NW-26th-St-Gainesville-FL-32607/42715774_zpid/",
    "furnished": false
   },
   {
@@ -635,6 +620,21 @@
    "lat": 29.652515,
    "lng": -82.36887,
    "url": "https://www.zillow.com/homedetails/3106-W-University-Ave-Gainesville-FL-32607/42716058_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "42736346",
+   "address": "758 NW 18th Ter",
+   "zip": "32603",
+   "price": 2800,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1312,
+   "type": "house",
+   "complex": false,
+   "lat": 29.659256,
+   "lng": -82.34751,
+   "url": "https://www.zillow.com/homedetails/758-NW-18th-Ter-Gainesville-FL-32603/42736346_zpid/",
    "furnished": false
   },
   {
@@ -683,21 +683,6 @@
    "furnished": false
   },
   {
-   "zpid": "42735551",
-   "address": "620 NW 6th Ave",
-   "zip": "32601",
-   "price": 1995,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1755,
-   "type": "house",
-   "complex": false,
-   "lat": 29.656725,
-   "lng": -82.33165,
-   "url": "https://www.zillow.com/homedetails/620-NW-6th-Ave-Gainesville-FL-32601/42735551_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "42714306",
    "address": "4048 NW 13th Ave",
    "zip": "32605",
@@ -710,6 +695,21 @@
    "lat": 29.664305,
    "lng": -82.3865,
    "url": "https://www.zillow.com/homedetails/4048-NW-13th-Ave-Gainesville-FL-32605/42714306_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "42735551",
+   "address": "620 NW 6th Ave",
+   "zip": "32601",
+   "price": 1995,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1755,
+   "type": "house",
+   "complex": false,
+   "lat": 29.656725,
+   "lng": -82.33165,
+   "url": "https://www.zillow.com/homedetails/620-NW-6th-Ave-Gainesville-FL-32601/42735551_zpid/",
    "furnished": false
   },
   {
@@ -1016,7 +1016,7 @@
    "zpid": "2103319997",
    "address": "926 SW 2nd Ave",
    "zip": "32601",
-   "price": 7003,
+   "price": 7416,
    "beds": 6,
    "baths": 3,
    "sqft": 2475,
