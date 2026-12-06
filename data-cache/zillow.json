@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-05T23:43:37Z",
+ "checked": "2026-12-06T12:44:01Z",
  "complete": true,
  "count": 80,
  "furnished": 11,
@@ -233,21 +233,6 @@
    "furnished": false
   },
   {
-   "zpid": "465853771",
-   "address": "893 SW 6th St",
-   "zip": "32601",
-   "price": 4800,
-   "beds": 4,
-   "baths": 4,
-   "sqft": 1584,
-   "type": "house",
-   "complex": false,
-   "lat": 29.643635,
-   "lng": -82.331154,
-   "url": "https://www.zillow.com/homedetails/893-SW-6th-St-Gainesville-FL-32601/465853771_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "2118436977",
    "address": "313 NW 11th St",
    "zip": "32601",
@@ -260,6 +245,21 @@
    "lat": 29.654356,
    "lng": -82.33585,
    "url": "https://www.zillow.com/homedetails/313-NW-11th-St-Gainesville-FL-32601/2118436977_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "465853771",
+   "address": "893 SW 6th St",
+   "zip": "32601",
+   "price": 4800,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1584,
+   "type": "house",
+   "complex": false,
+   "lat": 29.643635,
+   "lng": -82.331154,
+   "url": "https://www.zillow.com/homedetails/893-SW-6th-St-Gainesville-FL-32601/465853771_zpid/",
    "furnished": false
   },
   {
@@ -563,21 +563,6 @@
    "furnished": true
   },
   {
-   "zpid": "54478458",
-   "address": "212 NW 21st St",
-   "zip": "32603",
-   "price": 4000,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 2016,
-   "type": "house",
-   "complex": false,
-   "lat": 29.653889,
-   "lng": -82.35171,
-   "url": "https://www.zillow.com/homedetails/212-NW-21st-St-Gainesville-FL-32603/54478458_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "2084280615",
    "address": "1421 NW 6th Pl",
    "zip": "32603",
@@ -605,6 +590,21 @@
    "lat": 29.653028,
    "lng": -82.36123,
    "url": "https://www.zillow.com/homedetails/111-NW-26th-St-Gainesville-FL-32607/42715774_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "54478458",
+   "address": "212 NW 21st St",
+   "zip": "32603",
+   "price": 4000,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2016,
+   "type": "house",
+   "complex": false,
+   "lat": 29.653889,
+   "lng": -82.35171,
+   "url": "https://www.zillow.com/homedetails/212-NW-21st-St-Gainesville-FL-32603/54478458_zpid/",
    "furnished": false
   },
   {
@@ -878,21 +878,6 @@
    "furnished": false
   },
   {
-   "zpid": "466821051",
-   "address": "1205 NW 7th Ave #1",
-   "zip": "32601",
-   "price": 5495,
-   "beds": 5,
-   "baths": 5,
-   "sqft": null,
-   "type": "townhouse",
-   "complex": false,
-   "lat": 29.657354,
-   "lng": -82.33725,
-   "url": "https://www.zillow.com/homedetails/1205-NW-7th-Ave-1-Gainesville-FL-32601/466821051_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "138115912",
    "address": "1326 NW 5th Ave",
    "zip": "32603",
@@ -905,6 +890,21 @@
    "lat": 29.65595,
    "lng": -82.3402,
    "url": "https://www.zillow.com/homedetails/1326-NW-5th-Ave-Gainesville-FL-32603/138115912_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "466821051",
+   "address": "1205 NW 7th Ave #1",
+   "zip": "32601",
+   "price": 5495,
+   "beds": 5,
+   "baths": 5,
+   "sqft": null,
+   "type": "townhouse",
+   "complex": false,
+   "lat": 29.657354,
+   "lng": -82.33725,
+   "url": "https://www.zillow.com/homedetails/1205-NW-7th-Ave-1-Gainesville-FL-32601/466821051_zpid/",
    "furnished": false
   },
   {
