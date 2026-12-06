@@ -1609,5 +1609,55 @@
   "id": "zw-818-nw-21st-st",
   "address": "818 NW 21st St",
   "price": 5250
+ },
+ {
+  "t": "2026-12-06T07:32:57.077Z",
+  "type": "price",
+  "id": "rc-2410-nw-54th-ter",
+  "address": "2410 NW 54th Ter",
+  "from": 2600,
+  "price": 2700
+ },
+ {
+  "t": "2026-12-06T07:32:57.077Z",
+  "type": "gone",
+  "id": "rc-152-nw-23rd-dr",
+  "address": "152 NW 23rd Dr",
+  "price": 3000
+ },
+ {
+  "t": "2026-12-06T07:32:57.077Z",
+  "type": "gone",
+  "id": "rc-2515-sw-35th-pl-unit-217",
+  "address": "2515 SW 35th Pl #217",
+  "price": 1400
+ },
+ {
+  "t": "2026-12-06T07:32:57.077Z",
+  "type": "gone",
+  "id": "rc-3116-w-university-ave",
+  "address": "3116 W University Ave",
+  "price": 3100
+ },
+ {
+  "t": "2026-12-06T07:32:57.077Z",
+  "type": "gone",
+  "id": "rc-3330-nw-24th-ave",
+  "address": "3330 NW 24th Ave",
+  "price": 2400
+ },
+ {
+  "t": "2026-12-06T07:32:57.077Z",
+  "type": "gone",
+  "id": "rc-4025-nw-9th-ct",
+  "address": "4025 NW 9th Ct",
+  "price": 4100
+ },
+ {
+  "t": "2026-12-06T07:32:57.077Z",
+  "type": "gone",
+  "id": "rc-541-ne-12th-ct",
+  "address": "541 NE 12th Ct",
+  "price": 1595
  }
 ]
