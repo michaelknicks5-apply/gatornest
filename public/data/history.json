@@ -1659,5 +1659,43 @@
   "id": "rc-541-ne-12th-ct",
   "address": "541 NE 12th Ct",
   "price": 1595
+ },
+ {
+  "t": "2026-12-07T12:45:06.598Z",
+  "type": "price",
+  "id": "rc-622-nw-3rd-ave",
+  "address": "622 NW 3rd Ave",
+  "from": 3300,
+  "price": 3750
+ },
+ {
+  "t": "2026-12-07T12:45:06.598Z",
+  "type": "price",
+  "id": "rc-2410-nw-54th-ter",
+  "address": "2410 NW 54th Ter",
+  "from": 2700,
+  "price": 2600
+ },
+ {
+  "t": "2026-12-07T12:45:06.598Z",
+  "type": "gone",
+  "id": "rc-753-nw-8th-st",
+  "address": "753 NW 8th St",
+  "price": 2800
+ },
+ {
+  "t": "2026-12-07T12:45:06.598Z",
+  "type": "gone",
+  "id": "rc-834-sw-9th-st",
+  "address": "834 SW 9th St",
+  "price": 8400
+ },
+ {
+  "t": "2026-12-07T12:45:06.598Z",
+  "type": "price",
+  "id": "zw-926-sw-2nd-ave",
+  "address": "926 SW 2nd Ave",
+  "from": 7416,
+  "price": 7663
  }
 ]
