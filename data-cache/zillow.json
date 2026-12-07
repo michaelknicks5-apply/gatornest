@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06T23:44:38Z",
+ "checked": "2026-12-07T12:44:35Z",
  "complete": true,
  "count": 80,
  "furnished": 11,
@@ -623,21 +623,6 @@
    "furnished": false
   },
   {
-   "zpid": "42715774",
-   "address": "111 NW 26th St",
-   "zip": "32607",
-   "price": 3000,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1892,
-   "type": "house",
-   "complex": false,
-   "lat": 29.653028,
-   "lng": -82.36123,
-   "url": "https://www.zillow.com/homedetails/111-NW-26th-St-Gainesville-FL-32607/42715774_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "42716184",
    "address": "414 NW 34th St",
    "zip": "32607",
@@ -650,6 +635,21 @@
    "lat": 29.654976,
    "lng": -82.37268,
    "url": "https://www.zillow.com/homedetails/414-NW-34th-St-Gainesville-FL-32607/42716184_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "42715774",
+   "address": "111 NW 26th St",
+   "zip": "32607",
+   "price": 3000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1892,
+   "type": "house",
+   "complex": false,
+   "lat": 29.653028,
+   "lng": -82.36123,
+   "url": "https://www.zillow.com/homedetails/111-NW-26th-St-Gainesville-FL-32607/42715774_zpid/",
    "furnished": false
   },
   {
@@ -683,21 +683,6 @@
    "furnished": false
   },
   {
-   "zpid": "42735551",
-   "address": "620 NW 6th Ave",
-   "zip": "32601",
-   "price": 1995,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1755,
-   "type": "house",
-   "complex": false,
-   "lat": 29.656725,
-   "lng": -82.33165,
-   "url": "https://www.zillow.com/homedetails/620-NW-6th-Ave-Gainesville-FL-32601/42735551_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "42714306",
    "address": "4048 NW 13th Ave",
    "zip": "32605",
@@ -710,6 +695,21 @@
    "lat": 29.664305,
    "lng": -82.3865,
    "url": "https://www.zillow.com/homedetails/4048-NW-13th-Ave-Gainesville-FL-32605/42714306_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "42735551",
+   "address": "620 NW 6th Ave",
+   "zip": "32601",
+   "price": 1995,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1755,
+   "type": "house",
+   "complex": false,
+   "lat": 29.656725,
+   "lng": -82.33165,
+   "url": "https://www.zillow.com/homedetails/620-NW-6th-Ave-Gainesville-FL-32601/42735551_zpid/",
    "furnished": false
   },
   {
@@ -1016,7 +1016,7 @@
    "zpid": "2103319997",
    "address": "926 SW 2nd Ave",
    "zip": "32601",
-   "price": 7250,
+   "price": 7663,
    "beds": 6,
    "baths": 3,
    "sqft": 2475,
