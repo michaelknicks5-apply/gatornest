@@ -1711,5 +1711,78 @@
   "id": "zw-4048-nw-13th-ave",
   "address": "4048 NW 13th Ave",
   "price": 1795
+ },
+ {
+  "t": "2026-12-08T12:45:00.136Z",
+  "type": "back",
+  "id": "rc-834-sw-9th-st",
+  "address": "834 SW 9th St",
+  "price": 8400
+ },
+ {
+  "t": "2026-12-08T12:45:00.136Z",
+  "type": "new",
+  "id": "rc-1410-nw-6th-pl-unit-1",
+  "address": "1410 NW 6th Pl #1",
+  "price": 1800
+ },
+ {
+  "t": "2026-12-08T12:45:00.136Z",
+  "type": "new",
+  "id": "rc-907-nw-5th-ave",
+  "address": "907 NW 5th Ave",
+  "price": 2650
+ },
+ {
+  "t": "2026-12-08T12:45:00.136Z",
+  "type": "new",
+  "id": "rc-920-nw-6th-ave",
+  "address": "920 NW 6th Ave",
+  "price": 2000
+ },
+ {
+  "t": "2026-12-08T12:45:00.136Z",
+  "type": "price",
+  "id": "rc-622-nw-3rd-ave",
+  "address": "622 NW 3rd Ave",
+  "from": 3750,
+  "price": 3300
+ },
+ {
+  "t": "2026-12-08T12:45:00.136Z",
+  "type": "price",
+  "id": "rc-4423-nw-36th-st",
+  "address": "4423 NW 36th St",
+  "from": 2250,
+  "price": 2200
+ },
+ {
+  "t": "2026-12-08T12:45:00.136Z",
+  "type": "price",
+  "id": "rc-2410-nw-54th-ter",
+  "address": "2410 NW 54th Ter",
+  "from": 2600,
+  "price": 2700
+ },
+ {
+  "t": "2026-12-08T12:45:00.136Z",
+  "type": "new",
+  "id": "rc-3800-sw-20th-ave-unit-305",
+  "address": "3800 SW 20th Ave #305",
+  "price": 700
+ },
+ {
+  "t": "2026-12-08T12:45:00.136Z",
+  "type": "new",
+  "id": "rc-4601-nw-31st-ter",
+  "address": "4601 NW 31st Ter",
+  "price": 1800
+ },
+ {
+  "t": "2026-12-08T12:45:00.136Z",
+  "type": "gone",
+  "id": "rc-528-nw-36th-st",
+  "address": "528 NW 36th St",
+  "price": 690
  }
 ]
