@@ -1868,5 +1868,12 @@
   "id": "rc-1312-nw-12th-st",
   "address": "1312 NW 12th St",
   "price": 1900
+ },
+ {
+  "t": "2026-12-09T23:44:57.026Z",
+  "type": "gone",
+  "id": "zw-1740-nw-3rd-pl-unit-2",
+  "address": "1740 NW 3rd Pl APT 2",
+  "price": 2900
  }
 ]
