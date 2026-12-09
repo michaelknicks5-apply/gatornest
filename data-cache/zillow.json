@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-08T23:43:51Z",
+ "checked": "2026-12-09T12:44:36Z",
  "complete": true,
  "count": 80,
  "furnished": 11,
  "furnishedKnown": true,
- "skippedPerRoom": 7,
+ "skippedPerRoom": 6,
  "problems": [],
  "listings": [
   {
@@ -548,21 +548,6 @@
    "furnished": true
   },
   {
-   "zpid": "42715948",
-   "address": "701 SW 28th St",
-   "zip": "32607",
-   "price": 2200,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1292,
-   "type": "house",
-   "complex": false,
-   "lat": 29.646017,
-   "lng": -82.36389,
-   "url": "https://www.zillow.com/homedetails/701-SW-28th-St-Gainesville-FL-32607/42715948_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "2084280615",
    "address": "1421 NW 6th Pl",
    "zip": "32603",
@@ -575,6 +560,21 @@
    "lat": 29.656773,
    "lng": -82.34124,
    "url": "https://www.zillow.com/homedetails/1421-NW-6th-Pl-Gainesville-FL-32603/2084280615_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "42715948",
+   "address": "701 SW 28th St",
+   "zip": "32607",
+   "price": 2200,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1292,
+   "type": "house",
+   "complex": false,
+   "lat": 29.646017,
+   "lng": -82.36389,
+   "url": "https://www.zillow.com/homedetails/701-SW-28th-St-Gainesville-FL-32607/42715948_zpid/",
    "furnished": false
   },
   {
@@ -1016,7 +1016,7 @@
    "zpid": "2103319997",
    "address": "926 SW 2nd Ave",
    "zip": "32601",
-   "price": 7763,
+   "price": 7630,
    "beds": 6,
    "baths": 3,
    "sqft": 2475,
