@@ -1784,5 +1784,89 @@
   "id": "rc-528-nw-36th-st",
   "address": "528 NW 36th St",
   "price": 690
+ },
+ {
+  "t": "2026-12-09T12:45:07.824Z",
+  "type": "price",
+  "id": "rc-879-sw-6th-st",
+  "address": "879 SW 6th St",
+  "from": 4800,
+  "price": 4400
+ },
+ {
+  "t": "2026-12-09T12:45:07.824Z",
+  "type": "price",
+  "id": "rc-893-sw-6th-st",
+  "address": "893 SW 6th St",
+  "from": 4800,
+  "price": 4400
+ },
+ {
+  "t": "2026-12-09T12:45:07.824Z",
+  "type": "price",
+  "id": "rc-885-sw-6th-st",
+  "address": "885 SW 6th St",
+  "from": 4800,
+  "price": 4400
+ },
+ {
+  "t": "2026-12-09T12:45:07.824Z",
+  "type": "price",
+  "id": "rc-861-sw-6th-st",
+  "address": "861 SW 6th St",
+  "from": 4800,
+  "price": 4400
+ },
+ {
+  "t": "2026-12-09T12:45:07.824Z",
+  "type": "price",
+  "id": "rc-1205-nw-9th-ave",
+  "address": "1205 NW 9th Ave",
+  "from": 4700,
+  "price": 4500
+ },
+ {
+  "t": "2026-12-09T12:45:07.824Z",
+  "type": "price",
+  "id": "rc-5179-nw-22nd-st",
+  "address": "5179 NW 22nd St",
+  "from": 2350,
+  "price": 2300
+ },
+ {
+  "t": "2026-12-09T12:45:07.824Z",
+  "type": "price",
+  "id": "rc-2410-nw-54th-ter",
+  "address": "2410 NW 54th Ter",
+  "from": 2700,
+  "price": 2600
+ },
+ {
+  "t": "2026-12-09T12:45:07.824Z",
+  "type": "new",
+  "id": "rc-6772-sw-13th-ln",
+  "address": "6772 SW 13th Ln",
+  "price": 3095
+ },
+ {
+  "t": "2026-12-09T12:45:07.824Z",
+  "type": "new",
+  "id": "rc-1593-nw-29th-rd-unit-5",
+  "address": "1593 NW 29th Rd #5",
+  "price": 1875
+ },
+ {
+  "t": "2026-12-09T12:45:07.824Z",
+  "type": "new",
+  "id": "rc-407-sw-7th-pl",
+  "address": "407 SW 7th Pl",
+  "price": 650
+ },
+ {
+  "t": "2026-12-09T12:45:07.824Z",
+  "type": "gone",
+  "id": "rc-1312-nw-12th-st",
+  "address": "1312 NW 12th St",
+  "price": 1900
  }
 ]
