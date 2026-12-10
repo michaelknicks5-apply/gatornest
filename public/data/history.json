@@ -2144,5 +2144,27 @@
   "id": "rc-925-nw-22nd-st-unit-3",
   "address": "925 NW 22nd St #3",
   "price": 5990
+ },
+ {
+  "t": "2026-12-10T23:45:00.178Z",
+  "type": "new",
+  "id": "zw-1702-sw-35th-pl",
+  "address": "1702 SW 35th Pl",
+  "price": 5500
+ },
+ {
+  "t": "2026-12-10T23:45:00.178Z",
+  "type": "new",
+  "id": "zw-536-sw-7th-ave",
+  "address": "536 SW 7th Ave",
+  "price": 5000
+ },
+ {
+  "t": "2026-12-10T23:45:00.178Z",
+  "type": "price",
+  "id": "zw-926-sw-2nd-ave",
+  "address": "926 SW 2nd Ave",
+  "from": 7663,
+  "price": 7261
  }
 ]

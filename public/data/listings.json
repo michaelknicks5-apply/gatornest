@@ -41,7 +41,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-23T09:05:35.582Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-23T09:05:35.582Z",
@@ -169,11 +169,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.322,
+    "estRent": 2000,
+    "pct": 0.331,
     "label": "good",
-    "why": "$1,339 is 32% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,339 is 33% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    }
   }
  },
@@ -225,7 +225,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T10:53:48.092Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-02T10:53:48.092Z",
@@ -261,7 +261,7 @@
     "pct": -0.346,
     "label": "high",
     "why": "$3,600 is 35% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    }
   }
  },
@@ -307,7 +307,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -339,11 +339,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.456,
+    "estRent": 2000,
+    "pct": 0.463,
     "label": "good",
-    "why": "$1,074 is 46% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,074 is 46% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    }
   },
   "perBed": true
@@ -390,7 +390,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -426,7 +426,7 @@
     "pct": -0.631,
     "label": "high",
     "why": "$3,222 is 63% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -472,7 +472,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-03-12T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -577,11 +577,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.659,
+    "estRent": 2000,
+    "pct": 0.663,
     "label": "good",
-    "why": "$674 is 66% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$674 is 66% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -651,7 +651,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -761,7 +761,7 @@
     "pct": -0.738,
     "label": "high",
     "why": "$4,650 is 74% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -783,7 +783,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/1022-NW-4th-Ave-Gainesville-FL-32601/42735774_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-1041-ne-20th-pl",
@@ -833,7 +833,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-11T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -934,11 +934,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.114,
+    "estRent": 2000,
+    "pct": 0.125,
     "label": "good",
-    "why": "$1,750 is 11% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,750 is 13% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -1007,7 +1007,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-03T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -1117,7 +1117,7 @@
     "pct": -0.418,
     "label": "high",
     "why": "$2,800 is 42% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -1187,7 +1187,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-04T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -1292,7 +1292,7 @@
     "pct": -0.468,
     "label": "high",
     "why": "$2,900 is 47% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -1361,7 +1361,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-12T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -1471,7 +1471,7 @@
     "pct": -0.468,
     "label": "high",
     "why": "$2,900 is 47% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -1535,7 +1535,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -1645,7 +1645,7 @@
     "pct": -0.996,
     "label": "high",
     "why": "$5,340 is 100% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -1667,7 +1667,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/1095-NW-5th-Ave-Gainesville-FL-32601/465858154_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-1111-se-6th-ave",
@@ -1717,7 +1717,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-20T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -1818,11 +1818,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.038,
+    "estRent": 2000,
+    "pct": 0.05,
     "label": "fair",
-    "why": "$1,900 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,900 is in line with about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -1891,7 +1891,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -2001,7 +2001,7 @@
     "pct": -0.519,
     "label": "high",
     "why": "$3,000 is 52% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -2065,7 +2065,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-05T12:44:49.750Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-05T12:44:49.750Z",
@@ -2097,11 +2097,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.266,
+    "estRent": 2000,
+    "pct": 0.275,
     "label": "good",
-    "why": "$1,450 is 27% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,450 is 28% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    }
   }
  },
@@ -2147,7 +2147,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-03T12:45:11.712Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-03T12:45:11.712Z",
@@ -2183,7 +2183,7 @@
     "pct": -0.443,
     "label": "high",
     "why": "$2,850 is 44% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -2229,7 +2229,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-27T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -2339,7 +2339,7 @@
     "pct": -0.443,
     "label": "high",
     "why": "$2,850 is 44% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -2409,7 +2409,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-19T21:34:32.817Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-19T21:34:32.817Z",
@@ -2532,7 +2532,7 @@
     "pct": -0.494,
     "label": "high",
     "why": "$2,950 is 49% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "flood": {
     "zone": "X",
@@ -2583,7 +2583,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -2615,11 +2615,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 4000,
-    "pct": 0.725,
+    "estRent": 4125,
+    "pct": 0.734,
     "label": "good",
-    "why": "$1,099 is 73% below about $4,000 for similar 5-bed listings.",
-    "comps": 113
+    "why": "$1,099 is 73% below about $4,125 for similar 5-bed listings.",
+    "comps": 115
    }
   },
   "perBed": true
@@ -2666,7 +2666,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-22T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -2796,7 +2796,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/1205-NW-9th-Ave-Gainesville-FL-32601/2100315567_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-1212-nw-4th-ave",
@@ -2840,7 +2840,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-03T12:45:11.712Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-03T12:45:11.712Z",
@@ -2876,7 +2876,7 @@
     "pct": -0.671,
     "label": "high",
     "why": "$3,300 is 67% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -2922,7 +2922,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-07-06T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -3032,7 +3032,7 @@
     "pct": -0.008,
     "label": "fair",
     "why": "$1,990 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -3096,7 +3096,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -3128,11 +3128,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 4000,
-    "pct": 0.725,
+    "estRent": 4125,
+    "pct": 0.734,
     "label": "good",
-    "why": "$1,099 is 73% below about $4,000 for similar 5-bed listings.",
-    "comps": 113
+    "why": "$1,099 is 73% below about $4,125 for similar 5-bed listings.",
+    "comps": 115
    }
   },
   "perBed": true
@@ -3185,7 +3185,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T10:53:48.092Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-02T10:53:48.092Z",
@@ -3221,7 +3221,7 @@
     "pct": -0.519,
     "label": "high",
     "why": "$3,000 is 52% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -3267,7 +3267,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -3299,11 +3299,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.634,
+    "estRent": 2700,
+    "pct": 0.637,
     "label": "good",
-    "why": "$979 is 63% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$979 is 64% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    }
   },
   "perBed": true
@@ -3350,7 +3350,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-23T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -3455,7 +3455,7 @@
     "pct": -0.443,
     "label": "high",
     "why": "$2,850 is 44% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -3524,7 +3524,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -3629,7 +3629,7 @@
     "pct": -0.443,
     "label": "high",
     "why": "$2,850 is 44% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -3698,7 +3698,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-03T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -3808,7 +3808,7 @@
     "pct": -0.722,
     "label": "high",
     "why": "$3,400 is 72% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -3872,7 +3872,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -3904,11 +3904,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 4000,
-    "pct": 0.699,
+    "estRent": 4125,
+    "pct": 0.708,
     "label": "good",
-    "why": "$1,204 is 70% below about $4,000 for similar 5-bed listings.",
-    "comps": 113
+    "why": "$1,204 is 71% below about $4,125 for similar 5-bed listings.",
+    "comps": 115
    }
   },
   "perBed": true
@@ -3955,7 +3955,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -3987,11 +3987,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 4000,
-    "pct": 0.699,
+    "estRent": 4125,
+    "pct": 0.708,
     "label": "good",
-    "why": "$1,204 is 70% below about $4,000 for similar 5-bed listings.",
-    "comps": 113
+    "why": "$1,204 is 71% below about $4,125 for similar 5-bed listings.",
+    "comps": 115
    }
   },
   "perBed": true
@@ -4038,7 +4038,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-01T12:45:26.754Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-01T12:45:26.754Z",
@@ -4070,11 +4070,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.266,
+    "estRent": 2000,
+    "pct": 0.275,
     "label": "good",
-    "why": "$1,450 is 27% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,450 is 28% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    }
   }
  },
@@ -4126,7 +4126,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-10T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -4236,7 +4236,7 @@
     "pct": -0.468,
     "label": "high",
     "why": "$2,900 is 47% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -4300,7 +4300,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -4332,11 +4332,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.38,
+    "estRent": 2000,
+    "pct": 0.388,
     "label": "good",
-    "why": "$1,224 is 38% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,224 is 39% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    }
   }
  },
@@ -4382,7 +4382,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -4418,7 +4418,7 @@
     "pct": -0.859,
     "label": "high",
     "why": "$3,672 is 86% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -4464,7 +4464,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -4500,7 +4500,7 @@
     "pct": -0.859,
     "label": "high",
     "why": "$3,672 is 86% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -4546,7 +4546,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -4582,7 +4582,7 @@
     "pct": -0.859,
     "label": "high",
     "why": "$3,672 is 86% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -4628,7 +4628,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -4660,11 +4660,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 4000,
-    "pct": 0.699,
+    "estRent": 4125,
+    "pct": 0.708,
     "label": "good",
-    "why": "$1,204 is 70% below about $4,000 for similar 5-bed listings.",
-    "comps": 113
+    "why": "$1,204 is 71% below about $4,125 for similar 5-bed listings.",
+    "comps": 115
    }
   },
   "perBed": true
@@ -4711,7 +4711,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -4743,11 +4743,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 4000,
-    "pct": 0.699,
+    "estRent": 4125,
+    "pct": 0.708,
     "label": "good",
-    "why": "$1,204 is 70% below about $4,000 for similar 5-bed listings.",
-    "comps": 113
+    "why": "$1,204 is 71% below about $4,125 for similar 5-bed listings.",
+    "comps": 115
    }
   },
   "perBed": true
@@ -4794,7 +4794,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -4826,11 +4826,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 3750,
-    "pct": -0.605,
+    "estRent": 4000,
+    "pct": -0.505,
     "label": "high",
-    "why": "$6,020 is 61% above about $3,750 for similar 5-bed listings.",
-    "comps": 113
+    "why": "$6,020 is 51% above about $4,000 for similar 5-bed listings.",
+    "comps": 115
    }
   }
  },
@@ -4876,7 +4876,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -4908,11 +4908,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.546,
+    "estRent": 2700,
+    "pct": 0.55,
     "label": "good",
-    "why": "$1,214 is 55% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$1,214 is 55% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    }
   },
   "perBed": true
@@ -4965,7 +4965,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-31T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -5066,11 +5066,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.152,
+    "estRent": 2000,
+    "pct": 0.163,
     "label": "good",
-    "why": "$1,675 is 15% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,675 is 16% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -5139,7 +5139,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-08T12:45:00.136Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-08T12:45:00.136Z",
@@ -5171,11 +5171,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.089,
+    "estRent": 2000,
+    "pct": 0.1,
     "label": "good",
-    "why": "$1,800 is 9% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,800 is 10% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    }
   }
  },
@@ -5227,7 +5227,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-06-10T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -5333,11 +5333,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.178,
+    "estRent": 2700,
+    "pct": 0.185,
     "label": "good",
-    "why": "$2,200 is 18% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$2,200 is 19% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -5359,7 +5359,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/1410-NW-7th-Rd-Gainesville-FL-32603/42736359_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-1422-ne-16th-pl",
@@ -5409,7 +5409,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-11T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -5514,7 +5514,7 @@
     "pct": -0.063,
     "label": "fair",
     "why": "$2,100 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -5589,7 +5589,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-14T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -5690,11 +5690,11 @@
     }
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.103,
+    "estRent": 2700,
+    "pct": 0.111,
     "label": "good",
-    "why": "$2,400 is 10% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$2,400 is 11% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -5769,7 +5769,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-01T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -5870,11 +5870,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.101,
+    "estRent": 2000,
+    "pct": 0.113,
     "label": "good",
-    "why": "$1,775 is 10% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,775 is 11% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -5949,7 +5949,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-06T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -6050,11 +6050,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.241,
+    "estRent": 2000,
+    "pct": 0.25,
     "label": "good",
-    "why": "$1,500 is 24% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,500 is 25% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -6129,7 +6129,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-08T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -6230,11 +6230,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.041,
+    "estRent": 2000,
+    "pct": 0.053,
     "label": "fair",
-    "why": "$1,895 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,895 is in line with about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -6309,7 +6309,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-09T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -6414,7 +6414,7 @@
     "pct": -0.165,
     "label": "high",
     "why": "$2,300 is 16% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -6489,7 +6489,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-09T12:45:07.824Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-09T12:45:07.824Z",
@@ -6521,11 +6521,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.051,
+    "estRent": 2000,
+    "pct": 0.063,
     "label": "fair",
-    "why": "$1,875 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,875 is in line with about $2,000 for similar 3-bed listings.",
+    "comps": 225
    }
   }
  },
@@ -6577,7 +6577,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-04T08:37:42.038Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-04T08:37:42.038Z",
@@ -6613,7 +6613,7 @@
     "pct": -0.139,
     "label": "high",
     "why": "$2,250 is 14% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -6665,7 +6665,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-05T12:44:49.750Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-05T12:44:49.750Z",
@@ -6701,7 +6701,7 @@
     "pct": -0.215,
     "label": "high",
     "why": "$2,400 is 22% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -6747,7 +6747,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2023-09-04T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -6857,7 +6857,7 @@
     "pct": -0.165,
     "label": "high",
     "why": "$2,300 is 16% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -6921,7 +6921,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2025-10-28T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -7026,7 +7026,7 @@
     "pct": -0.084,
     "label": "high",
     "why": "$2,900 is 8% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -7095,7 +7095,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-01T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -7205,11 +7205,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.203,
+    "estRent": 2000,
+    "pct": 0.213,
     "label": "good",
-    "why": "$1,575 is 20% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,575 is 21% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -7273,7 +7273,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-04T08:37:42.038Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-04T08:37:42.038Z",
@@ -7309,7 +7309,7 @@
     "pct": -0.62,
     "label": "high",
     "why": "$3,200 is 62% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -7361,7 +7361,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-06-08T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -7467,11 +7467,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.241,
+    "estRent": 2000,
+    "pct": 0.25,
     "label": "good",
-    "why": "$1,500 is 24% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,500 is 25% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -7535,7 +7535,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2025-02-03T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -7641,11 +7641,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.063,
+    "estRent": 2000,
+    "pct": 0.075,
     "label": "fair",
-    "why": "$1,850 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,850 is in line with about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -7709,7 +7709,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-18T04:21:51.587Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-18T04:21:51.587Z",
@@ -7833,11 +7833,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.013,
+    "estRent": 2000,
+    "pct": 0.025,
     "label": "fair",
-    "why": "$1,950 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,950 is in line with about $2,000 for similar 3-bed listings.",
+    "comps": 225
    }
   }
  },
@@ -7889,7 +7889,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-01T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -7990,11 +7990,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0,
+    "estRent": 2000,
+    "pct": 0.013,
     "label": "fair",
-    "why": "$1,975 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,975 is in line with about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -8069,7 +8069,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-17T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -8170,11 +8170,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.063,
+    "estRent": 2000,
+    "pct": 0.075,
     "label": "fair",
-    "why": "$1,850 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,850 is in line with about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -8249,7 +8249,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-03-24T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -8363,7 +8363,7 @@
     "pct": -0.047,
     "label": "fair",
     "why": "$2,800 is in line with about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -8385,7 +8385,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/204-NW-3rd-St-Gainesville-FL-32601/2075698090_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-206-se-21st-ter-unit-1",
@@ -8435,7 +8435,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-25T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -8536,11 +8536,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.142,
+    "estRent": 2000,
+    "pct": 0.153,
     "label": "good",
-    "why": "$1,695 is 14% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,695 is 15% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -8615,7 +8615,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-25T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -8716,11 +8716,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.142,
+    "estRent": 2000,
+    "pct": 0.153,
     "label": "good",
-    "why": "$1,695 is 14% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,695 is 15% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -8795,7 +8795,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-25T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -8896,11 +8896,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.142,
+    "estRent": 2000,
+    "pct": 0.153,
     "label": "good",
-    "why": "$1,695 is 14% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,695 is 15% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -8975,7 +8975,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-24T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -9076,11 +9076,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.142,
+    "estRent": 2000,
+    "pct": 0.153,
     "label": "good",
-    "why": "$1,695 is 14% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,695 is 15% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -9155,7 +9155,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-25T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -9256,11 +9256,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.142,
+    "estRent": 2000,
+    "pct": 0.153,
     "label": "good",
-    "why": "$1,695 is 14% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,695 is 15% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -9335,7 +9335,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-25T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -9436,11 +9436,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.142,
+    "estRent": 2000,
+    "pct": 0.153,
     "label": "good",
-    "why": "$1,695 is 14% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,695 is 15% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -9515,7 +9515,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-25T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -9616,11 +9616,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.142,
+    "estRent": 2000,
+    "pct": 0.153,
     "label": "good",
-    "why": "$1,695 is 14% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,695 is 15% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -9695,7 +9695,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-25T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -9796,11 +9796,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.142,
+    "estRent": 2000,
+    "pct": 0.153,
     "label": "good",
-    "why": "$1,695 is 14% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,695 is 15% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -9875,7 +9875,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-07T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -9976,11 +9976,11 @@
     }
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.084,
+    "estRent": 2700,
+    "pct": 0.093,
     "label": "good",
-    "why": "$2,450 is 8% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$2,450 is 9% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -10007,7 +10007,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/2110-NW-54th-Ter-Gainesville-FL-32605/42713354_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-224-nw-13th-ave",
@@ -10051,7 +10051,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -10157,11 +10157,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.084,
+    "estRent": 2700,
+    "pct": 0.093,
     "label": "good",
-    "why": "$2,450 is 8% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$2,450 is 9% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -10183,7 +10183,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/224-NW-13th-Ave-Gainesville-FL-32601/42731388_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-2245-nw-16th-ter",
@@ -10227,7 +10227,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-21T12:46:05.211Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-21T12:46:05.211Z",
@@ -10351,11 +10351,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.218,
+    "estRent": 2000,
+    "pct": 0.228,
     "label": "good",
-    "why": "$1,545 is 22% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,545 is 23% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    }
   }
  },
@@ -10401,7 +10401,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-10T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -10506,7 +10506,7 @@
     "pct": -0.084,
     "label": "high",
     "why": "$2,900 is 8% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -10533,7 +10533,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/2253-SW-41st-Ln-Gainesville-FL-32608/42724297_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-2360-sw-archer-entire-rd-unit-1012",
@@ -10577,7 +10577,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-10T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -10678,11 +10678,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.089,
+    "estRent": 2000,
+    "pct": 0.1,
     "label": "good",
-    "why": "$1,800 is 9% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,800 is 10% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -10751,7 +10751,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-22T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -10852,11 +10852,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.089,
+    "estRent": 2000,
+    "pct": 0.1,
     "label": "good",
-    "why": "$1,800 is 9% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,800 is 10% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -10925,7 +10925,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-18T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -11031,11 +11031,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.192,
+    "estRent": 2000,
+    "pct": 0.203,
     "label": "good",
-    "why": "$1,595 is 19% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,595 is 20% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -11105,7 +11105,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-18T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -11210,7 +11210,7 @@
     "pct": -0.165,
     "label": "high",
     "why": "$2,300 is 16% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -11285,7 +11285,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-06T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -11414,7 +11414,7 @@
     "pct": -0.367,
     "label": "high",
     "why": "$2,700 is 37% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -11483,7 +11483,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2024-06-11T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -11588,11 +11588,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.203,
+    "estRent": 2000,
+    "pct": 0.213,
     "label": "good",
-    "why": "$1,575 is 20% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,575 is 21% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -11661,7 +11661,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-18T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -11762,11 +11762,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.114,
+    "estRent": 2000,
+    "pct": 0.125,
     "label": "good",
-    "why": "$1,750 is 11% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,750 is 13% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -11835,7 +11835,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-18T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -11936,11 +11936,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.013,
+    "estRent": 2000,
+    "pct": 0.025,
     "label": "fair",
-    "why": "$1,950 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,950 is in line with about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -12009,7 +12009,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2024-04-15T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -12122,11 +12122,11 @@
     }
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.813,
+    "estRent": 2700,
+    "pct": 0.815,
     "label": "good",
-    "why": "$500 is 81% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$500 is 81% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -12196,7 +12196,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-12T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -12302,11 +12302,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.516,
+    "estRent": 2700,
+    "pct": 0.52,
     "label": "good",
-    "why": "$1,295 is 52% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$1,295 is 52% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -12371,7 +12371,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-07T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -12481,11 +12481,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 3750,
-    "pct": -0.266,
+    "estRent": 4000,
+    "pct": -0.187,
     "label": "high",
-    "why": "$4,749 is 27% above about $3,750 for similar 5-bed listings.",
-    "comps": 113
+    "why": "$4,749 is 19% above about $4,000 for similar 5-bed listings.",
+    "comps": 115
    },
    "nearby": {
     "publix": {
@@ -12507,7 +12507,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/2710-W-University-Ave-Gainesville-FL-32607/463021026_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-2735-sw-35th-pl-unit-107",
@@ -12551,7 +12551,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-30T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -12652,11 +12652,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.165,
+    "estRent": 2000,
+    "pct": 0.175,
     "label": "good",
-    "why": "$1,650 is 16% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,650 is 18% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -12731,7 +12731,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-07-02T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -12837,11 +12837,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.316,
+    "estRent": 2000,
+    "pct": 0.325,
     "label": "good",
-    "why": "$1,350 is 32% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,350 is 33% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -12911,7 +12911,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-01T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -13012,11 +13012,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.038,
+    "estRent": 2000,
+    "pct": 0.05,
     "label": "fair",
-    "why": "$1,900 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,900 is in line with about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -13085,7 +13085,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-19T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -13190,11 +13190,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.684,
+    "estRent": 2000,
+    "pct": 0.688,
     "label": "good",
-    "why": "$624 is 68% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$624 is 69% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -13264,7 +13264,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-24T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -13369,11 +13369,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.296,
+    "estRent": 2000,
+    "pct": 0.305,
     "label": "good",
-    "why": "$1,391 is 30% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,391 is 30% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -13442,7 +13442,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2025-01-29T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -13548,11 +13548,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.165,
+    "estRent": 2000,
+    "pct": 0.175,
     "label": "good",
-    "why": "$1,650 is 16% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,650 is 18% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -13622,7 +13622,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-02-05T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -13728,11 +13728,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.165,
+    "estRent": 2000,
+    "pct": 0.175,
     "label": "good",
-    "why": "$1,650 is 16% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,650 is 18% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -13802,7 +13802,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-21T12:46:05.211Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-21T12:46:05.211Z",
@@ -13930,7 +13930,7 @@
     "pct": -0.165,
     "label": "high",
     "why": "$2,300 is 16% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -13976,7 +13976,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -14086,7 +14086,7 @@
     "pct": -0.047,
     "label": "fair",
     "why": "$2,800 is in line with about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -14108,7 +14108,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/313-NW-11th-St-Gainesville-FL-32601/2118436977_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-313-nw-34th-dr",
@@ -14158,7 +14158,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-12T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -14263,7 +14263,7 @@
     "pct": -0.114,
     "label": "high",
     "why": "$2,200 is 11% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -14332,7 +14332,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T10:53:48.092Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-02T10:53:48.092Z",
@@ -14368,7 +14368,7 @@
     "pct": -0.405,
     "label": "high",
     "why": "$2,775 is 41% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -14420,7 +14420,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-06T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -14521,11 +14521,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.013,
+    "estRent": 2000,
+    "pct": 0.025,
     "label": "fair",
-    "why": "$1,950 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,950 is in line with about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -14600,7 +14600,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-05T12:44:49.750Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-05T12:44:49.750Z",
@@ -14636,7 +14636,7 @@
     "pct": -0.316,
     "label": "high",
     "why": "$2,600 is 32% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -14682,7 +14682,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -14783,11 +14783,11 @@
     }
    },
    "deal": {
-    "estRent": 4000,
-    "pct": 0.15,
+    "estRent": 4125,
+    "pct": 0.176,
     "label": "good",
-    "why": "$3,400 is 15% below about $4,000 for similar 5-bed listings.",
-    "comps": 113
+    "why": "$3,400 is 18% below about $4,125 for similar 5-bed listings.",
+    "comps": 115
    },
    "nearby": {
     "publix": {
@@ -14814,7 +14814,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/3232-SW-42nd-Pl-Gainesville-FL-32608/42724561_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-3304-sw-49th-ter",
@@ -14864,7 +14864,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-07T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -14974,7 +14974,7 @@
     "pct": -0.494,
     "label": "high",
     "why": "$2,950 is 49% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -15038,7 +15038,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-19T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -15148,7 +15148,7 @@
     "pct": -0.899,
     "label": "high",
     "why": "$3,750 is 90% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -15212,7 +15212,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2025-10-31T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -15318,11 +15318,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.292,
+    "estRent": 2000,
+    "pct": 0.301,
     "label": "good",
-    "why": "$1,399 is 29% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,399 is 30% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -15386,7 +15386,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-03T12:45:11.712Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-03T12:45:11.712Z",
@@ -15418,11 +15418,11 @@
     "highRisk": true
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.673,
+    "estRent": 2000,
+    "pct": 0.678,
     "label": "good",
-    "why": "$645 is 67% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$645 is 68% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    }
   },
   "perBed": true
@@ -15475,7 +15475,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-12T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -15576,11 +15576,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.013,
+    "estRent": 2000,
+    "pct": 0.025,
     "label": "fair",
-    "why": "$1,950 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,950 is in line with about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -15655,7 +15655,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-29T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -15756,11 +15756,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": -0.003,
+    "estRent": 2000,
+    "pct": 0.01,
     "label": "fair",
-    "why": "$1,980 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,980 is in line with about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -15829,7 +15829,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2025-11-07T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -15930,11 +15930,11 @@
     }
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.795,
+    "estRent": 2700,
+    "pct": 0.797,
     "label": "good",
-    "why": "$549 is 79% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$549 is 80% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -16010,7 +16010,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-31T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -16111,11 +16111,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.19,
+    "estRent": 2000,
+    "pct": 0.2,
     "label": "good",
-    "why": "$1,600 is 19% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,600 is 20% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -16184,7 +16184,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-18T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -16285,11 +16285,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.19,
+    "estRent": 2000,
+    "pct": 0.2,
     "label": "good",
-    "why": "$1,600 is 19% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,600 is 20% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -16358,7 +16358,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -16459,11 +16459,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.304,
+    "estRent": 2000,
+    "pct": 0.313,
     "label": "good",
-    "why": "$1,375 is 30% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,375 is 31% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -16532,7 +16532,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-19T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -16638,11 +16638,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.165,
+    "estRent": 2000,
+    "pct": 0.175,
     "label": "good",
-    "why": "$1,650 is 16% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,650 is 18% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -16712,7 +16712,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-08T12:45:00.136Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-08T12:45:00.136Z",
@@ -16744,11 +16744,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.738,
+    "estRent": 2700,
+    "pct": 0.741,
     "label": "good",
-    "why": "$700 is 74% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$700 is 74% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    }
   },
   "perBed": true
@@ -16801,7 +16801,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-03-26T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -16911,11 +16911,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.402,
+    "estRent": 2700,
+    "pct": 0.407,
     "label": "good",
-    "why": "$1,600 is 40% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$1,600 is 41% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -16937,7 +16937,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/3800-SW-20th-Ave-APT-501-Gainesville-FL-32607/58880085_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-3800-sw-20th-ave-unit-rms-4-204",
@@ -16987,7 +16987,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-06-03T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -17093,11 +17093,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.813,
+    "estRent": 2700,
+    "pct": 0.815,
     "label": "good",
-    "why": "$500 is 81% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$500 is 81% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -17162,7 +17162,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -17267,7 +17267,7 @@
     "pct": -0.421,
     "label": "high",
     "why": "$3,800 is 42% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -17294,7 +17294,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/390-SW-7th-Pl-Gainesville-FL-32601/466201582_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-3921-sw-34th-st-unit-105",
@@ -17338,7 +17338,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-07-14T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -17444,11 +17444,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.14,
+    "estRent": 2700,
+    "pct": 0.148,
     "label": "good",
-    "why": "$2,300 is 14% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$2,300 is 15% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -17470,7 +17470,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/3921-SW-34th-St-APT-105-Gainesville-FL-32608/2091972270_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-3921-sw-34th-st-unit-301",
@@ -17520,7 +17520,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-06T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -17621,11 +17621,11 @@
     }
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.402,
+    "estRent": 2700,
+    "pct": 0.407,
     "label": "good",
-    "why": "$1,600 is 40% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$1,600 is 41% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -17694,7 +17694,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-02-19T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -17800,11 +17800,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.794,
+    "estRent": 2700,
+    "pct": 0.796,
     "label": "good",
-    "why": "$550 is 79% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$550 is 80% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -17869,7 +17869,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -17974,7 +17974,7 @@
     "pct": -0.421,
     "label": "high",
     "why": "$3,800 is 42% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -18051,7 +18051,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-26T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -18156,7 +18156,7 @@
     "pct": -0.271,
     "label": "high",
     "why": "$3,400 is 27% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -18183,7 +18183,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/3951-SW-1st-Ave-Gainesville-FL-32607/42716772_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-4000-sw-23rd-st-unit-1-106",
@@ -18233,7 +18233,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-03-15T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -18339,11 +18339,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.252,
+    "estRent": 2700,
+    "pct": 0.259,
     "label": "good",
-    "why": "$2,000 is 25% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$2,000 is 26% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -18413,7 +18413,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-07-20T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -18534,11 +18534,11 @@
     }
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.215,
+    "estRent": 2700,
+    "pct": 0.222,
     "label": "good",
-    "why": "$2,100 is 21% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$2,100 is 22% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -18608,7 +18608,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2025-09-09T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -18718,7 +18718,7 @@
     "pct": -0.705,
     "label": "high",
     "why": "$4,560 is 70% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -18788,7 +18788,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-09T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -18893,7 +18893,7 @@
     "pct": -0.342,
     "label": "high",
     "why": "$2,650 is 34% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -18968,7 +18968,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-21T12:46:05.211Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-21T12:46:05.211Z",
@@ -19096,7 +19096,7 @@
     "pct": -0.418,
     "label": "high",
     "why": "$2,800 is 42% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -19142,7 +19142,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-09T12:45:07.824Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-09T12:45:07.824Z",
@@ -19174,11 +19174,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.757,
+    "estRent": 2700,
+    "pct": 0.759,
     "label": "good",
-    "why": "$650 is 76% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$650 is 76% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    }
   },
   "perBed": true
@@ -19231,7 +19231,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-02-06T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -19341,7 +19341,7 @@
     "pct": -0.253,
     "label": "high",
     "why": "$2,475 is 25% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -19405,7 +19405,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-30T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -19510,7 +19510,7 @@
     "pct": -1.243,
     "label": "high",
     "why": "$6,000 is 124% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -19537,7 +19537,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/420-NW-3rd-Ave-Gainesville-FL-32601/460628438_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-4219-nw-30th-ter",
@@ -19587,7 +19587,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-07-27T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -19692,7 +19692,7 @@
     "pct": -0.038,
     "label": "fair",
     "why": "$2,050 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -19767,7 +19767,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-10T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -19868,11 +19868,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0,
+    "estRent": 2000,
+    "pct": 0.013,
     "label": "fair",
-    "why": "$1,975 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,975 is in line with about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -19941,7 +19941,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-26T05:04:22.973Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-26T05:04:22.973Z",
@@ -19973,11 +19973,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.041,
+    "estRent": 2000,
+    "pct": 0.053,
     "label": "fair",
-    "why": "$1,895 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,895 is in line with about $2,000 for similar 3-bed listings.",
+    "comps": 225
    }
   }
  },
@@ -20029,7 +20029,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-05T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -20134,11 +20134,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.013,
+    "estRent": 2000,
+    "pct": 0.025,
     "label": "fair",
-    "why": "$1,950 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,950 is in line with about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -20213,7 +20213,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-05-12T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -20323,11 +20323,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.165,
+    "estRent": 2000,
+    "pct": 0.175,
     "label": "good",
-    "why": "$1,650 is 16% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,650 is 18% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -20397,7 +20397,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-26T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -20498,11 +20498,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.038,
+    "estRent": 2000,
+    "pct": 0.05,
     "label": "fair",
-    "why": "$1,900 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,900 is in line with about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -20571,7 +20571,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-26T05:04:22.973Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-26T05:04:22.973Z",
@@ -20611,7 +20611,7 @@
     "pct": -0.114,
     "label": "high",
     "why": "$2,200 is 11% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -20663,7 +20663,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-02T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -20764,11 +20764,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.063,
+    "estRent": 2000,
+    "pct": 0.075,
     "label": "fair",
-    "why": "$1,850 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,850 is in line with about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -20837,7 +20837,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-03T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -20942,7 +20942,7 @@
     "pct": -0.165,
     "label": "high",
     "why": "$2,300 is 16% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -20969,7 +20969,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/4527-NW-36th-Dr-Gainesville-FL-32605/42707094_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-4601-nw-31st-ter",
@@ -21019,7 +21019,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-08T12:45:00.136Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-08T12:45:00.136Z",
@@ -21051,11 +21051,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.089,
+    "estRent": 2000,
+    "pct": 0.1,
     "label": "good",
-    "why": "$1,800 is 9% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,800 is 10% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    }
   }
  },
@@ -21107,7 +21107,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-04T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -21212,7 +21212,7 @@
     "pct": -0.152,
     "label": "high",
     "why": "$2,275 is 15% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -21287,7 +21287,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -21388,11 +21388,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.038,
+    "estRent": 2000,
+    "pct": 0.05,
     "label": "fair",
-    "why": "$1,900 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,900 is in line with about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -21467,7 +21467,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-14T17:08:16.245Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-14T17:08:16.245Z",
@@ -21595,7 +21595,7 @@
     "pct": -0.266,
     "label": "high",
     "why": "$2,500 is 27% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -21641,7 +21641,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-14T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -21746,11 +21746,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.165,
+    "estRent": 2000,
+    "pct": 0.175,
     "label": "good",
-    "why": "$1,650 is 16% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,650 is 18% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -21819,7 +21819,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-14T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -21924,11 +21924,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.165,
+    "estRent": 2000,
+    "pct": 0.175,
     "label": "good",
-    "why": "$1,650 is 16% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,650 is 18% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -21997,7 +21997,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2025-10-20T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -22111,7 +22111,7 @@
     "pct": -0.01,
     "label": "fair",
     "why": "$1,995 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -22181,7 +22181,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-08T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -22282,11 +22282,11 @@
     }
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.032,
+    "estRent": 2700,
+    "pct": 0.041,
     "label": "fair",
-    "why": "$2,590 is in line with about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$2,590 is in line with about $2,700 for similar 4-bed listings.",
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -22313,7 +22313,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/5147-SW-47th-Ln-Gainesville-FL-32608/338514813_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-516-sw-7th-pl",
@@ -22357,7 +22357,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-24T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -22467,7 +22467,7 @@
     "pct": -0.346,
     "label": "high",
     "why": "$3,600 is 35% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -22489,7 +22489,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/516-SW-7th-Pl-Gainesville-FL-32601/460590188_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-5166-sw-48th-ln",
@@ -22539,7 +22539,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-22T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -22640,11 +22640,11 @@
     }
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.028,
+    "estRent": 2700,
+    "pct": 0.037,
     "label": "fair",
-    "why": "$2,600 is in line with about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$2,600 is in line with about $2,700 for similar 4-bed listings.",
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -22671,7 +22671,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/5166-SW-48th-Ln-Gainesville-FL-32608/2057827261_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-5179-nw-22nd-st",
@@ -22721,7 +22721,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-10T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -22830,7 +22830,7 @@
     "pct": -0.165,
     "label": "high",
     "why": "$2,300 is 16% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -22899,7 +22899,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-06T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -23000,11 +23000,11 @@
     }
    },
    "deal": {
-    "estRent": 3750,
-    "pct": -0.333,
+    "estRent": 4000,
+    "pct": -0.25,
     "label": "high",
-    "why": "$5,000 is 33% above about $3,750 for similar 5-bed listings.",
-    "comps": 113
+    "why": "$5,000 is 25% above about $4,000 for similar 5-bed listings.",
+    "comps": 115
    },
    "nearby": {
     "publix": {
@@ -23081,7 +23081,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -23186,11 +23186,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.165,
+    "estRent": 2000,
+    "pct": 0.175,
     "label": "good",
-    "why": "$1,650 is 16% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,650 is 18% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -23265,7 +23265,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -23297,11 +23297,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.177,
+    "estRent": 2000,
+    "pct": 0.188,
     "label": "good",
-    "why": "$1,625 is 18% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,625 is 19% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    }
   }
  },
@@ -23353,7 +23353,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-09T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -23458,7 +23458,7 @@
     "pct": -0.165,
     "label": "high",
     "why": "$2,300 is 16% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -23533,7 +23533,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T10:53:48.092Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-02T10:53:48.092Z",
@@ -23569,7 +23569,7 @@
     "pct": -0.013,
     "label": "fair",
     "why": "$2,000 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -23621,7 +23621,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-01T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -23722,11 +23722,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.19,
+    "estRent": 2000,
+    "pct": 0.2,
     "label": "good",
-    "why": "$1,600 is 19% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,600 is 20% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -23795,7 +23795,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -23937,7 +23937,7 @@
     "pct": -0.234,
     "label": "high",
     "why": "$3,300 is 23% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -24001,7 +24001,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -24111,7 +24111,7 @@
     "pct": -0.234,
     "label": "high",
     "why": "$3,300 is 23% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -24175,7 +24175,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -24280,7 +24280,7 @@
     "pct": -0.234,
     "label": "high",
     "why": "$3,300 is 23% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -24349,7 +24349,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -24459,7 +24459,7 @@
     "pct": -0.234,
     "label": "high",
     "why": "$3,300 is 23% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -24523,7 +24523,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -24633,7 +24633,7 @@
     "pct": -0.234,
     "label": "high",
     "why": "$3,300 is 23% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -24697,7 +24697,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -24807,7 +24807,7 @@
     "pct": -0.234,
     "label": "high",
     "why": "$3,300 is 23% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -24871,7 +24871,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -24977,11 +24977,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 4000,
-    "pct": 0.063,
-    "label": "fair",
-    "why": "$3,750 is in line with about $4,000 for similar 5-bed listings.",
-    "comps": 113
+    "estRent": 4125,
+    "pct": 0.091,
+    "label": "good",
+    "why": "$3,750 is 9% below about $4,125 for similar 5-bed listings.",
+    "comps": 115
    },
    "nearby": {
     "publix": {
@@ -25045,7 +25045,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -25146,11 +25146,11 @@
     }
    },
    "deal": {
-    "estRent": 4000,
-    "pct": 0.063,
-    "label": "fair",
-    "why": "$3,750 is in line with about $4,000 for similar 5-bed listings.",
-    "comps": 113
+    "estRent": 4125,
+    "pct": 0.091,
+    "label": "good",
+    "why": "$3,750 is 9% below about $4,125 for similar 5-bed listings.",
+    "comps": 115
    },
    "nearby": {
     "publix": {
@@ -25219,7 +25219,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -25325,11 +25325,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 4000,
-    "pct": 0.063,
-    "label": "fair",
-    "why": "$3,750 is in line with about $4,000 for similar 5-bed listings.",
-    "comps": 113
+    "estRent": 4125,
+    "pct": 0.091,
+    "label": "good",
+    "why": "$3,750 is 9% below about $4,125 for similar 5-bed listings.",
+    "comps": 115
    },
    "nearby": {
     "publix": {
@@ -25395,7 +25395,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -25500,7 +25500,7 @@
     "pct": -0.234,
     "label": "high",
     "why": "$3,300 is 23% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -25569,7 +25569,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -25674,7 +25674,7 @@
     "pct": -0.234,
     "label": "high",
     "why": "$3,300 is 23% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -25749,7 +25749,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-12T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -25850,11 +25850,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.203,
+    "estRent": 2000,
+    "pct": 0.213,
     "label": "good",
-    "why": "$1,575 is 20% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,575 is 21% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -25923,7 +25923,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -25959,7 +25959,7 @@
     "pct": -0.631,
     "label": "high",
     "why": "$3,222 is 63% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -26005,7 +26005,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -26037,11 +26037,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.456,
+    "estRent": 2000,
+    "pct": 0.463,
     "label": "good",
-    "why": "$1,074 is 46% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,074 is 46% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    }
   },
   "perBed": true
@@ -26088,7 +26088,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -26124,7 +26124,7 @@
     "pct": -0.631,
     "label": "high",
     "why": "$3,222 is 63% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -26170,7 +26170,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -26275,7 +26275,7 @@
     "pct": -0.458,
     "label": "high",
     "why": "$3,900 is 46% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -26302,7 +26302,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/640-SW-5th-St-Gainesville-FL-32601/2066867451_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-6519-w-newberry-rd-unit-910",
@@ -26352,7 +26352,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-05T12:44:49.750Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-05T12:44:49.750Z",
@@ -26384,11 +26384,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.139,
+    "estRent": 2000,
+    "pct": 0.15,
     "label": "good",
-    "why": "$1,700 is 14% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,700 is 15% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    }
   }
  },
@@ -26440,7 +26440,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-11T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -26541,11 +26541,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.114,
+    "estRent": 2000,
+    "pct": 0.125,
     "label": "good",
-    "why": "$1,750 is 11% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,750 is 13% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -26620,7 +26620,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-09T12:45:07.824Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-09T12:45:07.824Z",
@@ -26656,7 +26656,7 @@
     "pct": -0.567,
     "label": "high",
     "why": "$3,095 is 57% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -26702,7 +26702,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-31T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -26803,11 +26803,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.19,
+    "estRent": 2000,
+    "pct": 0.2,
     "label": "good",
-    "why": "$1,600 is 19% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,600 is 20% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -26876,7 +26876,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T10:53:48.092Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-02T10:53:48.092Z",
@@ -26912,7 +26912,7 @@
     "pct": -0.266,
     "label": "high",
     "why": "$2,500 is 27% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -26958,7 +26958,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-01-16T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -27059,11 +27059,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.658,
+    "estRent": 2000,
+    "pct": 0.663,
     "label": "good",
-    "why": "$675 is 66% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$675 is 66% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -27133,7 +27133,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -27165,11 +27165,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.494,
+    "estRent": 2000,
+    "pct": 0.5,
     "label": "good",
-    "why": "$999 is 49% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$999 is 50% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    }
   },
   "perBed": true
@@ -27216,7 +27216,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -27248,11 +27248,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.494,
+    "estRent": 2000,
+    "pct": 0.5,
     "label": "good",
-    "why": "$999 is 49% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$999 is 50% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    }
   },
   "perBed": true
@@ -27299,7 +27299,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -27331,11 +27331,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.494,
+    "estRent": 2000,
+    "pct": 0.5,
     "label": "good",
-    "why": "$999 is 49% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$999 is 50% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    }
   },
   "perBed": true
@@ -27388,7 +27388,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-21T12:46:05.211Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-21T12:46:05.211Z",
@@ -27512,11 +27512,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.041,
+    "estRent": 2000,
+    "pct": 0.053,
     "label": "fair",
-    "why": "$1,895 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,895 is in line with about $2,000 for similar 3-bed listings.",
+    "comps": 225
    }
   }
  },
@@ -27562,7 +27562,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -27598,7 +27598,7 @@
     "pct": -0.517,
     "label": "high",
     "why": "$2,997 is 52% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -27644,7 +27644,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -27676,11 +27676,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.494,
+    "estRent": 2000,
+    "pct": 0.5,
     "label": "good",
-    "why": "$999 is 49% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$999 is 50% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    }
   },
   "perBed": true
@@ -27727,7 +27727,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -27763,7 +27763,7 @@
     "pct": -0.517,
     "label": "high",
     "why": "$2,997 is 52% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -27809,7 +27809,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -27845,7 +27845,7 @@
     "pct": -0.517,
     "label": "high",
     "why": "$2,997 is 52% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -27891,7 +27891,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -27923,11 +27923,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.494,
+    "estRent": 2000,
+    "pct": 0.5,
     "label": "good",
-    "why": "$999 is 49% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$999 is 50% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    }
   },
   "perBed": true
@@ -27980,7 +27980,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-08T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -28081,11 +28081,11 @@
     }
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.065,
+    "estRent": 2700,
+    "pct": 0.074,
     "label": "fair",
-    "why": "$2,500 is in line with about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$2,500 is in line with about $2,700 for similar 4-bed listings.",
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -28112,7 +28112,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/729-NW-34th-St-Gainesville-FL-32607/42716360_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-765-nw-9th-st",
@@ -28156,7 +28156,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-19T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -28262,11 +28262,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 3750,
-    "pct": -0.12,
-    "label": "high",
-    "why": "$4,200 is 12% above about $3,750 for similar 5-bed listings.",
-    "comps": 113
+    "estRent": 4000,
+    "pct": -0.05,
+    "label": "fair",
+    "why": "$4,200 is in line with about $4,000 for similar 5-bed listings.",
+    "comps": 115
    },
    "nearby": {
     "publix": {
@@ -28288,7 +28288,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/765-NW-9th-St-Gainesville-FL-32601/250765538_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-808-nw-7th-pl",
@@ -28332,7 +28332,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -28442,7 +28442,7 @@
     "pct": -0.722,
     "label": "high",
     "why": "$3,400 is 72% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -28506,7 +28506,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-08T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -28616,7 +28616,7 @@
     "pct": -0.367,
     "label": "high",
     "why": "$2,700 is 37% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -28680,7 +28680,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -28785,7 +28785,7 @@
     "pct": -0.271,
     "label": "high",
     "why": "$3,400 is 27% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -28812,7 +28812,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/814-NW-7th-Pl-Gainesville-FL-32601/42735719_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-816-nw-7th-pl",
@@ -28856,7 +28856,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -28966,7 +28966,7 @@
     "pct": -0.367,
     "label": "high",
     "why": "$2,700 is 37% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -29030,7 +29030,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-11T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -29136,11 +29136,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 4800,
-    "pct": -0.75,
+    "estRent": 4925,
+    "pct": -0.706,
     "label": "high",
-    "why": "$8,400 is 75% above about $4,800 for similar 6-bed listings.",
-    "comps": 29
+    "why": "$8,400 is 71% above about $4,925 for similar 6-bed listings.",
+    "comps": 30
    },
    "nearby": {
     "publix": {
@@ -29162,7 +29162,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/824-SW-9th-St-Gainesville-FL-32601/42736721_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-825-sw-55th-ter",
@@ -29206,7 +29206,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-04T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -29307,11 +29307,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.139,
+    "estRent": 2000,
+    "pct": 0.15,
     "label": "good",
-    "why": "$1,700 is 14% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,700 is 15% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -29380,7 +29380,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-11T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -29481,11 +29481,11 @@
     }
    },
    "deal": {
-    "estRent": 4800,
-    "pct": -0.75,
+    "estRent": 4925,
+    "pct": -0.706,
     "label": "high",
-    "why": "$8,400 is 75% above about $4,800 for similar 6-bed listings.",
-    "comps": 29
+    "why": "$8,400 is 71% above about $4,925 for similar 6-bed listings.",
+    "comps": 30
    },
    "nearby": {
     "publix": {
@@ -29512,7 +29512,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/834-SW-9th-St-Gainesville-FL-32601/42736719_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-852-sw-58th-ter",
@@ -29556,7 +29556,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-12T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -29662,11 +29662,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.142,
+    "estRent": 2000,
+    "pct": 0.153,
     "label": "good",
-    "why": "$1,695 is 14% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,695 is 15% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -29730,7 +29730,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -29844,7 +29844,7 @@
     "pct": -0.645,
     "label": "high",
     "why": "$4,400 is 64% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -29866,7 +29866,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/861-SW-6th-St-Gainesville-FL-32601/465853770_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-873-sw-5th-ter",
@@ -29910,7 +29910,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -30016,11 +30016,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 3750,
-    "pct": -0.267,
+    "estRent": 4000,
+    "pct": -0.187,
     "label": "high",
-    "why": "$4,750 is 27% above about $3,750 for similar 5-bed listings.",
-    "comps": 113
+    "why": "$4,750 is 19% above about $4,000 for similar 5-bed listings.",
+    "comps": 115
    },
    "nearby": {
     "publix": {
@@ -30042,7 +30042,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/873-SW-5th-Ter-Gainesville-FL-32601/2067161909_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-879-sw-6th-st",
@@ -30086,7 +30086,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -30200,7 +30200,7 @@
     "pct": -0.645,
     "label": "high",
     "why": "$4,400 is 64% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -30222,7 +30222,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/879-SW-6th-St-Gainesville-FL-32601/465853772_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-885-sw-6th-st",
@@ -30266,7 +30266,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -30375,7 +30375,7 @@
     "pct": -0.645,
     "label": "high",
     "why": "$4,400 is 64% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -30402,7 +30402,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/885-SW-6th-St-Gainesville-FL-32601/465853778_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-893-sw-6th-st",
@@ -30446,7 +30446,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -30560,7 +30560,7 @@
     "pct": -0.645,
     "label": "high",
     "why": "$4,400 is 64% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -30582,7 +30582,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/893-SW-6th-St-Gainesville-FL-32601/465853771_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "rc-900-sw-62nd-blvd-unit-1",
@@ -30632,7 +30632,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-26T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -30733,11 +30733,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.091,
+    "estRent": 2000,
+    "pct": 0.103,
     "label": "good",
-    "why": "$1,795 is 9% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,795 is 10% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -30812,7 +30812,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-25T12:44:42.551Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-25T12:44:42.551Z",
@@ -30839,11 +30839,11 @@
     }
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.165,
+    "estRent": 2000,
+    "pct": 0.175,
     "label": "good",
-    "why": "$1,650 is 16% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$1,650 is 18% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    },
    "flood": {
     "zone": "X",
@@ -30900,7 +30900,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T10:53:48.092Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-02T10:53:48.092Z",
@@ -30932,11 +30932,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.103,
+    "estRent": 2700,
+    "pct": 0.111,
     "label": "good",
-    "why": "$2,400 is 10% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$2,400 is 11% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    }
   }
  },
@@ -30982,7 +30982,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-08T12:45:00.136Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-08T12:45:00.136Z",
@@ -31018,7 +31018,7 @@
     "pct": -0.342,
     "label": "high",
     "why": "$2,650 is 34% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -31070,7 +31070,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-14T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -31171,11 +31171,11 @@
     }
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.516,
+    "estRent": 2700,
+    "pct": 0.52,
     "label": "good",
-    "why": "$1,295 is 52% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$1,295 is 52% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -31245,7 +31245,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-07-11T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -31346,11 +31346,11 @@
     }
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.626,
+    "estRent": 2700,
+    "pct": 0.63,
     "label": "good",
-    "why": "$1,000 is 63% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$1,000 is 63% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    },
    "nearby": {
     "publix": {
@@ -31426,7 +31426,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-03T12:45:11.712Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-03T12:45:11.712Z",
@@ -31458,11 +31458,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 4000,
-    "pct": 0.125,
+    "estRent": 4125,
+    "pct": 0.152,
     "label": "good",
-    "why": "$3,500 is 13% below about $4,000 for similar 5-bed listings.",
-    "comps": 113
+    "why": "$3,500 is 15% below about $4,125 for similar 5-bed listings.",
+    "comps": 115
    }
   }
  },
@@ -31508,7 +31508,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-08T12:45:00.136Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-08T12:45:00.136Z",
@@ -31544,7 +31544,7 @@
     "pct": -0.013,
     "label": "fair",
     "why": "$2,000 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -31596,7 +31596,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-19T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -31701,7 +31701,7 @@
     "pct": -0.01,
     "label": "fair",
     "why": "$1,995 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -31770,7 +31770,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-21T12:46:05.211Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-21T12:46:05.211Z",
@@ -31898,7 +31898,7 @@
     "pct": -0.266,
     "label": "high",
     "why": "$2,500 is 27% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -31944,7 +31944,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-30T00:00:00.000Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -32049,7 +32049,7 @@
     "pct": -0.114,
     "label": "high",
     "why": "$2,200 is 11% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    },
    "nearby": {
     "publix": {
@@ -32118,7 +32118,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -32150,11 +32150,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 1975,
-    "pct": 0.494,
+    "estRent": 2000,
+    "pct": 0.5,
     "label": "good",
-    "why": "$999 is 49% below about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "why": "$999 is 50% below about $2,000 for similar 3-bed listings.",
+    "comps": 225
    }
   },
   "perBed": true
@@ -32201,7 +32201,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-10T12:44:54.168Z",
+  "lastSeen": "2026-12-10T23:45:00.178Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -32237,7 +32237,7 @@
     "pct": -0.517,
     "label": "high",
     "why": "$2,997 is 52% above about $1,975 for similar 3-bed listings.",
-    "comps": 224
+    "comps": 225
    }
   }
  },
@@ -32284,7 +32284,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -32412,7 +32412,7 @@
     "pct": -0.645,
     "label": "high",
     "why": "$4,400 is 64% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    }
   }
  },
@@ -32458,7 +32458,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-01T23:45:37.898Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-12-01T23:45:37.898Z",
@@ -32489,7 +32489,7 @@
     "pct": -0.645,
     "label": "high",
     "why": "$4,400 is 64% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "flood": {
     "zone": "X",
@@ -32540,7 +32540,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-03T23:45:16.247Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-12-03T23:45:16.247Z",
@@ -32576,7 +32576,7 @@
     "pct": -0.121,
     "label": "high",
     "why": "$3,000 is 12% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    }
   }
  },
@@ -32622,7 +32622,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-03T23:45:16.247Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-12-03T23:45:16.247Z",
@@ -32658,7 +32658,7 @@
     "pct": -0.121,
     "label": "high",
     "why": "$3,000 is 12% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    }
   }
  },
@@ -32705,7 +32705,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -32829,11 +32829,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 3750,
-    "pct": -0.667,
+    "estRent": 4000,
+    "pct": -0.562,
     "label": "high",
-    "why": "$6,250 is 67% above about $3,750 for similar 5-bed listings.",
-    "comps": 113
+    "why": "$6,250 is 56% above about $4,000 for similar 5-bed listings.",
+    "comps": 115
    }
   }
  },
@@ -32879,7 +32879,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-04T12:44:42.179Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-12-04T12:44:42.179Z",
@@ -32910,7 +32910,7 @@
     "pct": -0.569,
     "label": "high",
     "why": "$4,196 is 57% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "flood": {
     "zone": "X",
@@ -32961,7 +32961,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-20T23:45:05.168Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-20T23:45:05.168Z",
@@ -33089,7 +33089,7 @@
     "pct": -0.121,
     "label": "high",
     "why": "$3,000 is 12% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    }
   }
  },
@@ -33135,7 +33135,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T12:45:15.769Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-12-02T12:45:15.769Z",
@@ -33167,11 +33167,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 4000,
-    "pct": 0.25,
+    "estRent": 4125,
+    "pct": 0.273,
     "label": "good",
-    "why": "$3,000 is 25% below about $4,000 for similar 5-bed listings.",
-    "comps": 113
+    "why": "$3,000 is 27% below about $4,125 for similar 5-bed listings.",
+    "comps": 115
    }
   }
  },
@@ -33217,7 +33217,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-03T23:45:16.247Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-12-03T23:45:16.247Z",
@@ -33249,11 +33249,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 3750,
-    "pct": -0.465,
+    "estRent": 4000,
+    "pct": -0.374,
     "label": "high",
-    "why": "$5,495 is 47% above about $3,750 for similar 5-bed listings.",
-    "comps": 113
+    "why": "$5,495 is 37% above about $4,000 for similar 5-bed listings.",
+    "comps": 115
    }
   }
  },
@@ -33299,7 +33299,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-20T23:45:05.168Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-20T23:45:05.168Z",
@@ -33423,11 +33423,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 3750,
-    "pct": -0.067,
+    "estRent": 4125,
+    "pct": 0.03,
     "label": "fair",
-    "why": "$4,000 is in line with about $3,750 for similar 5-bed listings.",
-    "comps": 113
+    "why": "$4,000 is in line with about $4,125 for similar 5-bed listings.",
+    "comps": 115
    }
   }
  },
@@ -33473,7 +33473,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-04T12:44:42.179Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-12-04T12:44:42.179Z",
@@ -33504,7 +33504,7 @@
     "pct": -0.464,
     "label": "high",
     "why": "$3,916 is 46% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "flood": {
     "zone": "X",
@@ -33555,7 +33555,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-03T23:45:16.247Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-12-03T23:45:16.247Z",
@@ -33587,11 +33587,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 3750,
-    "pct": -0.605,
+    "estRent": 4000,
+    "pct": -0.505,
     "label": "high",
-    "why": "$6,020 is 61% above about $3,750 for similar 5-bed listings.",
-    "comps": 113
+    "why": "$6,020 is 51% above about $4,000 for similar 5-bed listings.",
+    "comps": 115
    }
   }
  },
@@ -33637,7 +33637,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-03T23:45:16.247Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-12-03T23:45:16.247Z",
@@ -33673,7 +33673,7 @@
     "pct": -0.815,
     "label": "high",
     "why": "$4,856 is 82% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    }
   }
  },
@@ -33719,7 +33719,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-01T23:45:37.898Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-12-01T23:45:37.898Z",
@@ -33746,11 +33746,11 @@
     }
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.028,
+    "estRent": 2700,
+    "pct": 0.037,
     "label": "fair",
-    "why": "$2,600 is in line with about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$2,600 is in line with about $2,700 for similar 4-bed listings.",
+    "comps": 252
    },
    "flood": {
     "zone": "X",
@@ -33801,7 +33801,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T23:45:37.740Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-12-02T23:45:37.740Z",
@@ -33832,7 +33832,7 @@
     "pct": -0.72,
     "label": "high",
     "why": "$4,600 is 72% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "flood": {
     "zone": "X",
@@ -33883,7 +33883,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-25T12:44:42.551Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-25T12:44:42.551Z",
@@ -33914,12 +33914,94 @@
     "pct": -0.645,
     "label": "high",
     "why": "$4,400 is 64% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "flood": {
     "zone": "X",
     "subtype": "AREA OF MINIMAL FLOOD HAZARD",
     "highRisk": false
+   }
+  }
+ },
+ {
+  "id": "zw-1702-sw-35th-pl",
+  "key": "1702 sw 35th pl",
+  "source": "zillow",
+  "sourceId": "42725143",
+  "address": "1702 SW 35th Pl",
+  "city": "Gainesville",
+  "state": "FL",
+  "zip": "32608",
+  "lat": 29.62408,
+  "lng": -82.345276,
+  "price": 5500,
+  "beds": 4,
+  "baths": 4,
+  "sqft": 3184,
+  "type": "house",
+  "complex": false,
+  "yearBuilt": null,
+  "listedDate": null,
+  "details": {
+   "furnished": false,
+   "pets": null,
+   "dogs": null,
+   "parking": null,
+   "washerDryer": null,
+   "centralAC": null,
+   "dishwasher": null,
+   "yard": null,
+   "pool": null,
+   "utilitiesIncluded": null,
+   "internetIncluded": null,
+   "availableDate": null,
+   "leaseMonths": null,
+   "deposit": null
+  },
+  "description": null,
+  "photos": [],
+  "contact": null,
+  "url": "https://www.zillow.com/homedetails/1702-SW-35th-Pl-Gainesville-FL-32608/42725143_zpid/",
+  "status": "active",
+  "goneSince": null,
+  "firstSeen": "2026-12-10T23:45:00.178Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
+  "priceHistory": [
+   {
+    "date": "2026-12-10T23:45:00.178Z",
+    "price": 5500
+   }
+  ],
+  "enrich": {
+   "nearby": {
+    "publix": {
+     "name": "Publix",
+     "mi": 2.04
+    },
+    "gym": {
+     "name": "Gym",
+     "mi": 1.02
+    },
+    "gas": {
+     "name": "Gas station",
+     "mi": 0.66
+    },
+    "bus": {
+     "name": "Bus stop",
+     "mi": 0.34
+    }
+   },
+   "flood": {
+    "zone": "A",
+    "subtype": null,
+    "highRisk": true
+   },
+   "deal": {
+    "estRent": 2675,
+    "pct": -1.056,
+    "label": "high",
+    "why": "$5,500 is 106% above about $2,675 for similar 4-bed listings.",
+    "comps": 252
    }
   }
  },
@@ -33966,7 +34048,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -34102,11 +34184,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 3750,
-    "pct": -1.061,
+    "estRent": 4000,
+    "pct": -0.932,
     "label": "high",
-    "why": "$7,728 is 106% above about $3,750 for similar 5-bed listings.",
-    "comps": 113
+    "why": "$7,728 is 93% above about $4,000 for similar 5-bed listings.",
+    "comps": 115
    }
   }
  },
@@ -34153,7 +34235,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -34326,7 +34408,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -34462,7 +34544,7 @@
     "pct": -0.945,
     "label": "high",
     "why": "$5,203 is 95% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    }
   }
  },
@@ -34508,7 +34590,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-04T23:44:50.821Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-12-04T23:44:50.821Z",
@@ -34544,7 +34626,7 @@
     "pct": -0.495,
     "label": "high",
     "why": "$4,000 is 50% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    }
   }
  },
@@ -34590,7 +34672,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T12:45:15.769Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-12-02T12:45:15.769Z",
@@ -34622,11 +34704,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 3750,
-    "pct": -0.2,
+    "estRent": 4000,
+    "pct": -0.125,
     "label": "high",
-    "why": "$4,500 is 20% above about $3,750 for similar 5-bed listings.",
-    "comps": 113
+    "why": "$4,500 is 13% above about $4,000 for similar 5-bed listings.",
+    "comps": 115
    }
   }
  },
@@ -34673,7 +34755,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -34805,7 +34887,7 @@
     "pct": -0.495,
     "label": "high",
     "why": "$4,000 is 50% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    }
   }
  },
@@ -34851,7 +34933,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-22T23:44:50.930Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-22T23:44:50.930Z",
@@ -34975,11 +35057,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.252,
+    "estRent": 2700,
+    "pct": 0.259,
     "label": "good",
-    "why": "$2,000 is 25% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$2,000 is 26% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    }
   }
  },
@@ -35025,7 +35107,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-20T23:45:05.168Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-20T23:45:05.168Z",
@@ -35153,7 +35235,7 @@
     "pct": -0.421,
     "label": "high",
     "why": "$3,800 is 42% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    }
   }
  },
@@ -35199,7 +35281,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-20T23:45:05.168Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-20T23:45:05.168Z",
@@ -35327,7 +35409,7 @@
     "pct": -0.346,
     "label": "high",
     "why": "$3,600 is 35% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    }
   }
  },
@@ -35373,7 +35455,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-20T23:45:05.168Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-20T23:45:05.168Z",
@@ -35501,7 +35583,7 @@
     "pct": -0.308,
     "label": "high",
     "why": "$3,500 is 31% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    }
   }
  },
@@ -35547,7 +35629,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T23:45:37.740Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-12-02T23:45:37.740Z",
@@ -35579,11 +35661,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.14,
+    "estRent": 2700,
+    "pct": 0.148,
     "label": "good",
-    "why": "$2,300 is 14% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$2,300 is 15% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    }
   }
  },
@@ -35630,7 +35712,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -35766,7 +35848,7 @@
     "pct": -1.001,
     "label": "high",
     "why": "$5,354 is 100% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    }
   }
  },
@@ -35812,7 +35894,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:43:43.440Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:43:43.440Z",
@@ -35936,11 +36018,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.121,
+    "estRent": 2700,
+    "pct": 0.13,
     "label": "good",
-    "why": "$2,350 is 12% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$2,350 is 13% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    }
   }
  },
@@ -35986,7 +36068,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:43:43.440Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:43:43.440Z",
@@ -36114,7 +36196,7 @@
     "pct": -0.705,
     "label": "high",
     "why": "$4,560 is 70% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    }
   }
  },
@@ -36161,7 +36243,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -36285,11 +36367,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 3750,
-    "pct": -2.299,
+    "estRent": 4000,
+    "pct": -2.093,
     "label": "high",
-    "why": "$12,372 is 230% above about $3,750 for similar 5-bed listings.",
-    "comps": 113
+    "why": "$12,372 is 209% above about $4,000 for similar 5-bed listings.",
+    "comps": 115
    }
   }
  },
@@ -36335,7 +36417,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-20T23:45:05.168Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-20T23:45:05.168Z",
@@ -36463,7 +36545,7 @@
     "pct": -0.084,
     "label": "high",
     "why": "$2,900 is 8% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    }
   }
  },
@@ -36509,7 +36591,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-24T23:45:29.944Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-24T23:45:29.944Z",
@@ -36540,7 +36622,7 @@
     "pct": -0.682,
     "label": "high",
     "why": "$4,500 is 68% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    },
    "flood": {
     "zone": "X",
@@ -36592,7 +36674,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -36720,11 +36802,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.065,
+    "estRent": 2700,
+    "pct": 0.074,
     "label": "fair",
-    "why": "$2,500 is in line with about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$2,500 is in line with about $2,700 for similar 4-bed listings.",
+    "comps": 252
    }
   }
  },
@@ -36771,7 +36853,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -36903,7 +36985,7 @@
     "pct": -0.047,
     "label": "fair",
     "why": "$2,800 is in line with about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    }
   }
  },
@@ -36950,7 +37032,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -37078,11 +37160,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 4000,
-    "pct": 0.45,
+    "estRent": 4125,
+    "pct": 0.467,
     "label": "good",
-    "why": "$2,200 is 45% below about $4,000 for similar 5-bed listings.",
-    "comps": 113
+    "why": "$2,200 is 47% below about $4,125 for similar 5-bed listings.",
+    "comps": 115
    }
   }
  },
@@ -37129,7 +37211,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -37253,11 +37335,93 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 4000,
-    "pct": 0.3,
+    "estRent": 4125,
+    "pct": 0.321,
     "label": "good",
-    "why": "$2,800 is 30% below about $4,000 for similar 5-bed listings.",
-    "comps": 113
+    "why": "$2,800 is 32% below about $4,125 for similar 5-bed listings.",
+    "comps": 115
+   }
+  }
+ },
+ {
+  "id": "zw-536-sw-7th-ave",
+  "key": "536 sw 7th ave",
+  "source": "zillow",
+  "sourceId": "2077115607",
+  "address": "536 SW 7th Ave",
+  "city": "Gainesville",
+  "state": "FL",
+  "zip": "32601",
+  "lat": 29.645844,
+  "lng": -82.33098,
+  "price": 5000,
+  "beds": 5,
+  "baths": 5,
+  "sqft": null,
+  "type": "house",
+  "complex": false,
+  "yearBuilt": null,
+  "listedDate": null,
+  "details": {
+   "furnished": false,
+   "pets": null,
+   "dogs": null,
+   "parking": null,
+   "washerDryer": null,
+   "centralAC": null,
+   "dishwasher": null,
+   "yard": null,
+   "pool": null,
+   "utilitiesIncluded": null,
+   "internetIncluded": null,
+   "availableDate": null,
+   "leaseMonths": null,
+   "deposit": null
+  },
+  "description": null,
+  "photos": [],
+  "contact": null,
+  "url": "https://www.zillow.com/homedetails/536-SW-7th-Ave-Gainesville-FL-32601/2077115607_zpid/",
+  "status": "active",
+  "goneSince": null,
+  "firstSeen": "2026-12-10T23:45:00.178Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
+  "priceHistory": [
+   {
+    "date": "2026-12-10T23:45:00.178Z",
+    "price": 5000
+   }
+  ],
+  "enrich": {
+   "nearby": {
+    "publix": {
+     "name": "Publix",
+     "mi": 0.71
+    },
+    "gym": {
+     "name": "Bodeology",
+     "mi": 0.47
+    },
+    "gas": {
+     "name": "Refresh",
+     "mi": 0.51
+    },
+    "bus": {
+     "name": "Campus Walk @ Southwest 9th Street",
+     "mi": 0.17
+    }
+   },
+   "flood": {
+    "zone": "X",
+    "subtype": "AREA OF MINIMAL FLOOD HAZARD",
+    "highRisk": false
+   },
+   "deal": {
+    "estRent": 4000,
+    "pct": -0.25,
+    "label": "high",
+    "why": "$5,000 is 25% above about $4,000 for similar 5-bed listings.",
+    "comps": 115
    }
   }
  },
@@ -37304,7 +37468,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -37432,7 +37596,7 @@
     "pct": -0.065,
     "label": "fair",
     "why": "$2,850 is in line with about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    }
   }
  },
@@ -37478,7 +37642,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-30T12:45:38.372Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-30T12:45:38.372Z",
@@ -37505,11 +37669,11 @@
     }
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.254,
+    "estRent": 2700,
+    "pct": 0.261,
     "label": "good",
-    "why": "$1,995 is 25% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$1,995 is 26% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    },
    "flood": {
     "zone": "X",
@@ -37560,7 +37724,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-17T23:45:28.931Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-17T23:45:28.931Z",
@@ -37684,11 +37848,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.29,
+    "estRent": 2700,
+    "pct": 0.296,
     "label": "good",
-    "why": "$1,900 is 29% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$1,900 is 30% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    }
   }
  },
@@ -37734,7 +37898,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-07T23:44:53.714Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-12-07T23:44:53.714Z",
@@ -37766,11 +37930,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 2675,
-    "pct": 0.178,
+    "estRent": 2700,
+    "pct": 0.185,
     "label": "good",
-    "why": "$2,200 is 18% below about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "why": "$2,200 is 19% below about $2,700 for similar 4-bed listings.",
+    "comps": 252
    }
   }
  },
@@ -37816,7 +37980,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-23T23:45:07.094Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-23T23:45:07.094Z",
@@ -37944,7 +38108,7 @@
     "pct": -0.047,
     "label": "fair",
     "why": "$2,800 is in line with about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    }
   }
  },
@@ -37990,7 +38154,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-17T23:45:28.931Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-17T23:45:28.931Z",
@@ -38122,7 +38286,7 @@
     "pct": -0.421,
     "label": "high",
     "why": "$3,800 is 42% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    }
   }
  },
@@ -38169,7 +38333,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -38293,11 +38457,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 4800,
-    "pct": -0.094,
-    "label": "high",
-    "why": "$5,250 is 9% above about $4,800 for similar 6-bed listings.",
-    "comps": 29
+    "estRent": 4925,
+    "pct": -0.066,
+    "label": "fair",
+    "why": "$5,250 is in line with about $4,925 for similar 6-bed listings.",
+    "comps": 30
    }
   }
  },
@@ -38312,7 +38476,7 @@
   "zip": "32601",
   "lat": 29.650543,
   "lng": -82.33439,
-  "price": 7663,
+  "price": 7261,
   "beds": 6,
   "baths": 3,
   "sqft": 2475,
@@ -38344,7 +38508,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -38381,6 +38545,10 @@
    {
     "date": "2026-12-07T12:45:06.598Z",
     "price": 7663
+   },
+   {
+    "date": "2026-12-10T23:45:00.178Z",
+    "price": 7261
    }
   ],
   "enrich": {
@@ -38500,11 +38668,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 4800,
-    "pct": -0.596,
+    "estRent": 4925,
+    "pct": -0.474,
     "label": "high",
-    "why": "$7,663 is 60% above about $4,800 for similar 6-bed listings.",
-    "comps": 29
+    "why": "$7,261 is 47% above about $4,925 for similar 6-bed listings.",
+    "comps": 30
    }
   }
  },
@@ -38551,7 +38719,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-15T00:25:40.330Z",
-  "lastSeen": "2026-12-10T12:44:29.000Z",
+  "lastSeen": "2026-12-10T23:44:34.000Z",
   "priceHistory": [
    {
     "date": "2026-11-15T00:25:40.330Z",
@@ -38691,7 +38859,7 @@
     "pct": -0.802,
     "label": "high",
     "why": "$4,821 is 80% above about $2,675 for similar 4-bed listings.",
-    "comps": 250
+    "comps": 252
    }
   }
  },
@@ -39039,7 +39207,7 @@
     "pct": 0.038,
     "label": "fair",
     "why": "$1,900 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 225
+    "comps": 226
    }
   }
  },
@@ -39208,7 +39376,7 @@
     "pct": 0.346,
     "label": "good",
     "why": "$1,750 is 35% below about $2,675 for similar 4-bed listings.",
-    "comps": 251
+    "comps": 253
    },
    "flood": {
     "zone": "X",
@@ -39370,7 +39538,7 @@
     "pct": 0.038,
     "label": "fair",
     "why": "$1,900 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 225
+    "comps": 226
    },
    "nearby": {
     "publix": {
@@ -39475,7 +39643,7 @@
     "pct": 0.266,
     "label": "good",
     "why": "$1,450 is 27% below about $1,975 for similar 3-bed listings.",
-    "comps": 225
+    "comps": 226
    }
   }
  },
@@ -39631,7 +39799,7 @@
     "pct": -0.519,
     "label": "high",
     "why": "$3,000 is 52% above about $1,975 for similar 3-bed listings.",
-    "comps": 225
+    "comps": 226
    },
    "nearby": {
     "publix": {
@@ -39805,7 +39973,7 @@
     "pct": -0.051,
     "label": "fair",
     "why": "$2,075 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 225
+    "comps": 226
    },
    "nearby": {
     "publix": {
@@ -39975,11 +40143,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 4925,
-    "pct": -0.269,
+    "estRent": 5050,
+    "pct": -0.238,
     "label": "high",
-    "why": "$6,250 is 27% above about $4,925 for similar 6-bed listings.",
-    "comps": 30
+    "why": "$6,250 is 24% above about $5,050 for similar 6-bed listings.",
+    "comps": 31
    },
    "nearby": {
     "publix": {
@@ -40148,7 +40316,7 @@
     "pct": 0.19,
     "label": "good",
     "why": "$1,600 is 19% below about $1,975 for similar 3-bed listings.",
-    "comps": 225
+    "comps": 226
    },
    "nearby": {
     "publix": {
@@ -40328,7 +40496,7 @@
     "pct": 0.291,
     "label": "good",
     "why": "$1,400 is 29% below about $1,975 for similar 3-bed listings.",
-    "comps": 225
+    "comps": 226
    },
    "nearby": {
     "publix": {
@@ -40506,7 +40674,7 @@
     "pct": -0.519,
     "label": "high",
     "why": "$3,000 is 52% above about $1,975 for similar 3-bed listings.",
-    "comps": 225
+    "comps": 226
    },
    "nearby": {
     "publix": {
@@ -40691,7 +40859,7 @@
     "pct": -0.037,
     "label": "fair",
     "why": "$2,775 is in line with about $2,675 for similar 4-bed listings.",
-    "comps": 251
+    "comps": 253
    },
    "nearby": {
     "publix": {
@@ -40883,7 +41051,7 @@
     "pct": -0.165,
     "label": "high",
     "why": "$2,300 is 16% above about $1,975 for similar 3-bed listings.",
-    "comps": 225
+    "comps": 226
    }
   }
  },
@@ -40971,7 +41139,7 @@
     "pct": 0.041,
     "label": "fair",
     "why": "$1,895 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 225
+    "comps": 226
    }
   }
  },
@@ -41128,7 +41296,7 @@
     "pct": -0.159,
     "label": "high",
     "why": "$3,100 is 16% above about $2,675 for similar 4-bed listings.",
-    "comps": 251
+    "comps": 253
    },
    "nearby": {
     "publix": {
@@ -41308,7 +41476,7 @@
     "pct": -0.215,
     "label": "high",
     "why": "$2,400 is 22% above about $1,975 for similar 3-bed listings.",
-    "comps": 225
+    "comps": 226
    },
    "nearby": {
     "publix": {
@@ -41493,7 +41661,7 @@
     "pct": 0.178,
     "label": "good",
     "why": "$2,200 is 18% below about $2,675 for similar 4-bed listings.",
-    "comps": 251
+    "comps": 253
    },
    "nearby": {
     "publix": {
@@ -41665,10 +41833,10 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 7875,
-    "pct": 0.479,
+    "estRent": 7650,
+    "pct": 0.464,
     "label": "good",
-    "why": "$4,100 is 48% below about $7,875 for similar 7-bed listings.",
+    "why": "$4,100 is 46% below about $7,650 for similar 7-bed listings.",
     "comps": 6
    },
    "nearby": {
@@ -41845,7 +42013,7 @@
     "pct": -0.316,
     "label": "high",
     "why": "$2,600 is 32% above about $1,975 for similar 3-bed listings.",
-    "comps": 225
+    "comps": 226
    },
    "nearby": {
     "publix": {
@@ -42019,7 +42187,7 @@
     "pct": -0.063,
     "label": "fair",
     "why": "$2,100 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 225
+    "comps": 226
    },
    "nearby": {
     "publix": {
@@ -42188,7 +42356,7 @@
     "pct": -0.165,
     "label": "high",
     "why": "$2,300 is 16% above about $1,975 for similar 3-bed listings.",
-    "comps": 225
+    "comps": 226
    },
    "nearby": {
     "publix": {
@@ -42362,7 +42530,7 @@
     "pct": -0.72,
     "label": "high",
     "why": "$4,600 is 72% above about $2,675 for similar 4-bed listings.",
-    "comps": 251
+    "comps": 253
    },
    "nearby": {
     "publix": {
@@ -42536,7 +42704,7 @@
     "pct": -0.458,
     "label": "high",
     "why": "$3,900 is 46% above about $2,675 for similar 4-bed listings.",
-    "comps": 251
+    "comps": 253
    },
    "nearby": {
     "publix": {
@@ -42721,7 +42889,7 @@
     "pct": 0.29,
     "label": "good",
     "why": "$1,900 is 29% below about $2,675 for similar 4-bed listings.",
-    "comps": 251
+    "comps": 253
    },
    "nearby": {
     "publix": {
@@ -42897,7 +43065,7 @@
     "pct": -0.346,
     "label": "high",
     "why": "$3,600 is 35% above about $2,675 for similar 4-bed listings.",
-    "comps": 251
+    "comps": 253
    },
    "nearby": {
     "publix": {
@@ -43073,10 +43241,10 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 7875,
-    "pct": 0.912,
+    "estRent": 7650,
+    "pct": 0.91,
     "label": "good",
-    "why": "$690 is 91% below about $7,875 for similar 7-bed listings.",
+    "why": "$690 is 91% below about $7,650 for similar 7-bed listings.",
     "comps": 6
    },
    "nearby": {
@@ -43258,7 +43426,7 @@
     "pct": 0.192,
     "label": "good",
     "why": "$1,595 is 19% below about $1,975 for similar 3-bed listings.",
-    "comps": 225
+    "comps": 226
    },
    "nearby": {
     "publix": {
@@ -43442,7 +43610,7 @@
     "pct": -0.013,
     "label": "fair",
     "why": "$2,000 is in line with about $1,975 for similar 3-bed listings.",
-    "comps": 225
+    "comps": 226
    },
    "nearby": {
     "publix": {
@@ -43622,7 +43790,7 @@
     "pct": 0.316,
     "label": "good",
     "why": "$1,350 is 32% below about $1,975 for similar 3-bed listings.",
-    "comps": 225
+    "comps": 226
    },
    "nearby": {
     "publix": {
@@ -43797,7 +43965,7 @@
     "pct": -0.316,
     "label": "high",
     "why": "$2,600 is 32% above about $1,975 for similar 3-bed listings.",
-    "comps": 225
+    "comps": 226
    },
    "nearby": {
     "publix": {
@@ -43971,7 +44139,7 @@
     "pct": -0.047,
     "label": "fair",
     "why": "$2,800 is in line with about $2,675 for similar 4-bed listings.",
-    "comps": 251
+    "comps": 253
    },
    "nearby": {
     "publix": {
@@ -44152,7 +44320,7 @@
     "pct": 0.753,
     "label": "good",
     "why": "$660 is 75% below about $2,675 for similar 4-bed listings.",
-    "comps": 251
+    "comps": 253
    },
    "nearby": {
     "publix": {
@@ -44327,7 +44495,7 @@
     "pct": 0.258,
     "label": "good",
     "why": "$1,465 is 26% below about $1,975 for similar 3-bed listings.",
-    "comps": 225
+    "comps": 226
    },
    "nearby": {
     "publix": {
@@ -44497,11 +44665,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 3875,
-    "pct": -0.546,
+    "estRent": 4075,
+    "pct": -0.47,
     "label": "high",
-    "why": "$5,990 is 55% above about $3,875 for similar 5-bed listings.",
-    "comps": 114
+    "why": "$5,990 is 47% above about $4,075 for similar 5-bed listings.",
+    "comps": 116
    },
    "nearby": {
     "publix": {
@@ -44523,7 +44691,7 @@
    }
   },
   "zillowUrl": "https://www.zillow.com/homedetails/925-NW-22nd-St-3-Gainesville-FL-32603/350567834_zpid/",
-  "zillowSeen": "2026-12-10T12:44:29.000Z"
+  "zillowSeen": "2026-12-10T23:44:34.000Z"
  },
  {
   "id": "zw-1740-nw-3rd-pl-unit-2",
@@ -44695,7 +44863,7 @@
     "pct": -0.084,
     "label": "high",
     "why": "$2,900 is 8% above about $2,675 for similar 4-bed listings.",
-    "comps": 251
+    "comps": 253
    }
   }
  },
@@ -44866,10 +45034,10 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 7875,
-    "pct": 0.365,
+    "estRent": 7650,
+    "pct": 0.346,
     "label": "good",
-    "why": "$5,000 is 37% below about $7,875 for similar 7-bed listings.",
+    "why": "$5,000 is 35% below about $7,650 for similar 7-bed listings.",
     "comps": 6
    }
   }
@@ -44952,7 +45120,7 @@
     "pct": 0.329,
     "label": "good",
     "why": "$1,795 is 33% below about $2,675 for similar 4-bed listings.",
-    "comps": 251
+    "comps": 253
    }
   }
  },
@@ -45030,11 +45198,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 3875,
-    "pct": -0.355,
+    "estRent": 4075,
+    "pct": -0.288,
     "label": "high",
-    "why": "$5,250 is 35% above about $3,875 for similar 5-bed listings.",
-    "comps": 114
+    "why": "$5,250 is 29% above about $4,075 for similar 5-bed listings.",
+    "comps": 116
    }
   }
  },
@@ -45208,7 +45376,7 @@
     "pct": -0.084,
     "label": "high",
     "why": "$2,900 is 8% above about $2,675 for similar 4-bed listings.",
-    "comps": 251
+    "comps": 253
    }
   }
  },
@@ -45378,11 +45546,11 @@
     "highRisk": false
    },
    "deal": {
-    "estRent": 3875,
-    "pct": 0.071,
-    "label": "fair",
-    "why": "$3,600 is in line with about $3,875 for similar 5-bed listings.",
-    "comps": 114
+    "estRent": 4075,
+    "pct": 0.117,
+    "label": "good",
+    "why": "$3,600 is 12% below about $4,075 for similar 5-bed listings.",
+    "comps": 116
    }
   }
  }
