@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-09T23:44:32Z",
+ "checked": "2026-12-10T12:44:29Z",
  "complete": true,
- "count": 79,
+ "count": 80,
  "furnished": 11,
  "furnishedKnown": true,
- "skippedPerRoom": 10,
+ "skippedPerRoom": 8,
  "problems": [],
  "listings": [
   {
@@ -266,7 +266,7 @@
    "zpid": "42736597",
    "address": "2015 NW 7th Pl",
    "zip": "32603",
-   "price": 5216,
+   "price": 5271,
    "beds": 4,
    "baths": 3,
    "sqft": 1980,
@@ -395,6 +395,21 @@
    "lat": 29.645258,
    "lng": -82.330185,
    "url": "https://www.zillow.com/homedetails/516-SW-7th-Pl-Gainesville-FL-32601/460590188_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "42707094",
+   "address": "4527 NW 36th Dr",
+   "zip": "32605",
+   "price": 2300,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2155,
+   "type": "house",
+   "complex": false,
+   "lat": 29.696629,
+   "lng": -82.37735,
+   "url": "https://www.zillow.com/homedetails/4527-NW-36th-Dr-Gainesville-FL-32605/42707094_zpid/",
    "furnished": false
   },
   {
