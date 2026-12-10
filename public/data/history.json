@@ -1875,5 +1875,274 @@
   "id": "zw-1740-nw-3rd-pl-unit-2",
   "address": "1740 NW 3rd Pl APT 2",
   "price": 2900
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-1337-nw-6th-ave",
+  "address": "1337 NW 6th Ave",
+  "price": 1224
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-1323-nw-6th-ave-unit-a",
+  "address": "1323 NW 6th Ave Unit A",
+  "price": 1204
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-711-nw-10th-st-unit-10",
+  "address": "711 NW 10th St #10",
+  "price": 999
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-1215-nw-7th-ave",
+  "address": "1215 NW 7th Ave",
+  "price": 1099
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-950-nw-7th-ln-unit-10",
+  "address": "950 NW 7th Ln #10",
+  "price": 999
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-1225-nw-7th-ave",
+  "address": "1225 NW 7th Ave",
+  "price": 979
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-630-nw-10th-st",
+  "address": "630 NW 10th St",
+  "price": 1074
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-717-nw-10th-st-unit-10",
+  "address": "717 NW 10th St #10",
+  "price": 2997
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-1379-nw-6th-ave",
+  "address": "1379 NW 6th Ave",
+  "price": 3672
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-1365-nw-6th-ave",
+  "address": "1365 NW 6th Ave",
+  "price": 3672
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-1011-nw-7th-ave",
+  "address": "1011 NW 7th Ave",
+  "price": 3222
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-1395-nw-6th-ave-unit-a",
+  "address": "1395 NW 6th Ave Unit A",
+  "price": 1204
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-1351-nw-6th-ave",
+  "address": "1351 NW 6th Ave",
+  "price": 3672
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-1205-nw-7th-ave",
+  "address": "1205 NW 7th Ave",
+  "price": 1099
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-1005-nw-7th-ave",
+  "address": "1005 NW 7th Ave",
+  "price": 1074
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-950-nw-7th-ln-unit-20",
+  "address": "950 NW 7th Ln #20",
+  "price": 2997
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-717-nw-10th-st-unit-20",
+  "address": "717 NW 10th St #20",
+  "price": 999
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-711-nw-10th-st-unit-20",
+  "address": "711 NW 10th St #20",
+  "price": 999
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-1404-nw-5th-ave",
+  "address": "1404 NW 5th Ave",
+  "price": 1214
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-636-nw-10th-st",
+  "address": "636 NW 10th St",
+  "price": 3222
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-624-nw-10th-st",
+  "address": "624 NW 10th St",
+  "price": 3222
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-721-nw-10th-st-unit-10",
+  "address": "721 NW 10th St #10",
+  "price": 2997
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-721-nw-10th-st-unit-20",
+  "address": "721 NW 10th St #20",
+  "price": 999
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-1395-nw-6th-ave-unit-b",
+  "address": "1395 NW 6th Ave Unit B",
+  "price": 6020
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-1395-nw-6th-ave",
+  "address": "1395 NW 6th Ave",
+  "price": 1204
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-1323-nw-6th-ave",
+  "address": "1323 NW 6th Ave",
+  "price": 1204
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-721-nw-10th-st",
+  "address": "721 NW 10th St",
+  "price": 2997
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-711-nw-10th-st",
+  "address": "711 NW 10th St",
+  "price": 999
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "price",
+  "id": "rc-4000-sw-23rd-st-unit-2-307",
+  "address": "4000 SW 23rd St #2-307",
+  "from": 625,
+  "price": 2100
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "price",
+  "id": "rc-4338-nw-29th-ter",
+  "address": "4338 NW 29th Ter",
+  "from": 2000,
+  "price": 1950
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "price",
+  "id": "rc-2410-nw-54th-ter",
+  "address": "2410 NW 54th Ter",
+  "from": 2600,
+  "price": 2700
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "new",
+  "id": "rc-5722-sw-8th-pl",
+  "address": "5722 SW 8th Pl",
+  "price": 1625
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "gone",
+  "id": "rc-1102-nw-3rd-ave-unit-2",
+  "address": "1102 NW 3rd Ave #2",
+  "price": 1900
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "gone",
+  "id": "rc-2706-w-university-ave",
+  "address": "2706 W University Ave",
+  "price": 3000
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "gone",
+  "id": "rc-3007-nw-43rd-ave",
+  "address": "3007 NW 43rd Ave",
+  "price": 1895
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "gone",
+  "id": "rc-507-nw-2nd-st",
+  "address": "507 NW 2nd St",
+  "price": 4600
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "gone",
+  "id": "rc-510-sw-5th-st",
+  "address": "510 SW 5th St",
+  "price": 3900
+ },
+ {
+  "t": "2026-12-10T12:44:54.168Z",
+  "type": "gone",
+  "id": "rc-925-nw-22nd-st-unit-3",
+  "address": "925 NW 22nd St #3",
+  "price": 5990
  }
 ]

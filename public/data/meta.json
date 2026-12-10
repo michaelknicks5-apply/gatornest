@@ -2,28 +2,29 @@
  "neverRun": false,
  "rentcast": {
   "periodStart": "2026-11-13T00:00:00.000Z",
-  "used": 38,
-  "lastFetch": "2026-12-09T23:44:57.026Z",
+  "used": 39,
+  "lastFetch": "2026-12-10T12:44:54.168Z",
   "lastPages": 1,
   "budget": 45,
-  "nextFetch": "2026-12-10T10:04:14.593Z"
+  "nextFetch": null
  },
  "ors": {
   "day": "2026-12-10",
   "directions": 0
  },
- "lastRun": "2026-12-10T09:37:42.748Z",
- "lastFetch": "2026-12-09T23:44:57.026Z",
+ "lastRun": "2026-12-10T12:44:54.168Z",
+ "lastFetch": "2026-12-10T12:44:54.168Z",
  "counts": {
-  "active": 234,
-  "gone": 34
+  "active": 257,
+  "gone": 40
  },
  "sources": {
   "rentcast": {
-   "skipped": true
+   "count": 229,
+   "requests": 1
   },
   "zillow": {
-   "count": 79,
+   "count": 80,
    "requests": 0
   },
   "manual": {
