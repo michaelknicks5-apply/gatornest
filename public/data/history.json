@@ -2210,5 +2210,33 @@
   "address": "4000 SW 23rd St #2-307",
   "from": 2100,
   "price": 625
+ },
+ {
+  "t": "2026-12-11T23:46:23.998Z",
+  "type": "new",
+  "id": "zw-544-sw-6th-pl",
+  "address": "544 SW 6th Pl",
+  "price": 3900
+ },
+ {
+  "t": "2026-12-11T23:46:23.998Z",
+  "type": "new",
+  "id": "zw-808-nw-7th-ave",
+  "address": "808 NW 7th Ave",
+  "price": 2200
+ },
+ {
+  "t": "2026-12-11T23:46:23.998Z",
+  "type": "new",
+  "id": "zw-1740-nw-3rd-pl-unit-12",
+  "address": "1740 NW 3rd Pl APT 12",
+  "price": 2900
+ },
+ {
+  "t": "2026-12-11T23:46:23.998Z",
+  "type": "gone",
+  "id": "zw-3035-w-university-ave",
+  "address": "3035 W University Ave",
+  "price": 3800
  }
 ]
