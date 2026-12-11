@@ -2166,5 +2166,49 @@
   "address": "926 SW 2nd Ave",
   "from": 7663,
   "price": 7261
+ },
+ {
+  "t": "2026-12-11T12:46:19.771Z",
+  "type": "new",
+  "id": "rc-1524-sw-37th-ave",
+  "address": "1524 SW 37th Ave",
+  "price": 3500
+ },
+ {
+  "t": "2026-12-11T12:46:19.771Z",
+  "type": "new",
+  "id": "rc-427-nw-2nd-st",
+  "address": "427 NW 2nd St",
+  "price": 2700
+ },
+ {
+  "t": "2026-12-11T12:46:19.771Z",
+  "type": "new",
+  "id": "rc-412-nw-1st-st",
+  "address": "412 NW 1st St",
+  "price": 2700
+ },
+ {
+  "t": "2026-12-11T12:46:19.771Z",
+  "type": "new",
+  "id": "rc-416-nw-1st-st",
+  "address": "416 NW 1st St",
+  "price": 2700
+ },
+ {
+  "t": "2026-12-11T12:46:19.771Z",
+  "type": "price",
+  "id": "rc-622-nw-3rd-ave",
+  "address": "622 NW 3rd Ave",
+  "from": 3300,
+  "price": 3750
+ },
+ {
+  "t": "2026-12-11T12:46:19.771Z",
+  "type": "price",
+  "id": "rc-4000-sw-23rd-st-unit-2-307",
+  "address": "4000 SW 23rd St #2-307",
+  "from": 2100,
+  "price": 625
  }
 ]
