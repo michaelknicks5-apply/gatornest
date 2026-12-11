@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T23:44:34Z",
+ "checked": "2026-12-11T12:45:57Z",
  "complete": true,
  "count": 80,
  "furnished": 11,
@@ -143,21 +143,6 @@
    "furnished": false
   },
   {
-   "zpid": "2059620429",
-   "address": "801 NW 4th Pl",
-   "zip": "32601",
-   "price": 3800,
-   "beds": 4,
-   "baths": 4,
-   "sqft": 1800,
-   "type": "house",
-   "complex": false,
-   "lat": 29.655035,
-   "lng": -82.33294,
-   "url": "https://www.zillow.com/homedetails/801-NW-4th-Pl-Gainesville-FL-32601/2059620429_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "460628438",
    "address": "420 NW 3rd Ave",
    "zip": "32601",
@@ -170,6 +155,21 @@
    "lat": 29.653913,
    "lng": -82.32895,
    "url": "https://www.zillow.com/homedetails/420-NW-3rd-Ave-Gainesville-FL-32601/460628438_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "2059620429",
+   "address": "801 NW 4th Pl",
+   "zip": "32601",
+   "price": 3800,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1800,
+   "type": "house",
+   "complex": false,
+   "lat": 29.655035,
+   "lng": -82.33294,
+   "url": "https://www.zillow.com/homedetails/801-NW-4th-Pl-Gainesville-FL-32601/2059620429_zpid/",
    "furnished": false
   },
   {
@@ -293,21 +293,6 @@
    "furnished": false
   },
   {
-   "zpid": "466201582",
-   "address": "390 SW 7th Pl",
-   "zip": "32601",
-   "price": 3800,
-   "beds": 4,
-   "baths": 4,
-   "sqft": 1600,
-   "type": "house",
-   "complex": false,
-   "lat": 29.645262,
-   "lng": -82.32882,
-   "url": "https://www.zillow.com/homedetails/390-SW-7th-Pl-Gainesville-FL-32601/466201582_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "42731388",
    "address": "224 NW 13th Ave",
    "zip": "32601",
@@ -323,18 +308,18 @@
    "furnished": false
   },
   {
-   "zpid": "465858154",
-   "address": "1095 NW 5th Ave",
+   "zpid": "466201582",
+   "address": "390 SW 7th Pl",
    "zip": "32601",
-   "price": 5340,
+   "price": 3800,
    "beds": 4,
    "baths": 4,
-   "sqft": 1584,
+   "sqft": 1600,
    "type": "house",
    "complex": false,
-   "lat": 29.655716,
-   "lng": -82.33601,
-   "url": "https://www.zillow.com/homedetails/1095-NW-5th-Ave-Gainesville-FL-32601/465858154_zpid/",
+   "lat": 29.645262,
+   "lng": -82.32882,
+   "url": "https://www.zillow.com/homedetails/390-SW-7th-Pl-Gainesville-FL-32601/466201582_zpid/",
    "furnished": false
   },
   {
@@ -350,6 +335,21 @@
    "lat": 29.658648,
    "lng": -82.33339,
    "url": "https://www.zillow.com/homedetails/814-NW-7th-Pl-Gainesville-FL-32601/42735719_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "465858154",
+   "address": "1095 NW 5th Ave",
+   "zip": "32601",
+   "price": 5340,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1584,
+   "type": "house",
+   "complex": false,
+   "lat": 29.655716,
+   "lng": -82.33601,
+   "url": "https://www.zillow.com/homedetails/1095-NW-5th-Ave-Gainesville-FL-32601/465858154_zpid/",
    "furnished": false
   },
   {
@@ -396,6 +396,21 @@
    "lng": -82.330185,
    "url": "https://www.zillow.com/homedetails/516-SW-7th-Pl-Gainesville-FL-32601/460590188_zpid/",
    "furnished": false
+  },
+  {
+   "zpid": "42736494",
+   "address": "1637 NW 7th Ave",
+   "zip": "32603",
+   "price": 4400,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2000,
+   "type": "house",
+   "complex": false,
+   "lat": 29.657293,
+   "lng": -82.34439,
+   "url": "https://www.zillow.com/homedetails/1637-NW-7th-Ave-Gainesville-FL-32603/42736494_zpid/",
+   "furnished": true
   },
   {
    "zpid": "42707094",
@@ -531,21 +546,6 @@
    "lng": -82.331116,
    "url": "https://www.zillow.com/homedetails/602-NW-9th-Ave-Gainesville-FL-32601/42731149_zpid/",
    "furnished": false
-  },
-  {
-   "zpid": "42736494",
-   "address": "1637 NW 7th Ave",
-   "zip": "32603",
-   "price": 4400,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 2000,
-   "type": "house",
-   "complex": false,
-   "lat": 29.657293,
-   "lng": -82.34439,
-   "url": "https://www.zillow.com/homedetails/1637-NW-7th-Ave-Gainesville-FL-32603/42736494_zpid/",
-   "furnished": true
   },
   {
    "zpid": "2084280615",
@@ -1061,7 +1061,7 @@
    "zpid": "42736522",
    "address": "1929 NW 7th Ln",
    "zip": "32603",
-   "price": 7541,
+   "price": 7652,
    "beds": 5,
    "baths": 3,
    "sqft": 2368,
