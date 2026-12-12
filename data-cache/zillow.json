@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T23:46:06Z",
+ "checked": "2026-12-12T12:45:37Z",
  "complete": true,
  "count": 82,
  "furnished": 11,
@@ -83,6 +83,21 @@
    "furnished": false
   },
   {
+   "zpid": "42725143",
+   "address": "1702 SW 35th Pl",
+   "zip": "32608",
+   "price": 5500,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 3184,
+   "type": "house",
+   "complex": false,
+   "lat": 29.62408,
+   "lng": -82.345276,
+   "url": "https://www.zillow.com/homedetails/1702-SW-35th-Pl-Gainesville-FL-32608/42725143_zpid/",
+   "furnished": false
+  },
+  {
    "zpid": "2077115609",
    "address": "544 SW 6th Pl",
    "zip": "32601",
@@ -110,21 +125,6 @@
    "lat": 29.65773,
    "lng": -82.333206,
    "url": "https://www.zillow.com/homedetails/808-NW-7th-Ave-Gainesville-FL-32601/42735715_zpid/",
-   "furnished": false
-  },
-  {
-   "zpid": "42725143",
-   "address": "1702 SW 35th Pl",
-   "zip": "32608",
-   "price": 5500,
-   "beds": 4,
-   "baths": 4,
-   "sqft": 3184,
-   "type": "house",
-   "complex": false,
-   "lat": 29.62408,
-   "lng": -82.345276,
-   "url": "https://www.zillow.com/homedetails/1702-SW-35th-Pl-Gainesville-FL-32608/42725143_zpid/",
    "furnished": false
   },
   {
@@ -1046,7 +1046,7 @@
    "zpid": "2103319997",
    "address": "926 SW 2nd Ave",
    "zip": "32601",
-   "price": 7428,
+   "price": 9299,
    "beds": 6,
    "baths": 3,
    "sqft": 2475,
