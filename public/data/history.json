@@ -2238,5 +2238,41 @@
   "id": "zw-3035-w-university-ave",
   "address": "3035 W University Ave",
   "price": 3800
+ },
+ {
+  "t": "2026-12-12T11:06:22.525Z",
+  "type": "new",
+  "id": "rc-5047-nw-1st-pl",
+  "address": "5047 NW 1st Pl",
+  "price": 2095
+ },
+ {
+  "t": "2026-12-12T11:06:22.525Z",
+  "type": "price",
+  "id": "rc-4000-sw-23rd-st-unit-2-307",
+  "address": "4000 SW 23rd St #2-307",
+  "from": 625,
+  "price": 2100
+ },
+ {
+  "t": "2026-12-12T11:06:22.525Z",
+  "type": "new",
+  "id": "rc-1257-sw-9th-rd-unit-206",
+  "address": "1257 SW 9th Rd #206",
+  "price": 2500
+ },
+ {
+  "t": "2026-12-12T11:06:22.525Z",
+  "type": "gone",
+  "id": "rc-1142-sw-9th-rd-unit-303",
+  "address": "1142 SW 9th Rd #303",
+  "price": 2850
+ },
+ {
+  "t": "2026-12-12T11:06:22.525Z",
+  "type": "gone",
+  "id": "rc-1740-nw-3rd-pl",
+  "address": "1740 NW 3rd Pl",
+  "price": 2900
  }
 ]

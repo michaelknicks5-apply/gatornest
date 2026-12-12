@@ -41,7 +41,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-23T09:05:35.582Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-23T09:05:35.582Z",
@@ -225,7 +225,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T10:53:48.092Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-02T10:53:48.092Z",
@@ -307,7 +307,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -390,7 +390,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -472,7 +472,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-03-12T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -651,7 +651,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -833,7 +833,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-11T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -1007,7 +1007,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-03T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -1187,7 +1187,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-04T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -1361,7 +1361,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-12T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -1535,7 +1535,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -1717,7 +1717,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-20T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -1891,7 +1891,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -2065,7 +2065,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-05T12:44:49.750Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-05T12:44:49.750Z",
@@ -2101,88 +2101,6 @@
     "pct": 0.275,
     "label": "good",
     "why": "$1,450 is 28% below about $2,000 for similar 3-bed listings.",
-    "comps": 229
-   }
-  }
- },
- {
-  "id": "rc-1142-sw-9th-rd-unit-303",
-  "key": "1142 sw 9th rd unit 303",
-  "source": "rentcast",
-  "sourceId": "1142-Sw-9th-Rd,-Apt-303,-Gainesville,-FL-32601",
-  "address": "1142 SW 9th Rd #303",
-  "city": "Gainesville",
-  "state": "FL",
-  "zip": "32601",
-  "lat": 29.64309,
-  "lng": -82.337445,
-  "price": 2850,
-  "beds": 3,
-  "baths": 3,
-  "sqft": 1296,
-  "type": "condo",
-  "complex": false,
-  "yearBuilt": null,
-  "listedDate": "2026-12-03T00:00:00.000Z",
-  "details": {
-   "furnished": null,
-   "pets": null,
-   "dogs": null,
-   "parking": null,
-   "washerDryer": null,
-   "centralAC": null,
-   "dishwasher": null,
-   "yard": null,
-   "pool": null,
-   "utilitiesIncluded": null,
-   "internetIncluded": null,
-   "availableDate": null,
-   "leaseMonths": null,
-   "deposit": null
-  },
-  "description": null,
-  "photos": [],
-  "contact": null,
-  "url": null,
-  "status": "active",
-  "goneSince": null,
-  "firstSeen": "2026-12-03T12:45:11.712Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
-  "priceHistory": [
-   {
-    "date": "2026-12-03T12:45:11.712Z",
-    "price": 2850
-   }
-  ],
-  "enrich": {
-   "nearby": {
-    "publix": {
-     "name": "Publix",
-     "mi": 0.72
-    },
-    "gym": {
-     "name": "Orangetheory Fitness",
-     "mi": 0.66
-    },
-    "gas": {
-     "name": "Refresh",
-     "mi": 0.62
-    },
-    "bus": {
-     "name": "Parkside II Apartments",
-     "mi": 0.11
-    }
-   },
-   "flood": {
-    "zone": "X",
-    "subtype": "AREA OF MINIMAL FLOOD HAZARD",
-    "highRisk": false
-   },
-   "deal": {
-    "estRent": 1975,
-    "pct": -0.443,
-    "label": "high",
-    "why": "$2,850 is 44% above about $1,975 for similar 3-bed listings.",
     "comps": 229
    }
   }
@@ -2229,7 +2147,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-27T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -2409,7 +2327,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-19T21:34:32.817Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-19T21:34:32.817Z",
@@ -2583,7 +2501,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -2619,7 +2537,7 @@
     "pct": 0.707,
     "label": "good",
     "why": "$1,099 is 71% below about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    }
   },
   "perBed": true
@@ -2666,7 +2584,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-22T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -2840,7 +2758,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-03T12:45:11.712Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-03T12:45:11.712Z",
@@ -2922,7 +2840,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-07-06T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -3096,7 +3014,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -3132,7 +3050,7 @@
     "pct": 0.707,
     "label": "good",
     "why": "$1,099 is 71% below about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    }
   },
   "perBed": true
@@ -3185,7 +3103,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T10:53:48.092Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-02T10:53:48.092Z",
@@ -3267,7 +3185,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -3350,7 +3268,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-23T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -3524,7 +3442,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -3657,6 +3575,94 @@
   }
  },
  {
+  "id": "rc-1257-sw-9th-rd-unit-206",
+  "key": "1257 sw 9th rd unit 206",
+  "source": "rentcast",
+  "sourceId": "1257-Sw-9th-Rd,-Apt-206,-Gainesville,-FL-32601",
+  "address": "1257 SW 9th Rd #206",
+  "city": "Gainesville",
+  "state": "FL",
+  "zip": "32601",
+  "lat": 29.641717,
+  "lng": -82.339078,
+  "price": 2500,
+  "beds": 3,
+  "baths": 3,
+  "sqft": 1330,
+  "type": "condo",
+  "complex": false,
+  "yearBuilt": 2005,
+  "listedDate": "2026-12-12T00:00:00.000Z",
+  "details": {
+   "furnished": null,
+   "pets": null,
+   "dogs": null,
+   "parking": null,
+   "washerDryer": null,
+   "centralAC": null,
+   "dishwasher": null,
+   "yard": null,
+   "pool": null,
+   "utilitiesIncluded": null,
+   "internetIncluded": null,
+   "availableDate": null,
+   "leaseMonths": null,
+   "deposit": null
+  },
+  "description": null,
+  "photos": [],
+  "contact": {
+   "name": "Scott Arvin",
+   "office": "MATCHMAKER REALTY/ ALACHUA CNT INC",
+   "phone": "3528718615",
+   "email": "scott@giaandscott.com",
+   "website": null
+  },
+  "url": null,
+  "status": "active",
+  "goneSince": null,
+  "firstSeen": "2026-12-12T11:06:22.525Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
+  "priceHistory": [
+   {
+    "date": "2026-12-12T11:06:22.525Z",
+    "price": 2500
+   }
+  ],
+  "enrich": {
+   "nearby": {
+    "publix": {
+     "name": "Publix",
+     "mi": 0.81
+    },
+    "gym": {
+     "name": "Student Recreation & Fitness Center",
+     "mi": 0.74
+    },
+    "gas": {
+     "name": "bp",
+     "mi": 0.68
+    },
+    "bus": {
+     "name": "Wildflower Apartments",
+     "mi": 0.12
+    }
+   },
+   "flood": {
+    "zone": "X",
+    "subtype": "AREA OF MINIMAL FLOOD HAZARD",
+    "highRisk": false
+   },
+   "deal": {
+    "estRent": 1975,
+    "pct": -0.266,
+    "label": "high",
+    "why": "$2,500 is 27% above about $1,975 for similar 3-bed listings.",
+    "comps": 229
+   }
+  }
+ },
+ {
   "id": "rc-13-sw-26th-st",
   "key": "13 sw 26th st",
   "source": "rentcast",
@@ -3698,7 +3704,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-03T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -3872,7 +3878,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -3908,7 +3914,7 @@
     "pct": 0.679,
     "label": "good",
     "why": "$1,204 is 68% below about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    }
   },
   "perBed": true
@@ -3955,7 +3961,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -3991,7 +3997,7 @@
     "pct": 0.679,
     "label": "good",
     "why": "$1,204 is 68% below about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    }
   },
   "perBed": true
@@ -4038,7 +4044,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-01T12:45:26.754Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-01T12:45:26.754Z",
@@ -4126,7 +4132,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-10T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -4300,7 +4306,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -4382,7 +4388,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -4464,7 +4470,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -4546,7 +4552,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -4628,7 +4634,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -4664,7 +4670,7 @@
     "pct": 0.679,
     "label": "good",
     "why": "$1,204 is 68% below about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    }
   },
   "perBed": true
@@ -4711,7 +4717,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -4747,7 +4753,7 @@
     "pct": 0.679,
     "label": "good",
     "why": "$1,204 is 68% below about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    }
   },
   "perBed": true
@@ -4794,7 +4800,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -4830,7 +4836,7 @@
     "pct": -0.605,
     "label": "high",
     "why": "$6,020 is 61% above about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    }
   }
  },
@@ -4876,7 +4882,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -4965,7 +4971,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-31T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -5139,7 +5145,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-08T12:45:00.136Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-08T12:45:00.136Z",
@@ -5227,7 +5233,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-06-10T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -5409,7 +5415,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-11T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -5589,7 +5595,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-14T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -5769,7 +5775,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-01T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -5949,7 +5955,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-06T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -6123,7 +6129,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-11T12:46:19.771Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-11T12:46:19.771Z",
@@ -6159,7 +6165,7 @@
     "pct": 0.067,
     "label": "fair",
     "why": "$3,500 is in line with about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    }
   }
  },
@@ -6211,7 +6217,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-08T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -6391,7 +6397,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-09T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -6571,7 +6577,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-09T12:45:07.824Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-09T12:45:07.824Z",
@@ -6659,7 +6665,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-04T08:37:42.038Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-04T08:37:42.038Z",
@@ -6747,7 +6753,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-05T12:44:49.750Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-05T12:44:49.750Z",
@@ -6829,7 +6835,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2023-09-04T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -6962,180 +6968,6 @@
   }
  },
  {
-  "id": "rc-1740-nw-3rd-pl",
-  "key": "1740 nw 3rd pl",
-  "source": "rentcast",
-  "sourceId": "1740-Nw-3rd-Pl,-Gainesville,-FL-32603",
-  "address": "1740 NW 3rd Pl",
-  "city": "Gainesville",
-  "state": "FL",
-  "zip": "32603",
-  "lat": 29.654902,
-  "lng": -82.345987,
-  "price": 2900,
-  "beds": 4,
-  "baths": 2,
-  "sqft": 1575,
-  "type": "apartment",
-  "complex": true,
-  "yearBuilt": 1971,
-  "listedDate": "2025-10-28T00:00:00.000Z",
-  "details": {
-   "furnished": null,
-   "pets": null,
-   "dogs": null,
-   "parking": null,
-   "washerDryer": null,
-   "centralAC": null,
-   "dishwasher": null,
-   "yard": null,
-   "pool": null,
-   "utilitiesIncluded": null,
-   "internetIncluded": null,
-   "availableDate": null,
-   "leaseMonths": null,
-   "deposit": null
-  },
-  "description": null,
-  "photos": [],
-  "contact": null,
-  "url": null,
-  "status": "active",
-  "goneSince": null,
-  "firstSeen": "2025-10-28T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
-  "priceHistory": [
-   {
-    "date": "2026-11-13T22:26:26.256Z",
-    "price": 2900
-   }
-  ],
-  "enrich": {
-   "travel": {
-    "deltachi": {
-     "mi": 0.9,
-     "walk": {
-      "min": 23,
-      "mi": 1.2
-     },
-     "bike": {
-      "min": 7,
-      "mi": 1.21
-     },
-     "drive": {
-      "min": 6,
-      "mi": 1.46
-     }
-    },
-    "midtown": {
-     "mi": 0.11,
-     "walk": {
-      "min": 3,
-      "mi": 0.15
-     },
-     "bike": {
-      "min": 2,
-      "mi": 0.23
-     },
-     "drive": {
-      "min": 1,
-      "mi": 0.15
-     }
-    },
-    "cove": {
-     "mi": 0.73,
-     "walk": {
-      "min": 18,
-      "mi": 0.91
-     },
-     "bike": {
-      "min": 5,
-      "mi": 0.95
-     },
-     "drive": {
-      "min": 4,
-      "mi": 0.96
-     }
-    },
-    "bostick": {
-     "mi": 1.2,
-     "walk": {
-      "min": 27,
-      "mi": 1.38
-     },
-     "bike": {
-      "min": 8,
-      "mi": 1.41
-     },
-     "drive": {
-      "min": 5,
-      "mi": 1.41
-     }
-    },
-    "marston": {
-     "mi": 0.49,
-     "walk": {
-      "min": 12,
-      "mi": 0.61
-     },
-     "bike": {
-      "min": 3,
-      "mi": 0.64
-     },
-     "drive": {
-      "min": 3,
-      "mi": 0.64
-     }
-    },
-    "macdintons": {
-     "mi": 0.16,
-     "walk": {
-      "min": 4,
-      "mi": 0.19
-     },
-     "bike": {
-      "min": 1,
-      "mi": 0.19
-     },
-     "drive": {
-      "min": 1,
-      "mi": 0.19
-     }
-    }
-   },
-   "deal": {
-    "estRent": 2700,
-    "pct": -0.074,
-    "label": "fair",
-    "why": "$2,900 is in line with about $2,700 for similar 4-bed listings.",
-    "comps": 258
-   },
-   "nearby": {
-    "publix": {
-     "name": "Publix",
-     "mi": 0.44
-    },
-    "gym": {
-     "name": "Student Recreation & Fitness Center",
-     "mi": 0.33
-    },
-    "gas": {
-     "name": "GATE",
-     "mi": 0.38
-    },
-    "bus": {
-     "name": "College Park @ Northwest 17th Street",
-     "mi": 0.11
-    }
-   },
-   "flood": {
-    "zone": "X",
-    "subtype": "AREA OF MINIMAL FLOOD HAZARD",
-    "highRisk": false
-   }
-  }
- },
- {
   "id": "rc-1810-nw-23rd-blvd-unit-188",
   "key": "1810 nw 23rd blvd unit 188",
   "source": "rentcast",
@@ -7177,7 +7009,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-01T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -7355,7 +7187,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-04T08:37:42.038Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-04T08:37:42.038Z",
@@ -7443,7 +7275,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-06-08T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -7617,7 +7449,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2025-02-03T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -7791,7 +7623,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-18T04:21:51.587Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-18T04:21:51.587Z",
@@ -7971,7 +7803,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-01T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -8151,7 +7983,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-17T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -8331,7 +8163,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-03-24T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -8517,7 +8349,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-25T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -8697,7 +8529,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-25T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -8877,7 +8709,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-25T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -9057,7 +8889,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-24T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -9237,7 +9069,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-25T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -9417,7 +9249,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-25T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -9597,7 +9429,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-25T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -9777,7 +9609,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-25T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -9957,7 +9789,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-07T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -10133,7 +9965,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -10309,7 +10141,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-21T12:46:05.211Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-21T12:46:05.211Z",
@@ -10483,7 +10315,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-10T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -10659,7 +10491,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-10T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -10833,7 +10665,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-22T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -11007,7 +10839,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-18T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -11187,7 +11019,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-18T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -11367,7 +11199,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-06T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -11565,7 +11397,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2024-06-11T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -11743,7 +11575,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-18T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -11917,7 +11749,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-18T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -12091,7 +11923,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2024-04-15T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -12278,7 +12110,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-12T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -12453,7 +12285,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-07T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -12567,7 +12399,7 @@
     "pct": -0.266,
     "label": "high",
     "why": "$4,749 is 27% above about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    },
    "nearby": {
     "publix": {
@@ -12633,7 +12465,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-30T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -12813,7 +12645,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-07-02T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -12993,7 +12825,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-01T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -13167,7 +12999,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-19T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -13346,7 +13178,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-24T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -13524,7 +13356,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2025-01-29T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -13704,7 +13536,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-02-05T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -13884,7 +13716,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-21T12:46:05.211Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-21T12:46:05.211Z",
@@ -14058,7 +13890,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -14240,7 +14072,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-12T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -14414,7 +14246,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T10:53:48.092Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-02T10:53:48.092Z",
@@ -14502,7 +14334,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-06T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -14682,7 +14514,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-05T12:44:49.750Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-05T12:44:49.750Z",
@@ -14764,7 +14596,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -14869,7 +14701,7 @@
     "pct": 0.093,
     "label": "good",
     "why": "$3,400 is 9% below about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    },
    "nearby": {
     "publix": {
@@ -14946,7 +14778,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-07T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -15120,7 +14952,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-19T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -15294,7 +15126,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2025-10-31T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -15468,7 +15300,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-03T12:45:11.712Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-03T12:45:11.712Z",
@@ -15557,7 +15389,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-12T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -15737,7 +15569,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-29T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -15911,7 +15743,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2025-11-07T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -16092,7 +15924,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-31T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -16266,7 +16098,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-18T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -16440,7 +16272,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -16614,7 +16446,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-19T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -16794,7 +16626,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-08T12:45:00.136Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-08T12:45:00.136Z",
@@ -16883,7 +16715,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-03-26T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -17069,7 +16901,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-06-03T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -17244,7 +17076,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -17420,7 +17252,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-07-14T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -17602,7 +17434,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-06T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -17776,7 +17608,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-02-19T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -17951,7 +17783,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -18133,7 +17965,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-26T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -18315,7 +18147,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-03-15T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -18458,7 +18290,7 @@
   "zip": "32608",
   "lat": 29.614877,
   "lng": -82.35612,
-  "price": 625,
+  "price": 2100,
   "beds": 4,
   "baths": 4,
   "sqft": 1177,
@@ -18495,7 +18327,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-07-20T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -18524,6 +18356,10 @@
    {
     "date": "2026-12-11T12:46:19.771Z",
     "price": 625
+   },
+   {
+    "date": "2026-12-12T11:06:22.525Z",
+    "price": 2100
    }
   ],
   "enrich": {
@@ -18621,9 +18457,9 @@
    },
    "deal": {
     "estRent": 2725,
-    "pct": 0.771,
+    "pct": 0.229,
     "label": "good",
-    "why": "$625 is 77% below about $2,725 for similar 4-bed listings.",
+    "why": "$2,100 is 23% below about $2,725 for similar 4-bed listings.",
     "comps": 258
    },
    "nearby": {
@@ -18694,7 +18530,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2025-09-09T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -18874,7 +18710,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-09T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -19054,7 +18890,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-21T12:46:05.211Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-21T12:46:05.211Z",
@@ -19228,7 +19064,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-09T12:45:07.824Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-09T12:45:07.824Z",
@@ -19311,7 +19147,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-11T12:46:19.771Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-11T12:46:19.771Z",
@@ -19393,7 +19229,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-11T12:46:19.771Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-11T12:46:19.771Z",
@@ -19481,7 +19317,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-02-06T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -19655,7 +19491,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-30T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -19837,7 +19673,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-07-27T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -20011,7 +19847,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-11T12:46:19.771Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-11T12:46:19.771Z",
@@ -20099,7 +19935,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-10T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -20244,11 +20080,11 @@
   "lng": -82.36378,
   "price": 1895,
   "beds": 3,
-  "baths": 1,
-  "sqft": 1310,
+  "baths": 2,
+  "sqft": 1250,
   "type": "house",
   "complex": false,
-  "yearBuilt": null,
+  "yearBuilt": 1980,
   "listedDate": "2026-11-26T00:00:00.000Z",
   "details": {
    "furnished": null,
@@ -20268,12 +20104,18 @@
   },
   "description": null,
   "photos": [],
-  "contact": null,
+  "contact": {
+   "name": "Ana Goya",
+   "office": "REAL PROPERTY MGMT DIVERSIFIED",
+   "phone": "3523625800",
+   "email": "goyarealtor@yahoo.com",
+   "website": "http://www.rpmdiversified.com"
+  },
   "url": null,
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-26T05:04:22.973Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-26T05:04:22.973Z",
@@ -20361,7 +20203,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-05T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -20545,7 +20387,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-05-12T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -20729,7 +20571,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-26T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -20903,7 +20745,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-26T05:04:22.973Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-26T05:04:22.973Z",
@@ -20995,7 +20837,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-02T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -21169,7 +21011,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-03T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -21351,7 +21193,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-08T12:45:00.136Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-08T12:45:00.136Z",
@@ -21439,7 +21281,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-04T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -21619,7 +21461,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -21799,7 +21641,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-14T17:08:16.245Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-14T17:08:16.245Z",
@@ -21932,6 +21774,88 @@
   }
  },
  {
+  "id": "rc-5047-nw-1st-pl",
+  "key": "5047 nw 1st pl",
+  "source": "rentcast",
+  "sourceId": "5047-Nw-1st-Pl,-Gainesville,-FL-32607",
+  "address": "5047 NW 1st Pl",
+  "city": "Gainesville",
+  "state": "FL",
+  "zip": "32607",
+  "lat": 29.653096,
+  "lng": -82.396537,
+  "price": 2095,
+  "beds": 3,
+  "baths": 2.5,
+  "sqft": 12000,
+  "type": "townhouse",
+  "complex": false,
+  "yearBuilt": 2004,
+  "listedDate": "2026-05-18T00:00:00.000Z",
+  "details": {
+   "furnished": null,
+   "pets": null,
+   "dogs": null,
+   "parking": null,
+   "washerDryer": null,
+   "centralAC": null,
+   "dishwasher": null,
+   "yard": null,
+   "pool": null,
+   "utilitiesIncluded": null,
+   "internetIncluded": null,
+   "availableDate": null,
+   "leaseMonths": null,
+   "deposit": null
+  },
+  "description": null,
+  "photos": [],
+  "contact": null,
+  "url": null,
+  "status": "active",
+  "goneSince": null,
+  "firstSeen": "2026-12-12T11:06:22.525Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
+  "priceHistory": [
+   {
+    "date": "2026-12-12T11:06:22.525Z",
+    "price": 2095
+   }
+  ],
+  "enrich": {
+   "nearby": {
+    "publix": {
+     "name": "Publix",
+     "mi": 1.43
+    },
+    "gym": {
+     "name": "Planet Fitness",
+     "mi": 1
+    },
+    "gas": {
+     "name": "Gas station",
+     "mi": 0.76
+    },
+    "bus": {
+     "name": "Gainesville Health and Fitness",
+     "mi": 0.31
+    }
+   },
+   "flood": {
+    "zone": "X",
+    "subtype": "AREA OF MINIMAL FLOOD HAZARD",
+    "highRisk": false
+   },
+   "deal": {
+    "estRent": 1975,
+    "pct": -0.061,
+    "label": "fair",
+    "why": "$2,095 is in line with about $1,975 for similar 3-bed listings.",
+    "comps": 229
+   }
+  }
+ },
+ {
   "id": "rc-507-nw-39th-rd",
   "key": "507 nw 39th rd",
   "source": "rentcast",
@@ -21973,7 +21897,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-14T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -22151,7 +22075,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-14T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -22329,7 +22253,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2025-10-20T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -22513,7 +22437,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-08T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -22689,7 +22613,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-24T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -22871,7 +22795,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-22T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -23053,7 +22977,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-10T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -23231,7 +23155,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-06T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -23336,7 +23260,7 @@
     "pct": -0.333,
     "label": "high",
     "why": "$5,000 is 33% above about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    },
    "nearby": {
     "publix": {
@@ -23413,7 +23337,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -23597,7 +23521,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -23685,7 +23609,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-09T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -23865,7 +23789,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T10:53:48.092Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-02T10:53:48.092Z",
@@ -23953,7 +23877,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-01T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -24127,7 +24051,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -24273,7 +24197,7 @@
     "pct": 0,
     "label": "fair",
     "why": "$3,750 is in line with about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    },
    "nearby": {
     "publix": {
@@ -24337,7 +24261,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -24511,7 +24435,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -24685,7 +24609,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -24859,7 +24783,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -25033,7 +24957,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -25207,7 +25131,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -25317,7 +25241,7 @@
     "pct": 0,
     "label": "fair",
     "why": "$3,750 is in line with about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    },
    "nearby": {
     "publix": {
@@ -25381,7 +25305,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -25486,7 +25410,7 @@
     "pct": 0,
     "label": "fair",
     "why": "$3,750 is in line with about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    },
    "nearby": {
     "publix": {
@@ -25555,7 +25479,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -25665,7 +25589,7 @@
     "pct": 0,
     "label": "fair",
     "why": "$3,750 is in line with about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    },
    "nearby": {
     "publix": {
@@ -25731,7 +25655,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -25905,7 +25829,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-15T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -26085,7 +26009,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-12T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -26259,7 +26183,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -26341,7 +26265,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -26424,7 +26348,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -26506,7 +26430,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -26688,7 +26612,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-05T12:44:49.750Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-05T12:44:49.750Z",
@@ -26776,7 +26700,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-11T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -26956,7 +26880,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-09T12:45:07.824Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-09T12:45:07.824Z",
@@ -27038,7 +26962,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-31T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -27212,7 +27136,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T10:53:48.092Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-02T10:53:48.092Z",
@@ -27294,7 +27218,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-01-16T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -27469,7 +27393,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -27552,7 +27476,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -27635,7 +27559,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -27724,7 +27648,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-21T12:46:05.211Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-21T12:46:05.211Z",
@@ -27898,7 +27822,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -27980,7 +27904,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -28063,7 +27987,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -28145,7 +28069,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -28227,7 +28151,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -28316,7 +28240,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-09-08T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -28492,7 +28416,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-19T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -28602,7 +28526,7 @@
     "pct": -0.12,
     "label": "high",
     "why": "$4,200 is 12% above about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    },
    "nearby": {
     "publix": {
@@ -28668,7 +28592,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -28842,7 +28766,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-08T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -29016,7 +28940,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -29192,7 +29116,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -29366,7 +29290,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-11T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -29542,7 +29466,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-04T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -29716,7 +29640,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-11T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -29892,7 +29816,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-12T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -30066,7 +29990,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -30246,7 +30170,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-17T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -30356,7 +30280,7 @@
     "pct": -0.267,
     "label": "high",
     "why": "$4,750 is 27% above about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    },
    "nearby": {
     "publix": {
@@ -30422,7 +30346,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -30602,7 +30526,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -30782,7 +30706,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-29T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -30968,7 +30892,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-26T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -31148,7 +31072,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-25T12:44:42.551Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-25T12:44:42.551Z",
@@ -31236,7 +31160,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-02T10:53:48.092Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-02T10:53:48.092Z",
@@ -31318,7 +31242,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-08T12:45:00.136Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-08T12:45:00.136Z",
@@ -31406,7 +31330,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-08-14T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -31581,7 +31505,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-07-11T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -31762,7 +31686,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-03T12:45:11.712Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-03T12:45:11.712Z",
@@ -31798,7 +31722,7 @@
     "pct": 0.067,
     "label": "fair",
     "why": "$3,500 is in line with about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    }
   }
  },
@@ -31844,7 +31768,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-08T12:45:00.136Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-08T12:45:00.136Z",
@@ -31932,7 +31856,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-19T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -32106,7 +32030,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-11-21T12:46:05.211Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-21T12:46:05.211Z",
@@ -32280,7 +32204,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-10-30T00:00:00.000Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-11-13T22:26:26.256Z",
@@ -32454,7 +32378,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -32537,7 +32461,7 @@
   "status": "active",
   "goneSince": null,
   "firstSeen": "2026-12-10T12:44:54.168Z",
-  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "lastSeen": "2026-12-12T11:06:22.525Z",
   "priceHistory": [
    {
     "date": "2026-12-10T12:44:54.168Z",
@@ -33169,7 +33093,7 @@
     "pct": -0.667,
     "label": "high",
     "why": "$6,250 is 67% above about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    }
   }
  },
@@ -33507,7 +33431,7 @@
     "pct": 0.2,
     "label": "good",
     "why": "$3,000 is 20% below about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    }
   }
  },
@@ -33589,7 +33513,7 @@
     "pct": -0.465,
     "label": "high",
     "why": "$5,495 is 47% above about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    }
   }
  },
@@ -33763,7 +33687,7 @@
     "pct": -0.067,
     "label": "fair",
     "why": "$4,000 is in line with about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    }
   }
  },
@@ -33927,7 +33851,7 @@
     "pct": -0.605,
     "label": "high",
     "why": "$6,020 is 61% above about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    }
   }
  },
@@ -34606,7 +34530,7 @@
     "pct": -1.061,
     "label": "high",
     "why": "$7,728 is 106% above about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    }
   }
  },
@@ -35126,7 +35050,7 @@
     "pct": -0.2,
     "label": "high",
     "why": "$4,500 is 20% above about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    }
   }
  },
@@ -36615,7 +36539,7 @@
     "pct": -2.299,
     "label": "high",
     "why": "$12,372 is 230% above about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    }
   }
  },
@@ -37408,7 +37332,7 @@
     "pct": 0.413,
     "label": "good",
     "why": "$2,200 is 41% below about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    }
   }
  },
@@ -37583,7 +37507,7 @@
     "pct": 0.253,
     "label": "good",
     "why": "$2,800 is 25% below about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    }
   }
  },
@@ -37665,7 +37589,7 @@
     "pct": -0.333,
     "label": "high",
     "why": "$5,000 is 33% above about $3,750 for similar 5-bed listings.",
-    "comps": 119
+    "comps": 118
    }
   }
  },
@@ -39794,6 +39718,88 @@
   }
  },
  {
+  "id": "rc-1142-sw-9th-rd-unit-303",
+  "key": "1142 sw 9th rd unit 303",
+  "source": "rentcast",
+  "sourceId": "1142-Sw-9th-Rd,-Apt-303,-Gainesville,-FL-32601",
+  "address": "1142 SW 9th Rd #303",
+  "city": "Gainesville",
+  "state": "FL",
+  "zip": "32601",
+  "lat": 29.64309,
+  "lng": -82.337445,
+  "price": 2850,
+  "beds": 3,
+  "baths": 3,
+  "sqft": 1296,
+  "type": "condo",
+  "complex": false,
+  "yearBuilt": null,
+  "listedDate": "2026-12-03T00:00:00.000Z",
+  "details": {
+   "furnished": null,
+   "pets": null,
+   "dogs": null,
+   "parking": null,
+   "washerDryer": null,
+   "centralAC": null,
+   "dishwasher": null,
+   "yard": null,
+   "pool": null,
+   "utilitiesIncluded": null,
+   "internetIncluded": null,
+   "availableDate": null,
+   "leaseMonths": null,
+   "deposit": null
+  },
+  "description": null,
+  "photos": [],
+  "contact": null,
+  "url": null,
+  "status": "gone",
+  "goneSince": "2026-12-12T11:06:22.525Z",
+  "firstSeen": "2026-12-03T12:45:11.712Z",
+  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "priceHistory": [
+   {
+    "date": "2026-12-03T12:45:11.712Z",
+    "price": 2850
+   }
+  ],
+  "enrich": {
+   "nearby": {
+    "publix": {
+     "name": "Publix",
+     "mi": 0.72
+    },
+    "gym": {
+     "name": "Orangetheory Fitness",
+     "mi": 0.66
+    },
+    "gas": {
+     "name": "Refresh",
+     "mi": 0.62
+    },
+    "bus": {
+     "name": "Parkside II Apartments",
+     "mi": 0.11
+    }
+   },
+   "flood": {
+    "zone": "X",
+    "subtype": "AREA OF MINIMAL FLOOD HAZARD",
+    "highRisk": false
+   },
+   "deal": {
+    "estRent": 1975,
+    "pct": -0.443,
+    "label": "high",
+    "why": "$2,850 is 44% above about $1,975 for similar 3-bed listings.",
+    "comps": 230
+   }
+  }
+ },
+ {
   "id": "rc-1312-nw-12th-st",
   "key": "1312 nw 12th st",
   "source": "rentcast",
@@ -40400,6 +40406,180 @@
      "name": "Northwest 17th Street @ Northwest 7th Avenue",
      "mi": 0.05
     }
+   }
+  }
+ },
+ {
+  "id": "rc-1740-nw-3rd-pl",
+  "key": "1740 nw 3rd pl",
+  "source": "rentcast",
+  "sourceId": "1740-Nw-3rd-Pl,-Gainesville,-FL-32603",
+  "address": "1740 NW 3rd Pl",
+  "city": "Gainesville",
+  "state": "FL",
+  "zip": "32603",
+  "lat": 29.654902,
+  "lng": -82.345987,
+  "price": 2900,
+  "beds": 4,
+  "baths": 2,
+  "sqft": 1575,
+  "type": "apartment",
+  "complex": true,
+  "yearBuilt": 1971,
+  "listedDate": "2025-10-28T00:00:00.000Z",
+  "details": {
+   "furnished": null,
+   "pets": null,
+   "dogs": null,
+   "parking": null,
+   "washerDryer": null,
+   "centralAC": null,
+   "dishwasher": null,
+   "yard": null,
+   "pool": null,
+   "utilitiesIncluded": null,
+   "internetIncluded": null,
+   "availableDate": null,
+   "leaseMonths": null,
+   "deposit": null
+  },
+  "description": null,
+  "photos": [],
+  "contact": null,
+  "url": null,
+  "status": "gone",
+  "goneSince": "2026-12-12T11:06:22.525Z",
+  "firstSeen": "2025-10-28T00:00:00.000Z",
+  "lastSeen": "2026-12-11T23:46:23.998Z",
+  "priceHistory": [
+   {
+    "date": "2026-11-13T22:26:26.256Z",
+    "price": 2900
+   }
+  ],
+  "enrich": {
+   "travel": {
+    "deltachi": {
+     "mi": 0.9,
+     "walk": {
+      "min": 23,
+      "mi": 1.2
+     },
+     "bike": {
+      "min": 7,
+      "mi": 1.21
+     },
+     "drive": {
+      "min": 6,
+      "mi": 1.46
+     }
+    },
+    "midtown": {
+     "mi": 0.11,
+     "walk": {
+      "min": 3,
+      "mi": 0.15
+     },
+     "bike": {
+      "min": 2,
+      "mi": 0.23
+     },
+     "drive": {
+      "min": 1,
+      "mi": 0.15
+     }
+    },
+    "cove": {
+     "mi": 0.73,
+     "walk": {
+      "min": 18,
+      "mi": 0.91
+     },
+     "bike": {
+      "min": 5,
+      "mi": 0.95
+     },
+     "drive": {
+      "min": 4,
+      "mi": 0.96
+     }
+    },
+    "bostick": {
+     "mi": 1.2,
+     "walk": {
+      "min": 27,
+      "mi": 1.38
+     },
+     "bike": {
+      "min": 8,
+      "mi": 1.41
+     },
+     "drive": {
+      "min": 5,
+      "mi": 1.41
+     }
+    },
+    "marston": {
+     "mi": 0.49,
+     "walk": {
+      "min": 12,
+      "mi": 0.61
+     },
+     "bike": {
+      "min": 3,
+      "mi": 0.64
+     },
+     "drive": {
+      "min": 3,
+      "mi": 0.64
+     }
+    },
+    "macdintons": {
+     "mi": 0.16,
+     "walk": {
+      "min": 4,
+      "mi": 0.19
+     },
+     "bike": {
+      "min": 1,
+      "mi": 0.19
+     },
+     "drive": {
+      "min": 1,
+      "mi": 0.19
+     }
+    }
+   },
+   "deal": {
+    "estRent": 2725,
+    "pct": -0.064,
+    "label": "fair",
+    "why": "$2,900 is in line with about $2,725 for similar 4-bed listings.",
+    "comps": 259
+   },
+   "nearby": {
+    "publix": {
+     "name": "Publix",
+     "mi": 0.44
+    },
+    "gym": {
+     "name": "Student Recreation & Fitness Center",
+     "mi": 0.33
+    },
+    "gas": {
+     "name": "GATE",
+     "mi": 0.38
+    },
+    "bus": {
+     "name": "College Park @ Northwest 17th Street",
+     "mi": 0.11
+    }
+   },
+   "flood": {
+    "zone": "X",
+    "subtype": "AREA OF MINIMAL FLOOD HAZARD",
+    "highRisk": false
    }
   }
  },
@@ -42266,180 +42446,6 @@
      "name": "West University Avenue @ Northwest 10th Street",
      "mi": 0.21
     }
-   }
-  }
- },
- {
-  "id": "rc-4456-nw-19th-st",
-  "key": "4456 nw 19th st",
-  "source": "rentcast",
-  "sourceId": "4456-Nw-19th-St,-Gainesville,-FL-32605",
-  "address": "4456 NW 19th St",
-  "city": "Gainesville",
-  "state": "FL",
-  "zip": "32605",
-  "lat": 29.69529,
-  "lng": -82.347511,
-  "price": 2300,
-  "beds": 3,
-  "baths": 2,
-  "sqft": 1850,
-  "type": "house",
-  "complex": false,
-  "yearBuilt": 2022,
-  "listedDate": "2026-11-12T00:00:00.000Z",
-  "details": {
-   "furnished": null,
-   "pets": null,
-   "dogs": null,
-   "parking": null,
-   "washerDryer": null,
-   "centralAC": null,
-   "dishwasher": null,
-   "yard": null,
-   "pool": null,
-   "utilitiesIncluded": null,
-   "internetIncluded": null,
-   "availableDate": null,
-   "leaseMonths": null,
-   "deposit": null
-  },
-  "description": null,
-  "photos": [],
-  "contact": null,
-  "url": null,
-  "status": "gone",
-  "goneSince": "2026-11-28T10:27:31.955Z",
-  "firstSeen": "2026-11-12T00:00:00.000Z",
-  "lastSeen": "2026-11-27T18:59:16.839Z",
-  "priceHistory": [
-   {
-    "date": "2026-11-13T22:26:26.256Z",
-    "price": 2300
-   }
-  ],
-  "enrich": {
-   "travel": {
-    "deltachi": {
-     "mi": 3.45,
-     "walk": {
-      "min": 89,
-      "mi": 4.63
-     },
-     "bike": {
-      "min": 26,
-      "mi": 4.79
-     },
-     "drive": {
-      "min": 16,
-      "mi": 5.38
-     }
-    },
-    "midtown": {
-     "mi": 2.9,
-     "walk": {
-      "min": 70,
-      "mi": 3.64
-     },
-     "bike": {
-      "min": 20,
-      "mi": 3.67
-     },
-     "drive": {
-      "min": 14,
-      "mi": 4.01
-     }
-    },
-    "cove": {
-     "mi": 3.1,
-     "walk": {
-      "min": 84,
-      "mi": 4.34
-     },
-     "bike": {
-      "min": 23,
-      "mi": 4.36
-     },
-     "drive": {
-      "min": 13,
-      "mi": 4.67
-     }
-    },
-    "bostick": {
-     "mi": 3.31,
-     "walk": {
-      "min": 93,
-      "mi": 4.81
-     },
-     "bike": {
-      "min": 26,
-      "mi": 4.89
-     },
-     "drive": {
-      "min": 13,
-      "mi": 5.26
-     }
-    },
-    "marston": {
-     "mi": 3.27,
-     "walk": {
-      "min": 74,
-      "mi": 3.84
-     },
-     "bike": {
-      "min": 21,
-      "mi": 3.89
-     },
-     "drive": {
-      "min": 14,
-      "mi": 4.89
-     }
-    },
-    "macdintons": {
-     "mi": 2.95,
-     "walk": {
-      "min": 71,
-      "mi": 3.7
-     },
-     "bike": {
-      "min": 20,
-      "mi": 3.73
-     },
-     "drive": {
-      "min": 14,
-      "mi": 3.97
-     }
-    }
-   },
-   "deal": {
-    "estRent": 1975,
-    "pct": -0.165,
-    "label": "high",
-    "why": "$2,300 is 16% above about $1,975 for similar 3-bed listings.",
-    "comps": 230
-   },
-   "nearby": {
-    "publix": {
-     "name": "Publix",
-     "mi": 0.68
-    },
-    "gym": {
-     "name": "Gym",
-     "mi": 1.15
-    },
-    "gas": {
-     "name": "Sunoco",
-     "mi": 0.61
-    },
-    "bus": {
-     "name": "Northwest 39th Avenue @ Northwest 19th Terrace",
-     "mi": 0.46
-    }
-   },
-   "flood": {
-    "zone": "X",
-    "subtype": "AREA OF MINIMAL FLOOD HAZARD",
-    "highRisk": false
    }
   }
  },
@@ -44553,7 +44559,7 @@
     "pct": -0.597,
     "label": "high",
     "why": "$5,990 is 60% above about $3,750 for similar 5-bed listings.",
-    "comps": 120
+    "comps": 119
    },
    "nearby": {
     "publix": {
@@ -45260,7 +45266,7 @@
     "pct": -0.4,
     "label": "high",
     "why": "$5,250 is 40% above about $3,750 for similar 5-bed listings.",
-    "comps": 120
+    "comps": 119
    }
   }
  },
@@ -45608,7 +45614,7 @@
     "pct": 0.04,
     "label": "fair",
     "why": "$3,600 is in line with about $3,750 for similar 5-bed listings.",
-    "comps": 120
+    "comps": 119
    }
   }
  }
