@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-12T12:45:37Z",
+ "checked": "2026-12-12T23:46:10Z",
  "complete": true,
- "count": 82,
+ "count": 81,
  "furnished": 11,
  "furnishedKnown": true,
  "skippedPerRoom": 8,
@@ -56,7 +56,7 @@
    "zpid": "42716709",
    "address": "5 SW 41st St",
    "zip": "32607",
-   "price": 2800,
+   "price": 2600,
    "beds": 4,
    "baths": 3,
    "sqft": 1984,
@@ -80,21 +80,6 @@
    "lat": 29.662945,
    "lng": -82.32798,
    "url": "https://www.zillow.com/homedetails/296-NW-12th-Ave-Gainesville-FL-32601/464120358_zpid/",
-   "furnished": false
-  },
-  {
-   "zpid": "42725143",
-   "address": "1702 SW 35th Pl",
-   "zip": "32608",
-   "price": 5500,
-   "beds": 4,
-   "baths": 4,
-   "sqft": 3184,
-   "type": "house",
-   "complex": false,
-   "lat": 29.62408,
-   "lng": -82.345276,
-   "url": "https://www.zillow.com/homedetails/1702-SW-35th-Pl-Gainesville-FL-32608/42725143_zpid/",
    "furnished": false
   },
   {
@@ -125,6 +110,21 @@
    "lat": 29.65773,
    "lng": -82.333206,
    "url": "https://www.zillow.com/homedetails/808-NW-7th-Ave-Gainesville-FL-32601/42735715_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "42725143",
+   "address": "1702 SW 35th Pl",
+   "zip": "32608",
+   "price": 5500,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 3184,
+   "type": "house",
+   "complex": false,
+   "lat": 29.62408,
+   "lng": -82.345276,
+   "url": "https://www.zillow.com/homedetails/1702-SW-35th-Pl-Gainesville-FL-32608/42725143_zpid/",
    "furnished": false
   },
   {
@@ -296,7 +296,7 @@
    "zpid": "42736597",
    "address": "2015 NW 7th Pl",
    "zip": "32603",
-   "price": 5274,
+   "price": 5140,
    "beds": 4,
    "baths": 3,
    "sqft": 1980,
@@ -341,7 +341,7 @@
    "zpid": "42736675",
    "address": "949 SW 13th St",
    "zip": "32601",
-   "price": 4750,
+   "price": 4777,
    "beds": 4,
    "baths": 3,
    "sqft": 2152,
@@ -368,21 +368,6 @@
    "furnished": false
   },
   {
-   "zpid": "466201582",
-   "address": "390 SW 7th Pl",
-   "zip": "32601",
-   "price": 3800,
-   "beds": 4,
-   "baths": 4,
-   "sqft": 1600,
-   "type": "house",
-   "complex": false,
-   "lat": 29.645262,
-   "lng": -82.32882,
-   "url": "https://www.zillow.com/homedetails/390-SW-7th-Pl-Gainesville-FL-32601/466201582_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "465858154",
    "address": "1095 NW 5th Ave",
    "zip": "32601",
@@ -395,6 +380,21 @@
    "lat": 29.655716,
    "lng": -82.33601,
    "url": "https://www.zillow.com/homedetails/1095-NW-5th-Ave-Gainesville-FL-32601/465858154_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "466201582",
+   "address": "390 SW 7th Pl",
+   "zip": "32601",
+   "price": 3800,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1600,
+   "type": "house",
+   "complex": false,
+   "lat": 29.645262,
+   "lng": -82.32882,
+   "url": "https://www.zillow.com/homedetails/390-SW-7th-Pl-Gainesville-FL-32601/466201582_zpid/",
    "furnished": false
   },
   {
@@ -456,21 +456,6 @@
    "lng": -82.34439,
    "url": "https://www.zillow.com/homedetails/1637-NW-7th-Ave-Gainesville-FL-32603/42736494_zpid/",
    "furnished": true
-  },
-  {
-   "zpid": "42707094",
-   "address": "4527 NW 36th Dr",
-   "zip": "32605",
-   "price": 2300,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 2155,
-   "type": "house",
-   "complex": false,
-   "lat": 29.696629,
-   "lng": -82.37735,
-   "url": "https://www.zillow.com/homedetails/4527-NW-36th-Dr-Gainesville-FL-32605/42707094_zpid/",
-   "furnished": false
   },
   {
    "zpid": "42729211",
@@ -608,21 +593,6 @@
    "furnished": false
   },
   {
-   "zpid": "42715948",
-   "address": "701 SW 28th St",
-   "zip": "32607",
-   "price": 2200,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1292,
-   "type": "house",
-   "complex": false,
-   "lat": 29.646017,
-   "lng": -82.36389,
-   "url": "https://www.zillow.com/homedetails/701-SW-28th-St-Gainesville-FL-32607/42715948_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "42716058",
    "address": "3106 W University Ave",
    "zip": "32607",
@@ -635,6 +605,21 @@
    "lat": 29.652515,
    "lng": -82.36887,
    "url": "https://www.zillow.com/homedetails/3106-W-University-Ave-Gainesville-FL-32607/42716058_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "42715948",
+   "address": "701 SW 28th St",
+   "zip": "32607",
+   "price": 2200,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1292,
+   "type": "house",
+   "complex": false,
+   "lat": 29.646017,
+   "lng": -82.36389,
+   "url": "https://www.zillow.com/homedetails/701-SW-28th-St-Gainesville-FL-32607/42715948_zpid/",
    "furnished": false
   },
   {
@@ -668,21 +653,6 @@
    "furnished": false
   },
   {
-   "zpid": "42715774",
-   "address": "111 NW 26th St",
-   "zip": "32607",
-   "price": 3000,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1892,
-   "type": "house",
-   "complex": false,
-   "lat": 29.653028,
-   "lng": -82.36123,
-   "url": "https://www.zillow.com/homedetails/111-NW-26th-St-Gainesville-FL-32607/42715774_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "42716184",
    "address": "414 NW 34th St",
    "zip": "32607",
@@ -695,6 +665,21 @@
    "lat": 29.654976,
    "lng": -82.37268,
    "url": "https://www.zillow.com/homedetails/414-NW-34th-St-Gainesville-FL-32607/42716184_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "42715774",
+   "address": "111 NW 26th St",
+   "zip": "32607",
+   "price": 3000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1892,
+   "type": "house",
+   "complex": false,
+   "lat": 29.653028,
+   "lng": -82.36123,
+   "url": "https://www.zillow.com/homedetails/111-NW-26th-St-Gainesville-FL-32607/42715774_zpid/",
    "furnished": false
   },
   {
@@ -1046,7 +1031,7 @@
    "zpid": "2103319997",
    "address": "926 SW 2nd Ave",
    "zip": "32601",
-   "price": 9299,
+   "price": 9342,
    "beds": 6,
    "baths": 3,
    "sqft": 2475,
@@ -1061,7 +1046,7 @@
    "zpid": "42734772",
    "address": "406 NE 7th Ave",
    "zip": "32601",
-   "price": 12420,
+   "price": 12426,
    "beds": 5,
    "baths": 3,
    "sqft": 2992,
@@ -1091,7 +1076,7 @@
    "zpid": "42736522",
    "address": "1929 NW 7th Ln",
    "zip": "32603",
-   "price": 7649,
+   "price": 7719,
    "beds": 5,
    "baths": 3,
    "sqft": 2368,
@@ -1178,21 +1163,6 @@
    "furnished": false
   },
   {
-   "zpid": "42715985",
-   "address": "114 SW 32nd St",
-   "zip": "32607",
-   "price": 3000,
-   "beds": 5,
-   "baths": 2,
-   "sqft": 1742,
-   "type": "house",
-   "complex": false,
-   "lat": 29.651064,
-   "lng": -82.37007,
-   "url": "https://www.zillow.com/homedetails/114-SW-32nd-St-Gainesville-FL-32607/42715985_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "2089438274",
    "address": "222 SW 10th St",
    "zip": "32601",
@@ -1205,6 +1175,21 @@
    "lat": 29.64949,
    "lng": -82.335205,
    "url": "https://www.zillow.com/homedetails/222-SW-10th-St-Gainesville-FL-32601/2089438274_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "42715985",
+   "address": "114 SW 32nd St",
+   "zip": "32607",
+   "price": 3000,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 1742,
+   "type": "house",
+   "complex": false,
+   "lat": 29.651064,
+   "lng": -82.37007,
+   "url": "https://www.zillow.com/homedetails/114-SW-32nd-St-Gainesville-FL-32607/42715985_zpid/",
    "furnished": false
   },
   {
