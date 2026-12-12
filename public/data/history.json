@@ -2282,5 +2282,13 @@
   "address": "926 SW 2nd Ave",
   "from": 7261,
   "price": 9299
+ },
+ {
+  "t": "2026-12-12T23:46:28.072Z",
+  "type": "price",
+  "id": "zw-5-sw-41st-st",
+  "address": "5 SW 41st St",
+  "from": 2800,
+  "price": 2600
  }
 ]
