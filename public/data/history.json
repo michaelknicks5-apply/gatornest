@@ -2305,5 +2305,49 @@
   "id": "zw-3026-w-university-ave",
   "address": "3026 W University Ave",
   "price": 3600
+ },
+ {
+  "t": "2026-12-13T17:42:18.816Z",
+  "type": "price",
+  "id": "rc-622-nw-3rd-ave",
+  "address": "622 NW 3rd Ave",
+  "from": 3750,
+  "price": 3300
+ },
+ {
+  "t": "2026-12-13T17:42:18.816Z",
+  "type": "price",
+  "id": "rc-4000-sw-23rd-st-unit-2-307",
+  "address": "4000 SW 23rd St #2-307",
+  "from": 2100,
+  "price": 625
+ },
+ {
+  "t": "2026-12-13T17:42:18.816Z",
+  "type": "gone",
+  "id": "rc-1215-nw-6th-pl",
+  "address": "1215 NW 6th Pl",
+  "price": 1990
+ },
+ {
+  "t": "2026-12-13T17:42:18.816Z",
+  "type": "gone",
+  "id": "rc-394-sw-7th-pl",
+  "address": "394 SW 7th Pl",
+  "price": 3800
+ },
+ {
+  "t": "2026-12-13T17:42:18.816Z",
+  "type": "gone",
+  "id": "rc-537-sw-6th-pl",
+  "address": "537 SW 6th Pl",
+  "price": 5000
+ },
+ {
+  "t": "2026-12-13T17:42:18.816Z",
+  "type": "gone",
+  "id": "rc-622-nw-3rd-ave-unit-7",
+  "address": "622 NW 3rd Ave #7",
+  "price": 3750
  }
 ]
