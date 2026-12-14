@@ -2378,5 +2378,26 @@
   "id": "rc-808-nw-7th-pl",
   "address": "808 NW 7th Pl",
   "price": 3400
+ },
+ {
+  "t": "2026-12-14T23:46:36.628Z",
+  "type": "new",
+  "id": "zw-3816-sw-4th-pl",
+  "address": "3816 SW 4th Pl",
+  "price": 3500
+ },
+ {
+  "t": "2026-12-14T23:46:36.628Z",
+  "type": "new",
+  "id": "zw-222-218-sw-10th-st",
+  "address": "222-218 SW 10th St",
+  "price": 4500
+ },
+ {
+  "t": "2026-12-14T23:46:36.628Z",
+  "type": "gone",
+  "id": "zw-222-sw-10th-st",
+  "address": "222 SW 10th St",
+  "price": 4500
  }
 ]
