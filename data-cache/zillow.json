@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-13T23:46:04Z",
+ "checked": "2026-12-14T12:46:20Z",
  "complete": true,
  "count": 82,
  "furnished": 11,
@@ -83,21 +83,6 @@
    "furnished": false
   },
   {
-   "zpid": "2077115609",
-   "address": "544 SW 6th Pl",
-   "zip": "32601",
-   "price": 3900,
-   "beds": 4,
-   "baths": 4,
-   "sqft": null,
-   "type": "house",
-   "complex": false,
-   "lat": 29.646236,
-   "lng": -82.33052,
-   "url": "https://www.zillow.com/homedetails/544-SW-6th-Pl-Gainesville-FL-32601/2077115609_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "42735715",
    "address": "808 NW 7th Ave",
    "zip": "32601",
@@ -110,6 +95,21 @@
    "lat": 29.65773,
    "lng": -82.333206,
    "url": "https://www.zillow.com/homedetails/808-NW-7th-Ave-Gainesville-FL-32601/42735715_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "2077115609",
+   "address": "544 SW 6th Pl",
+   "zip": "32601",
+   "price": 3900,
+   "beds": 4,
+   "baths": 4,
+   "sqft": null,
+   "type": "house",
+   "complex": false,
+   "lat": 29.646236,
+   "lng": -82.33052,
+   "url": "https://www.zillow.com/homedetails/544-SW-6th-Pl-Gainesville-FL-32601/2077115609_zpid/",
    "furnished": false
   },
   {
@@ -338,21 +338,6 @@
    "furnished": false
   },
   {
-   "zpid": "42736675",
-   "address": "949 SW 13th St",
-   "zip": "32601",
-   "price": 4793,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 2152,
-   "type": "house",
-   "complex": false,
-   "lat": 29.642334,
-   "lng": -82.339,
-   "url": "https://www.zillow.com/homedetails/949-SW-13th-St-Gainesville-FL-32601/42736675_zpid/",
-   "furnished": true
-  },
-  {
    "zpid": "42731388",
    "address": "224 NW 13th Ave",
    "zip": "32601",
@@ -366,6 +351,21 @@
    "lng": -82.32753,
    "url": "https://www.zillow.com/homedetails/224-NW-13th-Ave-Gainesville-FL-32601/42731388_zpid/",
    "furnished": false
+  },
+  {
+   "zpid": "42736675",
+   "address": "949 SW 13th St",
+   "zip": "32601",
+   "price": 4793,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2152,
+   "type": "house",
+   "complex": false,
+   "lat": 29.642334,
+   "lng": -82.339,
+   "url": "https://www.zillow.com/homedetails/949-SW-13th-St-Gainesville-FL-32601/42736675_zpid/",
+   "furnished": true
   },
   {
    "zpid": "465858154",
@@ -713,21 +713,6 @@
    "furnished": false
   },
   {
-   "zpid": "42735551",
-   "address": "620 NW 6th Ave",
-   "zip": "32601",
-   "price": 1995,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1755,
-   "type": "house",
-   "complex": false,
-   "lat": 29.656725,
-   "lng": -82.33165,
-   "url": "https://www.zillow.com/homedetails/620-NW-6th-Ave-Gainesville-FL-32601/42735551_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "42716772",
    "address": "3951 SW 1st Ave",
    "zip": "32607",
@@ -740,6 +725,21 @@
    "lat": 29.6511,
    "lng": -82.38447,
    "url": "https://www.zillow.com/homedetails/3951-SW-1st-Ave-Gainesville-FL-32607/42716772_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "42735551",
+   "address": "620 NW 6th Ave",
+   "zip": "32601",
+   "price": 1995,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1755,
+   "type": "house",
+   "complex": false,
+   "lat": 29.656725,
+   "lng": -82.33165,
+   "url": "https://www.zillow.com/homedetails/620-NW-6th-Ave-Gainesville-FL-32601/42735551_zpid/",
    "furnished": false
   },
   {
