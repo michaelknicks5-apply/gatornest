@@ -2349,5 +2349,34 @@
   "id": "rc-622-nw-3rd-ave-unit-7",
   "address": "622 NW 3rd Ave #7",
   "price": 3750
+ },
+ {
+  "t": "2026-12-14T12:46:45.533Z",
+  "type": "back",
+  "id": "rc-622-nw-3rd-ave-unit-7",
+  "address": "622 NW 3rd Ave #7",
+  "price": 3750
+ },
+ {
+  "t": "2026-12-14T12:46:45.533Z",
+  "type": "price",
+  "id": "rc-2410-nw-54th-ter",
+  "address": "2410 NW 54th Ter",
+  "from": 2700,
+  "price": 2600
+ },
+ {
+  "t": "2026-12-14T12:46:45.533Z",
+  "type": "back",
+  "id": "rc-1740-nw-3rd-pl",
+  "address": "1740 NW 3rd Pl",
+  "price": 2900
+ },
+ {
+  "t": "2026-12-14T12:46:45.533Z",
+  "type": "gone",
+  "id": "rc-808-nw-7th-pl",
+  "address": "808 NW 7th Pl",
+  "price": 3400
  }
 ]
