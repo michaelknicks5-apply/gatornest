@@ -2399,5 +2399,56 @@
   "id": "zw-222-sw-10th-st",
   "address": "222 SW 10th St",
   "price": 4500
+ },
+ {
+  "t": "2026-12-15T05:07:24.782Z",
+  "type": "price",
+  "id": "rc-622-nw-3rd-ave",
+  "address": "622 NW 3rd Ave",
+  "from": 3300,
+  "price": 3750
+ },
+ {
+  "t": "2026-12-15T05:07:24.782Z",
+  "type": "new",
+  "id": "rc-324-sw-5th-ave",
+  "address": "324 SW 5th Ave",
+  "price": 2500
+ },
+ {
+  "t": "2026-12-15T05:07:24.782Z",
+  "type": "price",
+  "id": "rc-2410-nw-54th-ter",
+  "address": "2410 NW 54th Ter",
+  "from": 2600,
+  "price": 2700
+ },
+ {
+  "t": "2026-12-15T05:07:24.782Z",
+  "type": "new",
+  "id": "rc-4909-nw-36th-dr",
+  "address": "4909 NW 36th Dr",
+  "price": 2300
+ },
+ {
+  "t": "2026-12-15T05:07:24.782Z",
+  "type": "new",
+  "id": "rc-1804-nw-36th-ter",
+  "address": "1804 NW 36th Ter",
+  "price": 2495
+ },
+ {
+  "t": "2026-12-15T05:07:24.782Z",
+  "type": "new",
+  "id": "rc-1508-ne-6th-ave",
+  "address": "1508 NE 6th Ave",
+  "price": 1775
+ },
+ {
+  "t": "2026-12-15T05:07:24.782Z",
+  "type": "gone",
+  "id": "rc-1410-nw-6th-pl-unit-1",
+  "address": "1410 NW 6th Pl #1",
+  "price": 1800
  }
 ]
