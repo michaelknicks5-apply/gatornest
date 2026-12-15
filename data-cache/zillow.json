@@ -1,12 +1,27 @@
 {
- "checked": "2026-12-14T23:46:09Z",
+ "checked": "2026-12-15T12:45:27Z",
  "complete": true,
- "count": 83,
+ "count": 84,
  "furnished": 12,
  "furnishedKnown": true,
  "skippedPerRoom": 8,
  "problems": [],
  "listings": [
+  {
+   "zpid": "42715826",
+   "address": "2619 NW 4th Ave",
+   "zip": "32607",
+   "price": 2500,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1538,
+   "type": "house",
+   "complex": false,
+   "lat": 29.654621,
+   "lng": -82.36227,
+   "url": "https://www.zillow.com/homedetails/2619-NW-4th-Ave-Gainesville-FL-32607/42715826_zpid/",
+   "furnished": false
+  },
   {
    "zpid": "466821004",
    "address": "1328 NW 5th Ave #3",
@@ -83,21 +98,6 @@
    "furnished": false
   },
   {
-   "zpid": "42725143",
-   "address": "1702 SW 35th Pl",
-   "zip": "32608",
-   "price": 5500,
-   "beds": 4,
-   "baths": 4,
-   "sqft": 3184,
-   "type": "house",
-   "complex": false,
-   "lat": 29.62408,
-   "lng": -82.345276,
-   "url": "https://www.zillow.com/homedetails/1702-SW-35th-Pl-Gainesville-FL-32608/42725143_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "2077115609",
    "address": "544 SW 6th Pl",
    "zip": "32601",
@@ -110,6 +110,21 @@
    "lat": 29.646236,
    "lng": -82.33052,
    "url": "https://www.zillow.com/homedetails/544-SW-6th-Pl-Gainesville-FL-32601/2077115609_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "42725143",
+   "address": "1702 SW 35th Pl",
+   "zip": "32608",
+   "price": 5500,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 3184,
+   "type": "house",
+   "complex": false,
+   "lat": 29.62408,
+   "lng": -82.345276,
+   "url": "https://www.zillow.com/homedetails/1702-SW-35th-Pl-Gainesville-FL-32608/42725143_zpid/",
    "furnished": false
   },
   {
@@ -158,21 +173,6 @@
    "furnished": true
   },
   {
-   "zpid": "460628438",
-   "address": "420 NW 3rd Ave",
-   "zip": "32601",
-   "price": 6000,
-   "beds": 4,
-   "baths": 4,
-   "sqft": 1971,
-   "type": "house",
-   "complex": false,
-   "lat": 29.653913,
-   "lng": -82.32895,
-   "url": "https://www.zillow.com/homedetails/420-NW-3rd-Ave-Gainesville-FL-32601/460628438_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "103011762",
    "address": "305 NW 8th St",
    "zip": "32601",
@@ -185,6 +185,21 @@
    "lat": 29.654034,
    "lng": -82.33272,
    "url": "https://www.zillow.com/homedetails/305-NW-8th-St-Gainesville-FL-32601/103011762_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "460628438",
+   "address": "420 NW 3rd Ave",
+   "zip": "32601",
+   "price": 6000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1971,
+   "type": "house",
+   "complex": false,
+   "lat": 29.653913,
+   "lng": -82.32895,
+   "url": "https://www.zillow.com/homedetails/420-NW-3rd-Ave-Gainesville-FL-32601/460628438_zpid/",
    "furnished": false
   },
   {
@@ -293,21 +308,6 @@
    "furnished": false
   },
   {
-   "zpid": "42735719",
-   "address": "814 NW 7th Pl",
-   "zip": "32601",
-   "price": 3400,
-   "beds": 4,
-   "baths": 4,
-   "sqft": 1408,
-   "type": "house",
-   "complex": false,
-   "lat": 29.658648,
-   "lng": -82.33339,
-   "url": "https://www.zillow.com/homedetails/814-NW-7th-Pl-Gainesville-FL-32601/42735719_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "42735774",
    "address": "1022 NW 4th Ave",
    "zip": "32601",
@@ -320,6 +320,21 @@
    "lat": 29.65467,
    "lng": -82.33578,
    "url": "https://www.zillow.com/homedetails/1022-NW-4th-Ave-Gainesville-FL-32601/42735774_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "42735719",
+   "address": "814 NW 7th Pl",
+   "zip": "32601",
+   "price": 3400,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1408,
+   "type": "house",
+   "complex": false,
+   "lat": 29.658648,
+   "lng": -82.33339,
+   "url": "https://www.zillow.com/homedetails/814-NW-7th-Pl-Gainesville-FL-32601/42735719_zpid/",
    "furnished": false
   },
   {
@@ -353,21 +368,6 @@
    "furnished": false
   },
   {
-   "zpid": "42736675",
-   "address": "949 SW 13th St",
-   "zip": "32601",
-   "price": 4776,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 2152,
-   "type": "house",
-   "complex": false,
-   "lat": 29.642334,
-   "lng": -82.339,
-   "url": "https://www.zillow.com/homedetails/949-SW-13th-St-Gainesville-FL-32601/42736675_zpid/",
-   "furnished": true
-  },
-  {
    "zpid": "465858154",
    "address": "1095 NW 5th Ave",
    "zip": "32601",
@@ -381,6 +381,21 @@
    "lng": -82.33601,
    "url": "https://www.zillow.com/homedetails/1095-NW-5th-Ave-Gainesville-FL-32601/465858154_zpid/",
    "furnished": false
+  },
+  {
+   "zpid": "42736675",
+   "address": "949 SW 13th St",
+   "zip": "32601",
+   "price": 4776,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2152,
+   "type": "house",
+   "complex": false,
+   "lat": 29.642334,
+   "lng": -82.339,
+   "url": "https://www.zillow.com/homedetails/949-SW-13th-St-Gainesville-FL-32601/42736675_zpid/",
+   "furnished": true
   },
   {
    "zpid": "466201582",
