@@ -2465,5 +2465,12 @@
   "address": "1929 NW 7th Ln",
   "from": 10017,
   "price": 9713
+ },
+ {
+  "t": "2026-12-16T12:46:30.334Z",
+  "type": "gone",
+  "id": "zw-3026-w-university-ave",
+  "address": "3026 W University Ave",
+  "price": 3600
  }
 ]
