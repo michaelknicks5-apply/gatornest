@@ -2549,5 +2549,26 @@
   "id": "rc-403-nw-25th-st",
   "address": "403 NW 25th St",
   "price": 2800
+ },
+ {
+  "t": "2026-12-16T23:46:36.670Z",
+  "type": "new",
+  "id": "zw-4804-sw-45th-st",
+  "address": "4804 SW 45th St",
+  "price": 2250
+ },
+ {
+  "t": "2026-12-16T23:46:36.670Z",
+  "type": "gone",
+  "id": "zw-1113-nw-5th-ave",
+  "address": "1113 NW 5th Ave",
+  "price": 3000
+ },
+ {
+  "t": "2026-12-16T23:46:36.670Z",
+  "type": "gone",
+  "id": "zw-417-sw-10th-st",
+  "address": "417 SW 10th St",
+  "price": 4500
  }
 ]
