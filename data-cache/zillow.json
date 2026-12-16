@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-15T23:45:30Z",
+ "checked": "2026-12-16T12:46:09Z",
  "complete": true,
- "count": 83,
+ "count": 82,
  "furnished": 12,
  "furnishedKnown": true,
  "skippedPerRoom": 8,
@@ -341,7 +341,7 @@
    "zpid": "42736597",
    "address": "2015 NW 7th Pl",
    "zip": "32603",
-   "price": 5191,
+   "price": 5230,
    "beds": 4,
    "baths": 3,
    "sqft": 1980,
@@ -368,21 +368,6 @@
    "furnished": false
   },
   {
-   "zpid": "42736675",
-   "address": "949 SW 13th St",
-   "zip": "32601",
-   "price": 4763,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 2152,
-   "type": "house",
-   "complex": false,
-   "lat": 29.642334,
-   "lng": -82.339,
-   "url": "https://www.zillow.com/homedetails/949-SW-13th-St-Gainesville-FL-32601/42736675_zpid/",
-   "furnished": true
-  },
-  {
    "zpid": "465858154",
    "address": "1095 NW 5th Ave",
    "zip": "32601",
@@ -396,6 +381,21 @@
    "lng": -82.33601,
    "url": "https://www.zillow.com/homedetails/1095-NW-5th-Ave-Gainesville-FL-32601/465858154_zpid/",
    "furnished": false
+  },
+  {
+   "zpid": "42736675",
+   "address": "949 SW 13th St",
+   "zip": "32601",
+   "price": 4763,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2152,
+   "type": "house",
+   "complex": false,
+   "lat": 29.642334,
+   "lng": -82.339,
+   "url": "https://www.zillow.com/homedetails/949-SW-13th-St-Gainesville-FL-32601/42736675_zpid/",
+   "furnished": true
   },
   {
    "zpid": "466201582",
@@ -1115,21 +1115,6 @@
    "lat": 29.651989,
    "lng": -82.36308,
    "url": "https://www.zillow.com/homedetails/2710-W-University-Ave-Gainesville-FL-32607/463021026_zpid/",
-   "furnished": false
-  },
-  {
-   "zpid": "42716060",
-   "address": "3026 W University Ave",
-   "zip": "32607",
-   "price": 3600,
-   "beds": 5,
-   "baths": 3,
-   "sqft": 1650,
-   "type": "house",
-   "complex": false,
-   "lat": 29.652517,
-   "lng": -82.3682,
-   "url": "https://www.zillow.com/homedetails/3026-W-University-Ave-Gainesville-FL-32607/42716060_zpid/",
    "furnished": false
   },
   {
