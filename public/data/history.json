@@ -2472,5 +2472,82 @@
   "id": "zw-3026-w-university-ave",
   "address": "3026 W University Ave",
   "price": 3600
+ },
+ {
+  "t": "2026-12-16T21:44:18.480Z",
+  "type": "price",
+  "id": "rc-929-nw-7th-ave",
+  "address": "929 NW 7th Ave",
+  "from": 2200,
+  "price": 2000
+ },
+ {
+  "t": "2026-12-16T21:44:18.480Z",
+  "type": "price",
+  "id": "rc-834-sw-9th-st",
+  "address": "834 SW 9th St",
+  "from": 8400,
+  "price": 7200
+ },
+ {
+  "t": "2026-12-16T21:44:18.480Z",
+  "type": "price",
+  "id": "rc-852-sw-58th-ter",
+  "address": "852 SW 58th Ter",
+  "from": 1695,
+  "price": 1650
+ },
+ {
+  "t": "2026-12-16T21:44:18.480Z",
+  "type": "price",
+  "id": "rc-622-nw-3rd-ave",
+  "address": "622 NW 3rd Ave",
+  "from": 3750,
+  "price": 3300
+ },
+ {
+  "t": "2026-12-16T21:44:18.480Z",
+  "type": "back",
+  "id": "rc-808-nw-7th-pl",
+  "address": "808 NW 7th Pl",
+  "price": 3400
+ },
+ {
+  "t": "2026-12-16T21:44:18.480Z",
+  "type": "price",
+  "id": "rc-4000-sw-23rd-st-unit-2-307",
+  "address": "4000 SW 23rd St #2-307",
+  "from": 625,
+  "price": 500
+ },
+ {
+  "t": "2026-12-16T21:44:18.480Z",
+  "type": "price",
+  "id": "rc-2410-nw-54th-ter",
+  "address": "2410 NW 54th Ter",
+  "from": 2700,
+  "price": 2600
+ },
+ {
+  "t": "2026-12-16T21:44:18.480Z",
+  "type": "price",
+  "id": "rc-2510-ne-9th-st",
+  "address": "2510 NE 9th St",
+  "from": 1575,
+  "price": 1525
+ },
+ {
+  "t": "2026-12-16T21:44:18.480Z",
+  "type": "gone",
+  "id": "rc-321-nw-26th-st",
+  "address": "321 NW 26th St",
+  "price": 2600
+ },
+ {
+  "t": "2026-12-16T21:44:18.480Z",
+  "type": "gone",
+  "id": "rc-403-nw-25th-st",
+  "address": "403 NW 25th St",
+  "price": 2800
  }
 ]
