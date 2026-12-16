@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-16T12:46:09Z",
+ "checked": "2026-12-16T23:46:06Z",
  "complete": true,
- "count": 82,
- "furnished": 12,
+ "count": 81,
+ "furnished": 11,
  "furnishedKnown": true,
  "skippedPerRoom": 8,
  "problems": [],
@@ -386,7 +386,7 @@
    "zpid": "42736675",
    "address": "949 SW 13th St",
    "zip": "32601",
-   "price": 4763,
+   "price": 4752,
    "beds": 4,
    "baths": 3,
    "sqft": 2152,
@@ -416,7 +416,7 @@
    "zpid": "42715893",
    "address": "318 SW 27th St",
    "zip": "32607",
-   "price": 5434,
+   "price": 5400,
    "beds": 4,
    "baths": 2,
    "sqft": 1614,
@@ -443,21 +443,6 @@
    "furnished": false
   },
   {
-   "zpid": "42716881",
-   "address": "3816 SW 4th Pl",
-   "zip": "32607",
-   "price": 3500,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 1836,
-   "type": "house",
-   "complex": false,
-   "lat": 29.64841,
-   "lng": -82.381485,
-   "url": "https://www.zillow.com/homedetails/3816-SW-4th-Pl-Gainesville-FL-32607/42716881_zpid/",
-   "furnished": true
-  },
-  {
    "zpid": "42736494",
    "address": "1637 NW 7th Ave",
    "zip": "32603",
@@ -470,6 +455,21 @@
    "lat": 29.657293,
    "lng": -82.34439,
    "url": "https://www.zillow.com/homedetails/1637-NW-7th-Ave-Gainesville-FL-32603/42736494_zpid/",
+   "furnished": true
+  },
+  {
+   "zpid": "42716881",
+   "address": "3816 SW 4th Pl",
+   "zip": "32607",
+   "price": 3500,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 1836,
+   "type": "house",
+   "complex": false,
+   "lat": 29.64841,
+   "lng": -82.381485,
+   "url": "https://www.zillow.com/homedetails/3816-SW-4th-Pl-Gainesville-FL-32607/42716881_zpid/",
    "furnished": true
   },
   {
@@ -546,21 +546,6 @@
    "lng": -82.33577,
    "url": "https://www.zillow.com/homedetails/1015-SW-5th-Ave-Gainesville-FL-32601/138114296_zpid/",
    "furnished": false
-  },
-  {
-   "zpid": "42735764",
-   "address": "1113 NW 5th Ave",
-   "zip": "32601",
-   "price": 3000,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 1300,
-   "type": "house",
-   "complex": false,
-   "lat": 29.655481,
-   "lng": -82.336395,
-   "url": "https://www.zillow.com/homedetails/1113-NW-5th-Ave-Gainesville-FL-32601/42735764_zpid/",
-   "furnished": true
   },
   {
    "zpid": "463053622",
@@ -710,21 +695,6 @@
    "lat": 29.653028,
    "lng": -82.36123,
    "url": "https://www.zillow.com/homedetails/111-NW-26th-St-Gainesville-FL-32607/42715774_zpid/",
-   "furnished": false
-  },
-  {
-   "zpid": "42735390",
-   "address": "417 SW 10th St",
-   "zip": "32601",
-   "price": 4500,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 2250,
-   "type": "house",
-   "complex": false,
-   "lat": 29.647879,
-   "lng": -82.33475,
-   "url": "https://www.zillow.com/homedetails/417-SW-10th-St-Gainesville-FL-32601/42735390_zpid/",
    "furnished": false
   },
   {
@@ -908,6 +878,21 @@
    "furnished": false
   },
   {
+   "zpid": "42723269",
+   "address": "4804 SW 45th St",
+   "zip": "32608",
+   "price": 2250,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 1700,
+   "type": "house",
+   "complex": false,
+   "lat": 29.609198,
+   "lng": -82.39157,
+   "url": "https://www.zillow.com/homedetails/4804-SW-45th-St-Gainesville-FL-32608/42723269_zpid/",
+   "furnished": false
+  },
+  {
    "zpid": "466821051",
    "address": "1205 NW 7th Ave #1",
    "zip": "32601",
@@ -1013,21 +998,6 @@
    "furnished": false
   },
   {
-   "zpid": "42724561",
-   "address": "3232 SW 42nd Pl",
-   "zip": "32608",
-   "price": 3400,
-   "beds": 5,
-   "baths": 3,
-   "sqft": null,
-   "type": "house",
-   "complex": false,
-   "lat": 29.61451,
-   "lng": -82.370514,
-   "url": "https://www.zillow.com/homedetails/3232-SW-42nd-Pl-Gainesville-FL-32608/42724561_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "2100315567",
    "address": "1205 NW 9th Ave",
    "zip": "32601",
@@ -1040,6 +1010,21 @@
    "lat": 29.660048,
    "lng": -82.33745,
    "url": "https://www.zillow.com/homedetails/1205-NW-9th-Ave-Gainesville-FL-32601/2100315567_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "42724561",
+   "address": "3232 SW 42nd Pl",
+   "zip": "32608",
+   "price": 3400,
+   "beds": 5,
+   "baths": 3,
+   "sqft": null,
+   "type": "house",
+   "complex": false,
+   "lat": 29.61451,
+   "lng": -82.370514,
+   "url": "https://www.zillow.com/homedetails/3232-SW-42nd-Pl-Gainesville-FL-32608/42724561_zpid/",
    "furnished": false
   },
   {
@@ -1061,7 +1046,7 @@
    "zpid": "2103319997",
    "address": "926 SW 2nd Ave",
    "zip": "32601",
-   "price": 9283,
+   "price": 9259,
    "beds": 6,
    "baths": 3,
    "sqft": 2475,
@@ -1076,7 +1061,7 @@
    "zpid": "42734772",
    "address": "406 NE 7th Ave",
    "zip": "32601",
-   "price": 12434,
+   "price": 12433,
    "beds": 5,
    "baths": 3,
    "sqft": 2992,
@@ -1091,7 +1076,7 @@
    "zpid": "42736522",
    "address": "1929 NW 7th Ln",
    "zip": "32603",
-   "price": 9713,
+   "price": 9503,
    "beds": 5,
    "baths": 3,
    "sqft": 2368,
