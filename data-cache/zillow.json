@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T23:46:06Z",
+ "checked": "2026-12-17T12:46:00Z",
  "complete": true,
  "count": 81,
  "furnished": 11,
@@ -443,6 +443,21 @@
    "furnished": false
   },
   {
+   "zpid": "42723269",
+   "address": "4804 SW 45th St",
+   "zip": "32608",
+   "price": 2250,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 1700,
+   "type": "house",
+   "complex": false,
+   "lat": 29.609198,
+   "lng": -82.39157,
+   "url": "https://www.zillow.com/homedetails/4804-SW-45th-St-Gainesville-FL-32608/42723269_zpid/",
+   "furnished": false
+  },
+  {
    "zpid": "42736494",
    "address": "1637 NW 7th Ave",
    "zip": "32603",
@@ -875,21 +890,6 @@
    "lat": 29.686373,
    "lng": -82.32278,
    "url": "https://www.zillow.com/homedetails/3678-NE-1st-Ter-F441e5c20-Gainesville-FL-32609/460994940_zpid/",
-   "furnished": false
-  },
-  {
-   "zpid": "42723269",
-   "address": "4804 SW 45th St",
-   "zip": "32608",
-   "price": 2250,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 1700,
-   "type": "house",
-   "complex": false,
-   "lat": 29.609198,
-   "lng": -82.39157,
-   "url": "https://www.zillow.com/homedetails/4804-SW-45th-St-Gainesville-FL-32608/42723269_zpid/",
    "furnished": false
   },
   {
