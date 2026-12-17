@@ -2570,5 +2570,35 @@
   "id": "zw-417-sw-10th-st",
   "address": "417 SW 10th St",
   "price": 4500
+ },
+ {
+  "t": "2026-12-17T16:34:59.537Z",
+  "type": "price",
+  "id": "rc-4000-sw-23rd-st-unit-2-307",
+  "address": "4000 SW 23rd St #2-307",
+  "from": 500,
+  "price": 2100
+ },
+ {
+  "t": "2026-12-17T16:34:59.537Z",
+  "type": "price",
+  "id": "rc-360-nw-48th-blvd",
+  "address": "360 NW 48th Blvd",
+  "from": 1950,
+  "price": 1895
+ },
+ {
+  "t": "2026-12-17T16:34:59.537Z",
+  "type": "gone",
+  "id": "rc-318-nw-8th-st",
+  "address": "318 NW 8th St",
+  "price": 2775
+ },
+ {
+  "t": "2026-12-17T16:34:59.537Z",
+  "type": "gone",
+  "id": "rc-824-sw-9th-st",
+  "address": "824 SW 9th St",
+  "price": 8400
  }
 ]
