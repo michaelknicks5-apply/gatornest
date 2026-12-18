@@ -2629,5 +2629,76 @@
   "id": "zw-801-nw-4th-pl",
   "address": "801 NW 4th Pl",
   "price": 3800
+ },
+ {
+  "t": "2026-12-18T12:46:50.082Z",
+  "type": "back",
+  "id": "rc-1324-nw-16th-ave-unit-40",
+  "address": "1324 NW 16th Ave #40",
+  "price": 1450
+ },
+ {
+  "t": "2026-12-18T12:46:50.082Z",
+  "type": "new",
+  "id": "rc-201-se-2nd-ave-unit-304",
+  "address": "201 SE 2nd Ave #304",
+  "price": 2250
+ },
+ {
+  "t": "2026-12-18T12:46:50.082Z",
+  "type": "new",
+  "id": "rc-1973-nw-34th-ave",
+  "address": "1973 NW 34th Ave",
+  "price": 1975
+ },
+ {
+  "t": "2026-12-18T12:46:50.082Z",
+  "type": "new",
+  "id": "rc-207-nw-36th-st",
+  "address": "207 NW 36th St",
+  "price": 2300
+ },
+ {
+  "t": "2026-12-18T12:46:50.082Z",
+  "type": "price",
+  "id": "rc-4000-sw-23rd-st-unit-2-307",
+  "address": "4000 SW 23rd St #2-307",
+  "from": 2100,
+  "price": 500
+ },
+ {
+  "t": "2026-12-18T12:46:50.082Z",
+  "type": "new",
+  "id": "rc-611-sw-3rd-st",
+  "address": "611 SW 3rd St",
+  "price": 1600
+ },
+ {
+  "t": "2026-12-18T12:46:50.082Z",
+  "type": "gone",
+  "id": "rc-1041-ne-20th-pl",
+  "address": "1041 NE 20th Pl",
+  "price": 1750
+ },
+ {
+  "t": "2026-12-18T12:46:50.082Z",
+  "type": "gone",
+  "id": "rc-1593-nw-29th-rd-unit-5",
+  "address": "1593 NW 29th Rd #5",
+  "price": 1875
+ },
+ {
+  "t": "2026-12-18T12:46:50.082Z",
+  "type": "gone",
+  "id": "rc-4344-nw-25th-ter",
+  "address": "4344 NW 25th Ter",
+  "price": 1900
+ },
+ {
+  "t": "2026-12-18T12:46:50.082Z",
+  "type": "gone",
+  "id": "rc-920-nw-6th-ave",
+  "address": "920 NW 6th Ave",
+  "price": 2000
  }
 ]
