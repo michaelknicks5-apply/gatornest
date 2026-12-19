@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-18T23:46:25Z",
+ "checked": "2026-12-19T12:46:20Z",
  "complete": true,
- "count": 81,
+ "count": 80,
  "furnished": 11,
  "furnishedKnown": true,
- "skippedPerRoom": 8,
+ "skippedPerRoom": 7,
  "problems": [],
  "listings": [
   {
@@ -80,21 +80,6 @@
    "lat": 29.652,
    "lng": -82.3867,
    "url": "https://www.zillow.com/homedetails/5-SW-41st-St-Gainesville-FL-32607/42716709_zpid/",
-   "furnished": false
-  },
-  {
-   "zpid": "464120358",
-   "address": "296 NW 12th Ave",
-   "zip": "32601",
-   "price": 4000,
-   "beds": 4,
-   "baths": 4,
-   "sqft": 2613,
-   "type": "house",
-   "complex": false,
-   "lat": 29.662945,
-   "lng": -82.32798,
-   "url": "https://www.zillow.com/homedetails/296-NW-12th-Ave-Gainesville-FL-32601/464120358_zpid/",
    "furnished": false
   },
   {
