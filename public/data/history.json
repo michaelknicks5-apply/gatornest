@@ -2715,5 +2715,50 @@
   "id": "zw-2936-nw-23rd-dr",
   "address": "2936 NW 23rd Dr",
   "price": 3000
+ },
+ {
+  "t": "2026-12-19T07:54:35.450Z",
+  "type": "new",
+  "id": "rc-856-nw-6th-ave",
+  "address": "856 NW 6th Ave",
+  "price": 1049
+ },
+ {
+  "t": "2026-12-19T07:54:35.450Z",
+  "type": "price",
+  "id": "rc-622-nw-3rd-ave",
+  "address": "622 NW 3rd Ave",
+  "from": 3300,
+  "price": 3750
+ },
+ {
+  "t": "2026-12-19T07:54:35.450Z",
+  "type": "price",
+  "id": "rc-100-castle-dr",
+  "address": "100 Castle Dr",
+  "from": 1339,
+  "price": 1309
+ },
+ {
+  "t": "2026-12-19T07:54:35.450Z",
+  "type": "price",
+  "id": "rc-5147-sw-47th-ln",
+  "address": "5147 SW 47th Ln",
+  "from": 2590,
+  "price": 2500
+ },
+ {
+  "t": "2026-12-19T07:54:35.450Z",
+  "type": "new",
+  "id": "rc-1800-nw-4th-st",
+  "address": "1800 NW 4th St",
+  "price": 1552
+ },
+ {
+  "t": "2026-12-19T07:54:35.450Z",
+  "type": "new",
+  "id": "rc-5310-nw-9th-ln",
+  "address": "5310 NW 9th Ln",
+  "price": 2300
  }
 ]
