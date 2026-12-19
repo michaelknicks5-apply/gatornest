@@ -2760,5 +2760,12 @@
   "id": "rc-5310-nw-9th-ln",
   "address": "5310 NW 9th Ln",
   "price": 2300
+ },
+ {
+  "t": "2026-12-19T12:46:55.116Z",
+  "type": "gone",
+  "id": "zw-296-nw-12th-ave",
+  "address": "296 NW 12th Ave",
+  "price": 4000
  }
 ]
