@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-20T23:46:26Z",
+ "checked": "2026-12-21T12:46:10Z",
  "complete": true,
- "count": 80,
+ "count": 79,
  "furnished": 11,
  "furnishedKnown": true,
  "skippedPerRoom": 7,
@@ -293,21 +293,6 @@
    "furnished": false
   },
   {
-   "zpid": "42735774",
-   "address": "1022 NW 4th Ave",
-   "zip": "32601",
-   "price": 4650,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 1306,
-   "type": "house",
-   "complex": false,
-   "lat": 29.65467,
-   "lng": -82.33578,
-   "url": "https://www.zillow.com/homedetails/1022-NW-4th-Ave-Gainesville-FL-32601/42735774_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "42736597",
    "address": "2015 NW 7th Pl",
    "zip": "32603",
@@ -321,6 +306,21 @@
    "lng": -82.350334,
    "url": "https://www.zillow.com/homedetails/2015-NW-7th-Pl-Gainesville-FL-32603/42736597_zpid/",
    "furnished": true
+  },
+  {
+   "zpid": "42735774",
+   "address": "1022 NW 4th Ave",
+   "zip": "32601",
+   "price": 4650,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 1306,
+   "type": "house",
+   "complex": false,
+   "lat": 29.65467,
+   "lng": -82.33578,
+   "url": "https://www.zillow.com/homedetails/1022-NW-4th-Ave-Gainesville-FL-32601/42735774_zpid/",
+   "furnished": false
   },
   {
    "zpid": "42731388",
@@ -426,21 +426,6 @@
    "lng": -82.34439,
    "url": "https://www.zillow.com/homedetails/1637-NW-7th-Ave-Gainesville-FL-32603/42736494_zpid/",
    "furnished": true
-  },
-  {
-   "zpid": "2087421849",
-   "address": "1740 NW 3rd Pl APT 12",
-   "zip": "32603",
-   "price": 2900,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1575,
-   "type": "apartment",
-   "complex": false,
-   "lat": 29.654907,
-   "lng": -82.34599,
-   "url": "https://www.zillow.com/homedetails/1740-NW-3rd-Pl-APT-12-Gainesville-FL-32603/2087421849_zpid/",
-   "furnished": false
   },
   {
    "zpid": "42716881",
@@ -758,21 +743,6 @@
    "furnished": false
   },
   {
-   "zpid": "42713354",
-   "address": "2110 NW 54th Ter",
-   "zip": "32605",
-   "price": 2450,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1876,
-   "type": "house",
-   "complex": false,
-   "lat": 29.672445,
-   "lng": -82.40095,
-   "url": "https://www.zillow.com/homedetails/2110-NW-54th-Ter-Gainesville-FL-32605/42713354_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "42716360",
    "address": "729 NW 34th St",
    "zip": "32607",
@@ -785,6 +755,21 @@
    "lat": 29.658663,
    "lng": -82.37209,
    "url": "https://www.zillow.com/homedetails/729-NW-34th-St-Gainesville-FL-32607/42716360_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "42713354",
+   "address": "2110 NW 54th Ter",
+   "zip": "32605",
+   "price": 2450,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1876,
+   "type": "house",
+   "complex": false,
+   "lat": 29.672445,
+   "lng": -82.40095,
+   "url": "https://www.zillow.com/homedetails/2110-NW-54th-Ter-Gainesville-FL-32605/42713354_zpid/",
    "furnished": false
   },
   {
