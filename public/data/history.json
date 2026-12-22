@@ -2856,5 +2856,19 @@
   "id": "rc-825-sw-55th-ter",
   "address": "825 SW 55th Ter",
   "price": 1700
+ },
+ {
+  "t": "2026-12-22T23:47:09.240Z",
+  "type": "new",
+  "id": "zw-3857-w-university-ave",
+  "address": "3857 W University Ave",
+  "price": 3000
+ },
+ {
+  "t": "2026-12-22T23:47:09.240Z",
+  "type": "new",
+  "id": "zw-3030-sw-2nd-ave",
+  "address": "3030 SW 2nd Ave",
+  "price": 2800
  }
 ]

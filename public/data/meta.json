@@ -12,10 +12,10 @@
   "day": "2026-12-22",
   "directions": 0
  },
- "lastRun": "2026-12-22T21:58:12.052Z",
+ "lastRun": "2026-12-22T23:47:09.240Z",
  "lastFetch": "2026-12-22T08:54:06.511Z",
  "counts": {
-  "active": 265,
+  "active": 267,
   "gone": 32
  },
  "sources": {
@@ -23,7 +23,7 @@
    "skipped": true
   },
   "zillow": {
-   "count": 79,
+   "count": 80,
    "requests": 0
   },
   "manual": {
