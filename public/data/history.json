@@ -2820,5 +2820,41 @@
   "id": "zw-1740-nw-3rd-pl-unit-12",
   "address": "1740 NW 3rd Pl APT 12",
   "price": 2900
+ },
+ {
+  "t": "2026-12-22T08:54:06.511Z",
+  "type": "price",
+  "id": "rc-701-nw-7th-ave",
+  "address": "701 NW 7th Ave",
+  "from": 2500,
+  "price": 1900
+ },
+ {
+  "t": "2026-12-22T08:54:06.511Z",
+  "type": "back",
+  "id": "rc-1205-nw-7th-ave",
+  "address": "1205 NW 7th Ave",
+  "price": 1099
+ },
+ {
+  "t": "2026-12-22T08:54:06.511Z",
+  "type": "new",
+  "id": "rc-914-sw-8th-ave-unit-51",
+  "address": "914 SW 8th Ave #51",
+  "price": 660
+ },
+ {
+  "t": "2026-12-22T08:54:06.511Z",
+  "type": "new",
+  "id": "rc-2014-nw-35th-ave",
+  "address": "2014 NW 35th Ave",
+  "price": 1995
+ },
+ {
+  "t": "2026-12-22T08:54:06.511Z",
+  "type": "gone",
+  "id": "rc-825-sw-55th-ter",
+  "address": "825 SW 55th Ter",
+  "price": 1700
  }
 ]
