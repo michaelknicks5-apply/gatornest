@@ -2870,5 +2870,57 @@
   "id": "zw-3030-sw-2nd-ave",
   "address": "3030 SW 2nd Ave",
   "price": 2800
+ },
+ {
+  "t": "2026-12-23T02:20:26.420Z",
+  "type": "price",
+  "id": "rc-1212-nw-4th-ave",
+  "address": "1212 NW 4th Ave",
+  "from": 3300,
+  "price": 3200
+ },
+ {
+  "t": "2026-12-23T02:20:26.420Z",
+  "type": "new",
+  "id": "rc-18-nw-21st-ter",
+  "address": "18 NW 21st Ter",
+  "price": 3450
+ },
+ {
+  "t": "2026-12-23T02:20:26.420Z",
+  "type": "price",
+  "id": "rc-4423-nw-36th-st",
+  "address": "4423 NW 36th St",
+  "from": 2200,
+  "price": 2500
+ },
+ {
+  "t": "2026-12-23T02:20:26.420Z",
+  "type": "price",
+  "id": "rc-4000-sw-23rd-st-unit-2-307",
+  "address": "4000 SW 23rd St #2-307",
+  "from": 2100,
+  "price": 500
+ },
+ {
+  "t": "2026-12-23T02:20:26.420Z",
+  "type": "new",
+  "id": "rc-4918-nw-29th-st",
+  "address": "4918 NW 29th St",
+  "price": 1725
+ },
+ {
+  "t": "2026-12-23T02:20:26.420Z",
+  "type": "gone",
+  "id": "rc-100-castle-dr",
+  "address": "100 Castle Dr",
+  "price": 1309
+ },
+ {
+  "t": "2026-12-23T02:20:26.420Z",
+  "type": "gone",
+  "id": "rc-1800-nw-4th-st",
+  "address": "1800 NW 4th St",
+  "price": 1552
  }
 ]
