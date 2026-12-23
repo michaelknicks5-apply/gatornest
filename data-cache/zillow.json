@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T23:46:41Z",
+ "checked": "2026-12-23T12:46:00Z",
  "complete": true,
  "count": 80,
  "furnished": 11,
@@ -38,21 +38,6 @@
    "furnished": false
   },
   {
-   "zpid": "42735745",
-   "address": "1111 NW 6th Pl",
-   "zip": "32601",
-   "price": 4196,
-   "beds": 4,
-   "baths": 4,
-   "sqft": 1760,
-   "type": "house",
-   "complex": false,
-   "lat": 29.656748,
-   "lng": -82.33647,
-   "url": "https://www.zillow.com/homedetails/1111-NW-6th-Pl-Gainesville-FL-32601/42735745_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "42735836",
    "address": "1211 NW 7th Ave",
    "zip": "32601",
@@ -65,6 +50,21 @@
    "lat": 29.657358,
    "lng": -82.33741,
    "url": "https://www.zillow.com/homedetails/1211-NW-7th-Ave-Gainesville-FL-32601/42735836_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "42735745",
+   "address": "1111 NW 6th Pl",
+   "zip": "32601",
+   "price": 4196,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1760,
+   "type": "house",
+   "complex": false,
+   "lat": 29.656748,
+   "lng": -82.33647,
+   "url": "https://www.zillow.com/homedetails/1111-NW-6th-Pl-Gainesville-FL-32601/42735745_zpid/",
    "furnished": false
   },
   {
@@ -563,6 +563,21 @@
    "furnished": false
   },
   {
+   "zpid": "42716002",
+   "address": "3030 SW 2nd Ave",
+   "zip": "32607",
+   "price": 2800,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1464,
+   "type": "house",
+   "complex": false,
+   "lat": 29.65077,
+   "lng": -82.36841,
+   "url": "https://www.zillow.com/homedetails/3030-SW-2nd-Ave-Gainesville-FL-32607/42716002_zpid/",
+   "furnished": false
+  },
+  {
    "zpid": "42716744",
    "address": "3857 W University Ave",
    "zip": "32607",
@@ -860,21 +875,6 @@
    "lat": 29.686373,
    "lng": -82.32278,
    "url": "https://www.zillow.com/homedetails/3678-NE-1st-Ter-F441e5c20-Gainesville-FL-32609/460994940_zpid/",
-   "furnished": false
-  },
-  {
-   "zpid": "42716002",
-   "address": "3030 SW 2nd Ave",
-   "zip": "32607",
-   "price": 2800,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1464,
-   "type": "house",
-   "complex": false,
-   "lat": 29.65077,
-   "lng": -82.36841,
-   "url": "https://www.zillow.com/homedetails/3030-SW-2nd-Ave-Gainesville-FL-32607/42716002_zpid/",
    "furnished": false
   },
   {
