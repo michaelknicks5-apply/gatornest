@@ -2950,5 +2950,40 @@
   "id": "rc-2818-sw-14th-dr",
   "address": "2818 SW 14th Dr",
   "price": 1391
+ },
+ {
+  "t": "2026-12-23T23:46:41.016Z",
+  "type": "back",
+  "id": "zw-296-nw-12th-ave",
+  "address": "296 NW 12th Ave",
+  "price": 4000
+ },
+ {
+  "t": "2026-12-23T23:46:41.016Z",
+  "type": "gone",
+  "id": "zw-1015-sw-5th-ave",
+  "address": "1015 SW 5th Ave",
+  "price": 4400
+ },
+ {
+  "t": "2026-12-23T23:46:41.016Z",
+  "type": "gone",
+  "id": "zw-1111-nw-6th-pl",
+  "address": "1111 NW 6th Pl",
+  "price": 4196
+ },
+ {
+  "t": "2026-12-23T23:46:41.016Z",
+  "type": "gone",
+  "id": "zw-3132-nw-9th-st",
+  "address": "3132 NW 9th St",
+  "price": 2300
+ },
+ {
+  "t": "2026-12-23T23:46:41.016Z",
+  "type": "gone",
+  "id": "zw-926-sw-2nd-ave",
+  "address": "926 SW 2nd Ave",
+  "price": 9299
  }
 ]
