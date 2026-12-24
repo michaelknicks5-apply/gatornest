@@ -2993,5 +2993,85 @@
   "address": "949 SW 13th St",
   "from": 4655,
   "price": 4483
+ },
+ {
+  "t": "2026-12-24T17:44:43.254Z",
+  "type": "back",
+  "id": "rc-825-sw-55th-ter",
+  "address": "825 SW 55th Ter",
+  "price": 1700
+ },
+ {
+  "t": "2026-12-24T17:44:43.254Z",
+  "type": "price",
+  "id": "rc-622-nw-3rd-ave",
+  "address": "622 NW 3rd Ave",
+  "from": 3300,
+  "price": 3750
+ },
+ {
+  "t": "2026-12-24T17:44:43.254Z",
+  "type": "price",
+  "id": "rc-4000-sw-23rd-st-unit-2-307",
+  "address": "4000 SW 23rd St #2-307",
+  "from": 500,
+  "price": 2100
+ },
+ {
+  "t": "2026-12-24T17:44:43.254Z",
+  "type": "price",
+  "id": "rc-4423-nw-36th-st",
+  "address": "4423 NW 36th St",
+  "from": 2500,
+  "price": 2400
+ },
+ {
+  "t": "2026-12-24T17:44:43.254Z",
+  "type": "new",
+  "id": "rc-4912-sw-10th-ln",
+  "address": "4912 SW 10th Ln",
+  "price": 2100
+ },
+ {
+  "t": "2026-12-24T17:44:43.254Z",
+  "type": "new",
+  "id": "rc-913-sw-56th-ter-unit-913",
+  "address": "913 SW 56th Ter #913",
+  "price": 1650
+ },
+ {
+  "t": "2026-12-24T17:44:43.254Z",
+  "type": "gone",
+  "id": "rc-1075-sw-66th-ter",
+  "address": "1075 SW 66th Ter",
+  "price": 2900
+ },
+ {
+  "t": "2026-12-24T17:44:43.254Z",
+  "type": "gone",
+  "id": "rc-1075-sw-66th-ter-unit-32607",
+  "address": "1075 SW 66th Ter #32607",
+  "price": 2900
+ },
+ {
+  "t": "2026-12-24T17:44:43.254Z",
+  "type": "gone",
+  "id": "rc-2510-ne-9th-st",
+  "address": "2510 NE 9th St",
+  "price": 1525
+ },
+ {
+  "t": "2026-12-24T17:44:43.254Z",
+  "type": "gone",
+  "id": "rc-420-nw-3rd-ave",
+  "address": "420 NW 3rd Ave",
+  "price": 6000
+ },
+ {
+  "t": "2026-12-24T17:44:43.254Z",
+  "type": "gone",
+  "id": "rc-861-sw-6th-st",
+  "address": "861 SW 6th St",
+  "price": 4400
  }
 ]
