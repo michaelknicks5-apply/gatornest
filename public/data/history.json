@@ -2985,5 +2985,13 @@
   "id": "zw-926-sw-2nd-ave",
   "address": "926 SW 2nd Ave",
   "price": 9299
+ },
+ {
+  "t": "2026-12-24T12:46:53.140Z",
+  "type": "price",
+  "id": "zw-949-sw-13th-st",
+  "address": "949 SW 13th St",
+  "from": 4655,
+  "price": 4483
  }
 ]
