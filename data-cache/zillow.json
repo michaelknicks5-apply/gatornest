@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T12:46:33Z",
+ "checked": "2026-12-25T23:46:05Z",
  "complete": true,
  "count": 76,
  "furnished": 10,
@@ -293,21 +293,6 @@
    "furnished": false
   },
   {
-   "zpid": "42736597",
-   "address": "2015 NW 7th Pl",
-   "zip": "32603",
-   "price": 5011,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 1980,
-   "type": "house",
-   "complex": false,
-   "lat": 29.658684,
-   "lng": -82.350334,
-   "url": "https://www.zillow.com/homedetails/2015-NW-7th-Pl-Gainesville-FL-32603/42736597_zpid/",
-   "furnished": true
-  },
-  {
    "zpid": "42735774",
    "address": "1022 NW 4th Ave",
    "zip": "32601",
@@ -321,6 +306,21 @@
    "lng": -82.33578,
    "url": "https://www.zillow.com/homedetails/1022-NW-4th-Ave-Gainesville-FL-32601/42735774_zpid/",
    "furnished": false
+  },
+  {
+   "zpid": "42736597",
+   "address": "2015 NW 7th Pl",
+   "zip": "32603",
+   "price": 4869,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 1980,
+   "type": "house",
+   "complex": false,
+   "lat": 29.658684,
+   "lng": -82.350334,
+   "url": "https://www.zillow.com/homedetails/2015-NW-7th-Pl-Gainesville-FL-32603/42736597_zpid/",
+   "furnished": true
   },
   {
    "zpid": "42731388",
@@ -356,7 +356,7 @@
    "zpid": "42736675",
    "address": "949 SW 13th St",
    "zip": "32601",
-   "price": 4694,
+   "price": 4794,
    "beds": 4,
    "baths": 3,
    "sqft": 2152,
@@ -386,7 +386,7 @@
    "zpid": "42715893",
    "address": "318 SW 27th St",
    "zip": "32607",
-   "price": 5268,
+   "price": 5258,
    "beds": 4,
    "baths": 2,
    "sqft": 1614,
@@ -518,21 +518,6 @@
    "furnished": false
   },
   {
-   "zpid": "42716002",
-   "address": "3030 SW 2nd Ave",
-   "zip": "32607",
-   "price": 2800,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1464,
-   "type": "house",
-   "complex": false,
-   "lat": 29.65077,
-   "lng": -82.36841,
-   "url": "https://www.zillow.com/homedetails/3030-SW-2nd-Ave-Gainesville-FL-32607/42716002_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "42709141",
    "address": "2936 NW 23rd Dr",
    "zip": "32605",
@@ -548,18 +533,18 @@
    "furnished": false
   },
   {
-   "zpid": "42716744",
-   "address": "3857 W University Ave",
+   "zpid": "42716002",
+   "address": "3030 SW 2nd Ave",
    "zip": "32607",
-   "price": 3000,
+   "price": 2800,
    "beds": 4,
-   "baths": 3,
-   "sqft": 1818,
+   "baths": 2,
+   "sqft": 1464,
    "type": "house",
    "complex": false,
-   "lat": 29.651949,
-   "lng": -82.38282,
-   "url": "https://www.zillow.com/homedetails/3857-W-University-Ave-Gainesville-FL-32607/42716744_zpid/",
+   "lat": 29.65077,
+   "lng": -82.36841,
+   "url": "https://www.zillow.com/homedetails/3030-SW-2nd-Ave-Gainesville-FL-32607/42716002_zpid/",
    "furnished": false
   },
   {
@@ -575,6 +560,21 @@
    "lat": 29.656773,
    "lng": -82.34124,
    "url": "https://www.zillow.com/homedetails/1421-NW-6th-Pl-Gainesville-FL-32603/2084280615_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "42716744",
+   "address": "3857 W University Ave",
+   "zip": "32607",
+   "price": 3000,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 1818,
+   "type": "house",
+   "complex": false,
+   "lat": 29.651949,
+   "lng": -82.38282,
+   "url": "https://www.zillow.com/homedetails/3857-W-University-Ave-Gainesville-FL-32607/42716744_zpid/",
    "furnished": false
   },
   {
@@ -833,21 +833,6 @@
    "furnished": false
   },
   {
-   "zpid": "466821051",
-   "address": "1205 NW 7th Ave #1",
-   "zip": "32601",
-   "price": 5495,
-   "beds": 5,
-   "baths": 5,
-   "sqft": null,
-   "type": "townhouse",
-   "complex": false,
-   "lat": 29.657354,
-   "lng": -82.33725,
-   "url": "https://www.zillow.com/homedetails/1205-NW-7th-Ave-1-Gainesville-FL-32601/466821051_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "138115912",
    "address": "1326 NW 5th Ave",
    "zip": "32603",
@@ -860,6 +845,21 @@
    "lat": 29.65595,
    "lng": -82.3402,
    "url": "https://www.zillow.com/homedetails/1326-NW-5th-Ave-Gainesville-FL-32603/138115912_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "466821051",
+   "address": "1205 NW 7th Ave #1",
+   "zip": "32601",
+   "price": 5495,
+   "beds": 5,
+   "baths": 5,
+   "sqft": null,
+   "type": "townhouse",
+   "complex": false,
+   "lat": 29.657354,
+   "lng": -82.33725,
+   "url": "https://www.zillow.com/homedetails/1205-NW-7th-Ave-1-Gainesville-FL-32601/466821051_zpid/",
    "furnished": false
   },
   {
@@ -1016,7 +1016,7 @@
    "zpid": "42736522",
    "address": "1929 NW 7th Ln",
    "zip": "32603",
-   "price": 8954,
+   "price": 8878,
    "beds": 5,
    "baths": 3,
    "sqft": 2368,
