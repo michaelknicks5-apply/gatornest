@@ -3080,5 +3080,41 @@
   "id": "zw-110-nw-7th-ter-unit-110",
   "address": "110 NW 7th Ter #110",
   "price": 3000
+ },
+ {
+  "t": "2026-12-25T10:31:57.025Z",
+  "type": "back",
+  "id": "rc-420-nw-3rd-ave",
+  "address": "420 NW 3rd Ave",
+  "price": 6000
+ },
+ {
+  "t": "2026-12-25T10:31:57.025Z",
+  "type": "price",
+  "id": "rc-622-nw-3rd-ave",
+  "address": "622 NW 3rd Ave",
+  "from": 3750,
+  "price": 3300
+ },
+ {
+  "t": "2026-12-25T10:31:57.025Z",
+  "type": "new",
+  "id": "rc-402-nw-20th-st-unit-1",
+  "address": "402 NW 20th St #1",
+  "price": 2900
+ },
+ {
+  "t": "2026-12-25T10:31:57.025Z",
+  "type": "back",
+  "id": "rc-2510-ne-9th-st",
+  "address": "2510 NE 9th St",
+  "price": 1525
+ },
+ {
+  "t": "2026-12-25T10:31:57.025Z",
+  "type": "gone",
+  "id": "rc-4601-nw-31st-ter",
+  "address": "4601 NW 31st Ter",
+  "price": 1800
  }
 ]
