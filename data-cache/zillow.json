@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T12:46:18Z",
+ "checked": "2026-12-26T23:46:04Z",
  "complete": true,
  "count": 76,
  "furnished": 10,
@@ -26,7 +26,7 @@
    "zpid": "42715826",
    "address": "2619 NW 4th Ave",
    "zip": "32607",
-   "price": 2500,
+   "price": 2450,
    "beds": 4,
    "baths": 2,
    "sqft": 1538,
@@ -263,21 +263,6 @@
    "furnished": false
   },
   {
-   "zpid": "42735719",
-   "address": "814 NW 7th Pl",
-   "zip": "32601",
-   "price": 3400,
-   "beds": 4,
-   "baths": 4,
-   "sqft": 1408,
-   "type": "house",
-   "complex": false,
-   "lat": 29.658648,
-   "lng": -82.33339,
-   "url": "https://www.zillow.com/homedetails/814-NW-7th-Pl-Gainesville-FL-32601/42735719_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "2118436977",
    "address": "313 NW 11th St",
    "zip": "32601",
@@ -290,6 +275,21 @@
    "lat": 29.654356,
    "lng": -82.33585,
    "url": "https://www.zillow.com/homedetails/313-NW-11th-St-Gainesville-FL-32601/2118436977_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "42735719",
+   "address": "814 NW 7th Pl",
+   "zip": "32601",
+   "price": 3400,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1408,
+   "type": "house",
+   "complex": false,
+   "lat": 29.658648,
+   "lng": -82.33339,
+   "url": "https://www.zillow.com/homedetails/814-NW-7th-Pl-Gainesville-FL-32601/42735719_zpid/",
    "furnished": false
   },
   {
@@ -311,7 +311,7 @@
    "zpid": "42736597",
    "address": "2015 NW 7th Pl",
    "zip": "32603",
-   "price": 4869,
+   "price": 4802,
    "beds": 4,
    "baths": 3,
    "sqft": 1980,
@@ -356,7 +356,7 @@
    "zpid": "42736675",
    "address": "949 SW 13th St",
    "zip": "32601",
-   "price": 4794,
+   "price": 4789,
    "beds": 4,
    "baths": 3,
    "sqft": 2152,
@@ -365,21 +365,6 @@
    "lat": 29.642334,
    "lng": -82.339,
    "url": "https://www.zillow.com/homedetails/949-SW-13th-St-Gainesville-FL-32601/42736675_zpid/",
-   "furnished": true
-  },
-  {
-   "zpid": "42715893",
-   "address": "318 SW 27th St",
-   "zip": "32607",
-   "price": 5258,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1614,
-   "type": "house",
-   "complex": false,
-   "lat": 29.64917,
-   "lng": -82.36295,
-   "url": "https://www.zillow.com/homedetails/318-SW-27th-St-Gainesville-FL-32607/42715893_zpid/",
    "furnished": true
   },
   {
@@ -396,6 +381,21 @@
    "lng": -82.32882,
    "url": "https://www.zillow.com/homedetails/390-SW-7th-Pl-Gainesville-FL-32601/466201582_zpid/",
    "furnished": false
+  },
+  {
+   "zpid": "42715893",
+   "address": "318 SW 27th St",
+   "zip": "32607",
+   "price": 5232,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1614,
+   "type": "house",
+   "complex": false,
+   "lat": 29.64917,
+   "lng": -82.36295,
+   "url": "https://www.zillow.com/homedetails/318-SW-27th-St-Gainesville-FL-32607/42715893_zpid/",
+   "furnished": true
   },
   {
    "zpid": "460590188",
@@ -1016,7 +1016,7 @@
    "zpid": "42736522",
    "address": "1929 NW 7th Ln",
    "zip": "32603",
-   "price": 8878,
+   "price": 8803,
    "beds": 5,
    "baths": 3,
    "sqft": 2368,
