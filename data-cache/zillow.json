@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T23:46:05Z",
+ "checked": "2026-12-26T12:46:18Z",
  "complete": true,
  "count": 76,
  "furnished": 10,
@@ -368,21 +368,6 @@
    "furnished": true
   },
   {
-   "zpid": "466201582",
-   "address": "390 SW 7th Pl",
-   "zip": "32601",
-   "price": 3800,
-   "beds": 4,
-   "baths": 4,
-   "sqft": 1600,
-   "type": "house",
-   "complex": false,
-   "lat": 29.645262,
-   "lng": -82.32882,
-   "url": "https://www.zillow.com/homedetails/390-SW-7th-Pl-Gainesville-FL-32601/466201582_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "42715893",
    "address": "318 SW 27th St",
    "zip": "32607",
@@ -396,6 +381,21 @@
    "lng": -82.36295,
    "url": "https://www.zillow.com/homedetails/318-SW-27th-St-Gainesville-FL-32607/42715893_zpid/",
    "furnished": true
+  },
+  {
+   "zpid": "466201582",
+   "address": "390 SW 7th Pl",
+   "zip": "32601",
+   "price": 3800,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1600,
+   "type": "house",
+   "complex": false,
+   "lat": 29.645262,
+   "lng": -82.32882,
+   "url": "https://www.zillow.com/homedetails/390-SW-7th-Pl-Gainesville-FL-32601/466201582_zpid/",
+   "furnished": false
   },
   {
    "zpid": "460590188",
