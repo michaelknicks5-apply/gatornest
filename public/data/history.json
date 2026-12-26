@@ -3147,5 +3147,19 @@
   "address": "4423 NW 36th St",
   "from": 2400,
   "price": 2275
+ },
+ {
+  "t": "2026-12-26T20:53:54.938Z",
+  "type": "gone",
+  "id": "rc-1973-nw-34th-ave",
+  "address": "1973 NW 34th Ave",
+  "price": 1975
+ },
+ {
+  "t": "2026-12-26T20:53:54.938Z",
+  "type": "gone",
+  "id": "rc-925-ne-20th-ave",
+  "address": "925 NE 20th Ave",
+  "price": 1995
  }
 ]
