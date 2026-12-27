@@ -3161,5 +3161,34 @@
   "id": "rc-925-ne-20th-ave",
   "address": "925 NE 20th Ave",
   "price": 1995
+ },
+ {
+  "t": "2026-12-27T12:47:03.782Z",
+  "type": "new",
+  "id": "rc-1109-ne-5th-pl",
+  "address": "1109 NE 5th Pl",
+  "price": 1650
+ },
+ {
+  "t": "2026-12-27T12:47:03.782Z",
+  "type": "new",
+  "id": "rc-1531-nw-54th-dr",
+  "address": "1531 NW 54th Dr",
+  "price": 2500
+ },
+ {
+  "t": "2026-12-27T12:47:03.782Z",
+  "type": "new",
+  "id": "rc-102-nw-24th-st",
+  "address": "102 NW 24th St",
+  "price": 4400
+ },
+ {
+  "t": "2026-12-27T12:47:03.782Z",
+  "type": "price",
+  "id": "rc-4000-sw-23rd-st-unit-2-307",
+  "address": "4000 SW 23rd St #2-307",
+  "from": 2100,
+  "price": 500
  }
 ]
