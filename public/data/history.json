@@ -3225,5 +3225,19 @@
   "id": "zw-5-sw-41st-st",
   "address": "5 SW 41st St",
   "price": 2600
+ },
+ {
+  "t": "2026-12-28T23:46:56.514Z",
+  "type": "new",
+  "id": "zw-1100-sw-6th-ave-unit-1",
+  "address": "1100 SW 6th Ave #1",
+  "price": 3400
+ },
+ {
+  "t": "2026-12-28T23:46:56.514Z",
+  "type": "gone",
+  "id": "zw-4804-sw-45th-st",
+  "address": "4804 SW 45th St",
+  "price": 2250
  }
 ]
