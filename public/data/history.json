@@ -3190,5 +3190,26 @@
   "address": "4000 SW 23rd St #2-307",
   "from": 2100,
   "price": 500
+ },
+ {
+  "t": "2026-12-28T06:32:46.453Z",
+  "type": "new",
+  "id": "rc-1605-nw-51st-ter",
+  "address": "1605 NW 51st Ter",
+  "price": 3500
+ },
+ {
+  "t": "2026-12-28T06:32:46.453Z",
+  "type": "gone",
+  "id": "rc-2601-sw-archer-rd-unit-a304",
+  "address": "2601 SW Archer Rd #A304",
+  "price": 1295
+ },
+ {
+  "t": "2026-12-28T06:32:46.453Z",
+  "type": "gone",
+  "id": "rc-852-sw-58th-ter",
+  "address": "852 SW 58th Ter",
+  "price": 1650
  }
 ]
