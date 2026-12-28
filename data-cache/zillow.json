@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-27T23:46:14Z",
+ "checked": "2026-12-28T12:46:24Z",
  "complete": true,
  "count": 76,
- "furnished": 10,
+ "furnished": 11,
  "furnishedKnown": true,
  "skippedPerRoom": 7,
  "problems": [],
@@ -50,21 +50,6 @@
    "lat": 29.657358,
    "lng": -82.33741,
    "url": "https://www.zillow.com/homedetails/1211-NW-7th-Ave-Gainesville-FL-32601/42735836_zpid/",
-   "furnished": false
-  },
-  {
-   "zpid": "42716709",
-   "address": "5 SW 41st St",
-   "zip": "32607",
-   "price": 2600,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 1984,
-   "type": "house",
-   "complex": false,
-   "lat": 29.652,
-   "lng": -82.3867,
-   "url": "https://www.zillow.com/homedetails/5-SW-41st-St-Gainesville-FL-32607/42716709_zpid/",
    "furnished": false
   },
   {
@@ -263,6 +248,21 @@
    "furnished": false
   },
   {
+   "zpid": "42736597",
+   "address": "2015 NW 7th Pl",
+   "zip": "32603",
+   "price": 4804,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 1980,
+   "type": "house",
+   "complex": false,
+   "lat": 29.658684,
+   "lng": -82.350334,
+   "url": "https://www.zillow.com/homedetails/2015-NW-7th-Pl-Gainesville-FL-32603/42736597_zpid/",
+   "furnished": true
+  },
+  {
    "zpid": "42735719",
    "address": "814 NW 7th Pl",
    "zip": "32601",
@@ -306,21 +306,6 @@
    "lng": -82.33578,
    "url": "https://www.zillow.com/homedetails/1022-NW-4th-Ave-Gainesville-FL-32601/42735774_zpid/",
    "furnished": false
-  },
-  {
-   "zpid": "42736597",
-   "address": "2015 NW 7th Pl",
-   "zip": "32603",
-   "price": 4804,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 1980,
-   "type": "house",
-   "complex": false,
-   "lat": 29.658684,
-   "lng": -82.350334,
-   "url": "https://www.zillow.com/homedetails/2015-NW-7th-Pl-Gainesville-FL-32603/42736597_zpid/",
-   "furnished": true
   },
   {
    "zpid": "42731388",
@@ -411,6 +396,21 @@
    "lng": -82.330185,
    "url": "https://www.zillow.com/homedetails/516-SW-7th-Pl-Gainesville-FL-32601/460590188_zpid/",
    "furnished": false
+  },
+  {
+   "zpid": "42716455",
+   "address": "218 NW 36th Dr",
+   "zip": "32607",
+   "price": 3600,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1340,
+   "type": "house",
+   "complex": false,
+   "lat": 29.65386,
+   "lng": -82.37848,
+   "url": "https://www.zillow.com/homedetails/218-NW-36th-Dr-Gainesville-FL-32607/42716455_zpid/",
+   "furnished": true
   },
   {
    "zpid": "42736494",
