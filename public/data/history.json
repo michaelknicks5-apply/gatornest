@@ -3239,5 +3239,26 @@
   "id": "zw-4804-sw-45th-st",
   "address": "4804 SW 45th St",
   "price": 2250
+ },
+ {
+  "t": "2026-12-29T18:00:25.771Z",
+  "type": "back",
+  "id": "rc-2601-sw-archer-rd-unit-a304",
+  "address": "2601 SW Archer Rd #A304",
+  "price": 1295
+ },
+ {
+  "t": "2026-12-29T18:00:25.771Z",
+  "type": "back",
+  "id": "rc-852-sw-58th-ter",
+  "address": "852 SW 58th Ter",
+  "price": 1650
+ },
+ {
+  "t": "2026-12-29T18:00:25.771Z",
+  "type": "new",
+  "id": "rc-222-sw-10th-st",
+  "address": "222 SW 10th St",
+  "price": 4500
  }
 ]
