@@ -3260,5 +3260,34 @@
   "id": "rc-222-sw-10th-st",
   "address": "222 SW 10th St",
   "price": 4500
+ },
+ {
+  "t": "2026-12-29T23:46:45.285Z",
+  "type": "price",
+  "id": "zw-2619-nw-4th-ave",
+  "address": "2619 NW 4th Ave",
+  "from": 2500,
+  "price": 2200
+ },
+ {
+  "t": "2026-12-29T23:46:45.285Z",
+  "type": "new",
+  "id": "zw-926-ne-20th-ave",
+  "address": "926 NE 20th Ave",
+  "price": 3000
+ },
+ {
+  "t": "2026-12-29T23:46:45.285Z",
+  "type": "new",
+  "id": "zw-600-nw-36th-st",
+  "address": "600 NW 36th St",
+  "price": 2800
+ },
+ {
+  "t": "2026-12-29T23:46:45.285Z",
+  "type": "gone",
+  "id": "zw-620-nw-6th-ave",
+  "address": "620 NW 6th Ave",
+  "price": 1995
  }
 ]
