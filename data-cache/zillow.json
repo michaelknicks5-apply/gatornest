@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-28T23:46:28Z",
+ "checked": "2026-12-29T12:46:25Z",
  "complete": true,
- "count": 76,
+ "count": 75,
  "furnished": 11,
  "furnishedKnown": true,
  "skippedPerRoom": 7,
@@ -680,21 +680,6 @@
    "lat": 29.6511,
    "lng": -82.38447,
    "url": "https://www.zillow.com/homedetails/3951-SW-1st-Ave-Gainesville-FL-32607/42716772_zpid/",
-   "furnished": false
-  },
-  {
-   "zpid": "2057827261",
-   "address": "5166 SW 48th Ln",
-   "zip": "32608",
-   "price": 2600,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 2190,
-   "type": "house",
-   "complex": false,
-   "lat": 29.609076,
-   "lng": -82.398254,
-   "url": "https://www.zillow.com/homedetails/5166-SW-48th-Ln-Gainesville-FL-32608/2057827261_zpid/",
    "furnished": false
   },
   {
