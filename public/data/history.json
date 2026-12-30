@@ -3340,5 +3340,34 @@
   "address": "1929 NW 7th Ln",
   "from": 8849,
   "price": 13272
+ },
+ {
+  "t": "2026-12-30T23:46:48.565Z",
+  "type": "new",
+  "id": "zw-3010-sw-2nd-ave",
+  "address": "3010 SW 2nd Ave",
+  "price": 3400
+ },
+ {
+  "t": "2026-12-30T23:46:48.565Z",
+  "type": "new",
+  "id": "zw-2634-nw-4th-ave",
+  "address": "2634 NW 4th Ave",
+  "price": 3000
+ },
+ {
+  "t": "2026-12-30T23:46:48.565Z",
+  "type": "price",
+  "id": "zw-4708-nw-33rd-ter",
+  "address": "4708 NW 33rd Ter",
+  "from": 2500,
+  "price": 2350
+ },
+ {
+  "t": "2026-12-30T23:46:48.565Z",
+  "type": "new",
+  "id": "zw-1304-ne-28th-ave",
+  "address": "1304 NE 28th Ave",
+  "price": 1900
  }
 ]
