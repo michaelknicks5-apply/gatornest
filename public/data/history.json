@@ -3426,5 +3426,40 @@
   "id": "rc-5166-sw-48th-ln",
   "address": "5166 SW 48th Ln",
   "price": 2600
+ },
+ {
+  "t": "2026-12-31T12:46:41.346Z",
+  "type": "new",
+  "id": "zw-2735-w-university-ave",
+  "address": "2735 W University Ave",
+  "price": 3000
+ },
+ {
+  "t": "2026-12-31T12:46:41.346Z",
+  "type": "new",
+  "id": "zw-124-nw-27th-ter",
+  "address": "124 NW 27th Ter",
+  "price": 3400
+ },
+ {
+  "t": "2026-12-31T12:46:41.346Z",
+  "type": "new",
+  "id": "zw-2715-w-university-ave",
+  "address": "2715 W University Ave",
+  "price": 3300
+ },
+ {
+  "t": "2026-12-31T12:46:41.346Z",
+  "type": "new",
+  "id": "zw-211-nw-25th-st",
+  "address": "211 NW 25th St",
+  "price": 2500
+ },
+ {
+  "t": "2026-12-31T12:46:41.346Z",
+  "type": "gone",
+  "id": "zw-1637-nw-7th-ave",
+  "address": "1637 NW 7th Ave",
+  "price": 4400
  }
 ]
