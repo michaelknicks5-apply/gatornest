@@ -3369,5 +3369,62 @@
   "id": "zw-1304-ne-28th-ave",
   "address": "1304 NE 28th Ave",
   "price": 1900
+ },
+ {
+  "t": "2026-12-31T10:55:06.666Z",
+  "type": "price",
+  "id": "rc-622-nw-3rd-ave",
+  "address": "622 NW 3rd Ave",
+  "from": 3300,
+  "price": 3750
+ },
+ {
+  "t": "2026-12-31T10:55:06.666Z",
+  "type": "new",
+  "id": "rc-5327-nw-23rd-pl",
+  "address": "5327 NW 23rd Pl",
+  "price": 1850
+ },
+ {
+  "t": "2026-12-31T10:55:06.666Z",
+  "type": "gone",
+  "id": "rc-1005-nw-7th-ave",
+  "address": "1005 NW 7th Ave",
+  "price": 1074
+ },
+ {
+  "t": "2026-12-31T10:55:06.666Z",
+  "type": "gone",
+  "id": "rc-1109-ne-5th-pl",
+  "address": "1109 NE 5th Pl",
+  "price": 1650
+ },
+ {
+  "t": "2026-12-31T10:55:06.666Z",
+  "type": "gone",
+  "id": "rc-1205-nw-7th-ave",
+  "address": "1205 NW 7th Ave",
+  "price": 1099
+ },
+ {
+  "t": "2026-12-31T10:55:06.666Z",
+  "type": "gone",
+  "id": "rc-1351-nw-6th-ave",
+  "address": "1351 NW 6th Ave",
+  "price": 3672
+ },
+ {
+  "t": "2026-12-31T10:55:06.666Z",
+  "type": "gone",
+  "id": "rc-2365-nw-33rd-pl",
+  "address": "2365 NW 33rd Pl",
+  "price": 2300
+ },
+ {
+  "t": "2026-12-31T10:55:06.666Z",
+  "type": "gone",
+  "id": "rc-5166-sw-48th-ln",
+  "address": "5166 SW 48th Ln",
+  "price": 2600
  }
 ]
