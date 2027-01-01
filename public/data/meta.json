@@ -9,14 +9,14 @@
   "nextFetch": "2027-01-01T01:15:20.634Z"
  },
  "ors": {
-  "day": "2026-12-31",
+  "day": "2027-01-01",
   "directions": 0
  },
- "lastRun": "2026-12-31T23:46:42.653Z",
+ "lastRun": "2027-01-01T00:35:45.295Z",
  "lastFetch": "2026-12-31T10:55:06.666Z",
  "counts": {
   "active": 266,
-  "gone": 35
+  "gone": 33
  },
  "sources": {
   "rentcast": {
