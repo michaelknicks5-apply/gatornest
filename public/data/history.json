@@ -3461,5 +3461,69 @@
   "id": "zw-1637-nw-7th-ave",
   "address": "1637 NW 7th Ave",
   "price": 4400
+ },
+ {
+  "t": "2027-01-01T08:19:27.157Z",
+  "type": "back",
+  "id": "rc-1351-nw-6th-ave",
+  "address": "1351 NW 6th Ave",
+  "price": 3672
+ },
+ {
+  "t": "2027-01-01T08:19:27.157Z",
+  "type": "back",
+  "id": "rc-1205-nw-7th-ave",
+  "address": "1205 NW 7th Ave",
+  "price": 1099
+ },
+ {
+  "t": "2027-01-01T08:19:27.157Z",
+  "type": "back",
+  "id": "rc-1005-nw-7th-ave",
+  "address": "1005 NW 7th Ave",
+  "price": 1074
+ },
+ {
+  "t": "2027-01-01T08:19:27.157Z",
+  "type": "back",
+  "id": "rc-1395-nw-6th-ave-unit-b",
+  "address": "1395 NW 6th Ave Unit B",
+  "price": 6020
+ },
+ {
+  "t": "2027-01-01T08:19:27.157Z",
+  "type": "price",
+  "id": "rc-622-nw-3rd-ave",
+  "address": "622 NW 3rd Ave",
+  "from": 3750,
+  "price": 3300
+ },
+ {
+  "t": "2027-01-01T08:19:27.157Z",
+  "type": "gone",
+  "id": "rc-1337-nw-6th-ave",
+  "address": "1337 NW 6th Ave",
+  "price": 1224
+ },
+ {
+  "t": "2027-01-01T08:19:27.157Z",
+  "type": "gone",
+  "id": "rc-1365-nw-6th-ave",
+  "address": "1365 NW 6th Ave",
+  "price": 3672
+ },
+ {
+  "t": "2027-01-01T08:19:27.157Z",
+  "type": "gone",
+  "id": "rc-623-sw-3rd-st",
+  "address": "623 SW 3rd St",
+  "price": 1575
+ },
+ {
+  "t": "2027-01-01T08:19:27.157Z",
+  "type": "gone",
+  "id": "rc-950-nw-7th-ln-unit-10",
+  "address": "950 NW 7th Ln #10",
+  "price": 999
  }
 ]
