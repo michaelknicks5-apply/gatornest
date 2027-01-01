@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T23:46:14Z",
+ "checked": "2027-01-01T12:47:00Z",
  "complete": true,
  "count": 82,
  "furnished": 11,
@@ -413,21 +413,6 @@
    "furnished": true
   },
   {
-   "zpid": "42715795",
-   "address": "2735 W University Ave",
-   "zip": "32607",
-   "price": 3000,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1464,
-   "type": "house",
-   "complex": false,
-   "lat": 29.651789,
-   "lng": -82.363556,
-   "url": "https://www.zillow.com/homedetails/2735-W-University-Ave-Gainesville-FL-32607/42715795_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "54478101",
    "address": "124 NW 27th Ter",
    "zip": "32607",
@@ -473,6 +458,21 @@
    "furnished": false
   },
   {
+   "zpid": "42715795",
+   "address": "2735 W University Ave",
+   "zip": "32607",
+   "price": 3000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1464,
+   "type": "house",
+   "complex": false,
+   "lat": 29.651789,
+   "lng": -82.363556,
+   "url": "https://www.zillow.com/homedetails/2735-W-University-Ave-Gainesville-FL-32607/42715795_zpid/",
+   "furnished": false
+  },
+  {
    "zpid": "42715823",
    "address": "2634 NW 4th Ave",
    "zip": "32607",
@@ -485,6 +485,21 @@
    "lat": 29.654968,
    "lng": -82.362656,
    "url": "https://www.zillow.com/homedetails/2634-NW-4th-Ave-Gainesville-FL-32607/42715823_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "42716410",
+   "address": "600 NW 36th St",
+   "zip": "32607",
+   "price": 2800,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1365,
+   "type": "house",
+   "complex": false,
+   "lat": 29.656565,
+   "lng": -82.37686,
+   "url": "https://www.zillow.com/homedetails/600-NW-36th-St-Gainesville-FL-32607/42716410_zpid/",
    "furnished": false
   },
   {
@@ -501,21 +516,6 @@
    "lng": -82.37848,
    "url": "https://www.zillow.com/homedetails/218-NW-36th-Dr-Gainesville-FL-32607/42716455_zpid/",
    "furnished": true
-  },
-  {
-   "zpid": "42716410",
-   "address": "600 NW 36th St",
-   "zip": "32607",
-   "price": 2800,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1365,
-   "type": "house",
-   "complex": false,
-   "lat": 29.656565,
-   "lng": -82.37686,
-   "url": "https://www.zillow.com/homedetails/600-NW-36th-St-Gainesville-FL-32607/42716410_zpid/",
-   "furnished": false
   },
   {
    "zpid": "42716881",
@@ -818,21 +818,6 @@
    "furnished": false
   },
   {
-   "zpid": "42713354",
-   "address": "2110 NW 54th Ter",
-   "zip": "32605",
-   "price": 2450,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1876,
-   "type": "house",
-   "complex": false,
-   "lat": 29.672445,
-   "lng": -82.40095,
-   "url": "https://www.zillow.com/homedetails/2110-NW-54th-Ter-Gainesville-FL-32605/42713354_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "58880085",
    "address": "3800 SW 20th Ave APT 501",
    "zip": "32607",
@@ -845,6 +830,21 @@
    "lat": 29.634401,
    "lng": -82.379524,
    "url": "https://www.zillow.com/homedetails/3800-SW-20th-Ave-APT-501-Gainesville-FL-32607/58880085_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "42713354",
+   "address": "2110 NW 54th Ter",
+   "zip": "32605",
+   "price": 2450,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1876,
+   "type": "house",
+   "complex": false,
+   "lat": 29.672445,
+   "lng": -82.40095,
+   "url": "https://www.zillow.com/homedetails/2110-NW-54th-Ter-Gainesville-FL-32605/42713354_zpid/",
    "furnished": false
   },
   {
@@ -923,21 +923,6 @@
    "furnished": false
   },
   {
-   "zpid": "466821051",
-   "address": "1205 NW 7th Ave #1",
-   "zip": "32601",
-   "price": 5495,
-   "beds": 5,
-   "baths": 5,
-   "sqft": null,
-   "type": "townhouse",
-   "complex": false,
-   "lat": 29.657354,
-   "lng": -82.33725,
-   "url": "https://www.zillow.com/homedetails/1205-NW-7th-Ave-1-Gainesville-FL-32601/466821051_zpid/",
-   "furnished": false
-  },
-  {
    "zpid": "138115912",
    "address": "1326 NW 5th Ave",
    "zip": "32603",
@@ -950,6 +935,21 @@
    "lat": 29.65595,
    "lng": -82.3402,
    "url": "https://www.zillow.com/homedetails/1326-NW-5th-Ave-Gainesville-FL-32603/138115912_zpid/",
+   "furnished": false
+  },
+  {
+   "zpid": "466821051",
+   "address": "1205 NW 7th Ave #1",
+   "zip": "32601",
+   "price": 5495,
+   "beds": 5,
+   "baths": 5,
+   "sqft": null,
+   "type": "townhouse",
+   "complex": false,
+   "lat": 29.657354,
+   "lng": -82.33725,
+   "url": "https://www.zillow.com/homedetails/1205-NW-7th-Ave-1-Gainesville-FL-32601/466821051_zpid/",
    "furnished": false
   },
   {
